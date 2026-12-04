@@ -152,7 +152,7 @@ Every small kitchen has a few inches nobody measured. Find them with a tape meas
 
 **Turn the gap beside the fridge into a pantry.** The [Honey-Can-Do 3-Tier Slim Rolling Cart with Metal Basket Drawers](https://www.amazon.com/Honey-Can-Do-3-Tier-Slim-Rolling-Cart-Basket-Drawers/dp/B09RQCX46D/?tag=kitchenpot-20) rolls into a narrow gap and out again when you need something. Fill it with cans, snacks and spare oils. Keep toasters, air fryers and other heat appliances off its shelves. Our guide on [how to organize a small kitchen with no pantry](/blog/how-to-organize-a-small-kitchen-with-no-pantry/) shows how to zone a cart like this.
 
-**Reach the top shelf safely.** The top shelf of the upper cabinets is the best home for party platters and holiday bakeware, but only if you can reach it. The [COSCO 2-Step Big Step Folding Steel Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) folds to about 2 inches flat and slides beside the fridge. Never stand on a chair or the counter instead.
+**Reach the top shelf safely.** The top shelf of the upper cabinets is the best home for party platters and holiday bakeware, but only if you can reach it. The [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) folds to about 2.5 inches flat and slides beside the fridge. Never stand on a chair or the counter instead.
 
 **Use the space above the cabinets for rare items.** Put things there in lidded bins, so grease and dust land on the bin, not the platter. Keep it for items you use a few times a year.
 

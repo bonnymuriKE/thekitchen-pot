@@ -267,7 +267,7 @@ Renters should not glue trim or panels to the cabinets. Stick with freestanding 
 
 A chair is not a ladder. It tips, it spins and its seat is soft. Use a real step stool with a wide top step and a handle.
 
-The [COSCO 2-Step Big Step Folding Steel Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) has two wide steps, a hand grip and a 200-pound rating. It folds to about 2 inches flat, so it slides into the gap beside the fridge.
+The [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) has a hand grip, a one-piece welded steel frame and a 225-pound rating. It weighs about 10.5 pounds and folds to about 2.5 inches flat, so it slides into the gap beside the fridge.
 
 Follow these steps every time:
 

@@ -96,7 +96,7 @@ Only daily items earn this shelf. For most people that is cooking oil, salt, ric
 
 ### Make the Top Shelf Easy to Reach
 
-Backstock up high only works if you can get to it safely. Keep a [COSCO 2-Step Big Step Folding Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) beside the pantry. It folds to about 2 inches flat, so it slips into the gap between the shelves and the door frame.
+Backstock up high only works if you can get to it safely. Keep a [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) beside the pantry. It folds to about 2.5 inches flat, so it slips into the gap between the shelves and the door frame.
 
 ### Keep Heavy Items Low
 

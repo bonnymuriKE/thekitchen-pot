@@ -254,7 +254,7 @@ A ceiling rack frees a whole cabinet of pans. It must screw into a ceiling joist
 
 ### Idea 31: Keep a Step Stool Nearby
 
-High storage only works if you can reach it safely. A folding step stool stored beside the fridge makes the top shelf usable. The [COSCO 2-Step Big Step Folding Steel Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) has two wide steps and folds to about 2 inches thin, so it slips beside the fridge.
+High storage only works if you can reach it safely. A folding step stool stored beside the fridge makes the top shelf usable. The [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) has a hand grip at the top and folds to about 2.5 inches thin, so it slips beside the fridge.
 
 Keep the space above the cabinets sparse. Our guide to [make a small kitchen look bigger](/blog/make-a-small-kitchen-look-bigger/) explains why sparse looks larger.
 

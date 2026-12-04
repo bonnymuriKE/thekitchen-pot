@@ -107,7 +107,7 @@ Upper cabinets are only 12 inches deep, so most appliances do not fit. Use them 
 
 ### The Space Above the Fridge or Cabinets
 
-The cabinet above the fridge, or the gap above your upper cabinets, is good for monthly and seasonal items. Use a step stool, not a chair. The [COSCO 2-Step Big Step Folding Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) has two wide steps and folds about 2 inches flat, so it slides into the gap beside the fridge. Store only light appliances up there, in a bin with handles such as the [mDesign Ligne Stackable Kitchen Storage Bin](https://www.amazon.com/mDesign-Ligne-Stackable-Storage-Bin-4-Pack/dp/B07NQLHNQ4/?tag=kitchenpot-20), so you can pull the whole thing down at once.
+The cabinet above the fridge, or the gap above your upper cabinets, is good for monthly and seasonal items. Use a step stool, not a chair. The [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) has a hand grip and a 225-pound rating, and folds about 2.5 inches flat, so it slides into the gap beside the fridge. Store only light appliances up there, in a bin with handles such as the [mDesign Ligne Stackable Kitchen Storage Bin](https://www.amazon.com/mDesign-Ligne-Stackable-Storage-Bin-4-Pack/dp/B07NQLHNQ4/?tag=kitchenpot-20), so you can pull the whole thing down at once.
 
 ### Outside the Kitchen
 

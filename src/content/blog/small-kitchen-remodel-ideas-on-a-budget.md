@@ -209,7 +209,7 @@ In most small kitchens, yes. Here is the simple math for a standard 8-foot (96-i
 
 Most builders install 30-inch uppers, which leaves a 12-inch gap on top. Going to 42-inch uppers gains about one full shelf in every cabinet. Across 10 feet of wall, that is a lot of space.
 
-Cabinets to the ceiling also end the greasy gap on top, and the walls look taller. Use the top shelf for holiday platters, paper goods and backups, and keep a small step stool handy. The [COSCO 2-Step Folding Steel Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) has two wide steps and folds about 2 inches flat, so it slides in beside the fridge. For ceilings over 8 feet, stacked uppers (a short cabinet on top of a standard one) do the same job.
+Cabinets to the ceiling also end the greasy gap on top, and the walls look taller. Use the top shelf for holiday platters, paper goods and backups, and keep a small step stool handy. The [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) has a 225-pound rating and folds about 2.5 inches flat, so it slides in beside the fridge. For ceilings over 8 feet, stacked uppers (a short cabinet on top of a standard one) do the same job.
 
 On a refresh, a carpenter can close the gap in a day with short cabinets or a trim panel.
 

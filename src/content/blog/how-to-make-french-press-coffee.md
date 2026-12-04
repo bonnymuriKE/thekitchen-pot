@@ -42,7 +42,7 @@ This method fixes the two complaints people have most: a bitter edge and gritty 
 
 The kit is small, which is part of the appeal in a tight kitchen. A press, a grinder, a kettle and a spoon will do. A scale is optional but makes every pot taste the same.
 
-**The press.** A glass press lets you see the grounds rise and settle, which helps while you are learning. The [Bodum Chambord 8-Cup French Press](https://www.amazon.com/Bodum-Chambord-French-Coffee-Chrome/dp/B00008XEWG/?tag=kitchenpot-20) is the classic shape: a 34-ounce heat-proof glass beaker in a stainless steel frame, with a mesh filter you can take apart. If you drink one mug a day, the [Bodum Chambord 3-Cup French Press with Locking Lid](https://www.amazon.com/Bodum-Chambord-Locking-Stainless-12-Ounce/dp/B00O7YGMXO/?tag=kitchenpot-20) holds 12 ounces and takes up about as much shelf space as a tall glass.
+**The press.** A glass press lets you see the grounds rise and settle, which helps while you are learning. The [RealPero French Press, 34 Oz](https://www.amazon.com/French-Coffee-Carafe-4-Stage-Filter/dp/B0G8D55GS6/?tag=kitchenpot-20) is the classic shape: a 34-ounce heat-resistant borosilicate glass carafe with a 4-stage stainless steel mesh filter you can take apart, and the removable parts go in the dishwasher. If you drink one mug a day, the [Bodum Chambord 3-Cup French Press with Locking Lid](https://www.amazon.com/Bodum-Chambord-Locking-Stainless-12-Ounce/dp/B00O7YGMXO/?tag=kitchenpot-20) holds 12 ounces and takes up about as much shelf space as a tall glass.
 
 One thing confuses almost everyone. A "cup" on a French press means 4 ounces, not a mug. An 8-cup press makes about three normal mugs, and a 3-cup press makes one.
 
@@ -254,7 +254,7 @@ After you empty the grounds, rinse the beaker and the plunger with hot water. Pu
 
 ### Taking the Filter Apart
 
-Every few days, take the filter apart. On most presses, including the Bodum Chambord, you hold the plunger rod and unscrew the small nut or base at the bottom. Three pieces come off: a cross plate, the mesh screen and a spiral plate that presses the mesh against the glass.
+Every few days, take the filter apart. On most presses, you hold the plunger rod and unscrew the small nut or base at the bottom. Three pieces come off: a cross plate, the mesh screen and a spiral plate that presses the mesh against the glass.
 
 Wash each piece in warm, soapy water with a soft brush. Look closely at the mesh. Any brown film or trapped grounds are what make coffee taste stale. Put the pieces back in the same order, with the spiral plate on top, and screw the base back on firmly.
 

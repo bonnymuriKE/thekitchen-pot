@@ -126,7 +126,7 @@ A one-wall kitchen has a short footprint but a tall wall. Most of your storage g
 
 Standard upper cabinets are 12 inches deep and sit about 18 inches above the counter. With an 8-foot ceiling, a 30-inch cabinet often leaves a 12-inch gap on top. Run the cabinets all the way up, or add a row of short cabinets in that gap.
 
-Put the top shelf to work for things you use a few times a year: the roasting pan, the holiday platter, spare paper towels. The [COSCO 2-Step Big Step Folding Steel Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) folds to about 2 inches flat, so it can live in the gap beside the fridge.
+Put the top shelf to work for things you use a few times a year: the roasting pan, the holiday platter, spare paper towels. The [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) folds to about 2.5 inches flat, so it can live in the gap beside the fridge.
 
 Above the fridge, swap the usual shallow cabinet for one that is 24 inches deep, flush with the fridge front. It holds trays and cutting boards on their edges, and you can actually reach the back.
 

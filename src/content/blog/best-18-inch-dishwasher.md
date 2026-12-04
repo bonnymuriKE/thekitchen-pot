@@ -9,14 +9,14 @@ image: ""
 coverAlt: "A slim 18-inch stainless steel dishwasher with its door open beside a narrow sink cabinet in a small apartment galley kitchen"
 excerpt: "Six inches narrower than a standard machine, an 18-inch dishwasher still washes a day of dishes for one to three people. Here are seven slim built-in, panel-ready and portable picks, plus how to fit one."
 description: "The best 18 inch dishwasher fits small kitchens and rentals. Compare slim built-in, panel-ready and portable models by noise, capacity and install details."
-seo: "Best 18 inch dishwasher for small kitchens: Bosch 300 Series, panel-ready, ADA, budget built-in and portable picks compared by noise, place settings and racks."
+seo: "Best 18 inch dishwasher for small kitchens: Sharp SDW4523MS, panel-ready, ADA, budget built-in and portable picks compared by noise, place settings and racks."
 category: Small Appliances
 tags:
   - best 18 inch dishwasher
   - 18 inch dishwasher
   - 18 inch portable dishwasher
   - 18 inch panel ready dishwasher
-  - bosch 18 inch dishwasher
+  - quiet 18 inch dishwasher
   - 18 inch vs 24 inch dishwasher
 faq:
   - question: "Are 18 inch dishwashers worth it?"
@@ -38,11 +38,11 @@ Six inches sounds small. In a tight kitchen, it is the difference between owning
 
 An 18-inch dishwasher fits where a 24-inch machine cannot: beside a narrow sink cabinet, at the end of a galley run, or on wheels in a rental. It holds about two-thirds of a full-size load, which is plenty for one to three people.
 
-**The short version:** For most small kitchens, buy the [Bosch 300 Series SPE53C55UC](https://www.amazon.com/300-Dishwasher-Stainless-Steel-Anti-fingerprint/dp/B0FVLP1YZH/?tag=kitchenpot-20). It holds 10 place settings, runs at a quiet 46 dBA and has a third rack for cutlery. If you rent and cannot cut into a cabinet, get a portable model like the Danby DDW1805EWP instead. Before you buy any built-in, measure the cabinet opening's height, not just its width.
+**The short version:** For most small kitchens, buy the [Sharp SDW4523MS](https://www.amazon.com/Sharp-SDW4523MS-Dishwasher-Stainless-Settings/dp/B0FHS43RZ5/?tag=kitchenpot-20). It runs at a quiet 47 dBA and keeps a third rack for cutlery, which most slim machines leave out. If you rent and cannot cut into a cabinet, get a portable model like the Danby DDW1805EWP instead. Before you buy any built-in, measure the cabinet opening's height, not just its width.
 
 ## Our Picks at a Glance
 
-- **Best overall:** [Bosch 300 Series SPE53C55UC 18-Inch Dishwasher](https://www.amazon.com/300-Dishwasher-Stainless-Steel-Anti-fingerprint/dp/B0FVLP1YZH/?tag=kitchenpot-20)
+- **Best overall:** [Sharp SDW4523MS 18-Inch Built-In Dishwasher](https://www.amazon.com/Sharp-SDW4523MS-Dishwasher-Stainless-Settings/dp/B0FHS43RZ5/?tag=kitchenpot-20)
 - **Best panel-ready:** [ZLINE Tallac DWV-18 18-Inch Panel Ready Dishwasher](https://www.amazon.com/Control-Dishwasher-Custom-Stainless-DWV-18/dp/B096L948ND/?tag=kitchenpot-20)
 - **Best quiet value:** [Summit DW185SSADA 18-Inch ADA Dishwasher](https://www.amazon.com/Summit-Appliance-DW185SSADA-Dishwasher-Stainless/dp/B0CBCXL2NM/?tag=kitchenpot-20)
 - **Best budget built-in:** [Midea MDF18A1AST 18-Inch Built-In Dishwasher](https://www.amazon.com/Midea-MDF18A1AST-Dishwasher-Settings-Stainless/dp/B0C84MCVWM/?tag=kitchenpot-20)
@@ -56,7 +56,7 @@ All seven are full-height machines that sit on the floor. If you have no floor s
 
 | Model | Type | Width | Place Settings | Noise | Third Rack |
 | --- | --- | --- | --- | --- | --- |
-| Bosch 300 Series SPE53C55UC | Built-in, ADA | 17 5/8 in | 10 | 46 dBA | Yes |
+| Sharp SDW4523MS | Built-in | 17.7 in | 8 | 47 dBA | Yes |
 | ZLINE Tallac DWV-18 | Built-in, panel-ready | 17 5/8 in | 10 | 51 dBA | Yes, slim sliding |
 | Summit DW185SSADA | Built-in, ADA | 17 1/2 in | 8 | 47 dBA | No |
 | Midea MDF18A1AST | Built-in | 17 3/4 in | 8 | 52 dBA | No |
@@ -66,37 +66,39 @@ All seven are full-height machines that sit on the floor. If you have no floor s
 
 Widths are the machine itself. Every built-in here is made to slide into a standard 18-inch cabinet opening.
 
-## 1. [Bosch 300 Series SPE53C55UC 18-Inch Dishwasher](https://www.amazon.com/300-Dishwasher-Stainless-Steel-Anti-fingerprint/dp/B0FVLP1YZH/?tag=kitchenpot-20): Best Overall
+## 1. [Sharp SDW4523MS 18-Inch Built-In Dishwasher](https://www.amazon.com/Sharp-SDW4523MS-Dishwasher-Stainless-Settings/dp/B0FHS43RZ5/?tag=kitchenpot-20): Best Overall
 
-- **Type:** 18-inch built-in, ADA height, front controls
-- **Capacity:** 10 place settings with a third rack
-- **Noise:** 46 dBA
-- **Efficiency:** Energy Star certified, 240 kWh a year, 3.2 gallons a cycle
+- **Type:** 18-inch built-in, stainless steel, backlit touch controls
+- **Capacity:** 8 place settings with a removable third rack
+- **Noise:** 47 dBA
+- **Cycles:** 6 wash cycles, plus wash zones
+- **Size:** 17.68 inches wide, 32.12 inches tall, 22.68 inches deep
 - **Best for:** Open-plan apartments where the dishwasher runs while you are in the room
 
-This is the slim dishwasher that gives up the least. It fits 10 place settings into an 18-inch body, which is two more than most machines this width. The extra space comes from a third rack, a shallow tray at the top that holds forks, spoons, spatulas and ladles flat.
+This is the slim dishwasher that gives up the least. Most 18-inch machines drop the third rack to save cost. The Sharp keeps it: a shallow tray at the top that holds forks, spoons, spatulas and ladles flat, so the lower basket has room for more plates. The tray lifts out on days you need extra height for tall glasses.
 
-At 46 dBA, it is the quietest machine on this list. In a studio, you can run it during a show without turning up the sound. It needs a cutout 32 1/8 inches high, 17 3/4 inches wide and 24 inches deep. Check your opening against the [Bosch SPE53C55UC spec sheet](https://media3.bosch-home.com/Documents/21860883_SPE53C52UC_Spec_Sheet.pdf) before ordering.
+At 47 dBA, it ties for the quietest built-in on this list. In a studio, you can run it during a show without turning up the sound.
 
-Drying uses Bosch's PureDry system, which relies on heat left over from the hot final rinse. It works well on glass and ceramic. Plastic stays damp, because it does not hold heat, so plan to towel off storage tubs.
+Wash zones let you send more spray to the part of the tub that needs it, such as a lower rack full of pots, while the top rack gets a normal wash. The backlit touch controls sit on the front, where they are easy to read in a dim kitchen.
+
+The machine is 32.12 inches tall and 17.68 inches wide. Measure your cabinet opening's height as well as its width before you order, and check the installation guide on the listing.
 
 **What we like:**
 
-- 10 place settings, the most of any 18-inch pick here
 - Third rack frees the lower basket for plates
-- 46 dBA is quiet enough for an open-plan studio
-- Meets the full-size Energy Star limits on water and power
-- Runs on a standard 120-volt, 12-amp connection
+- 47 dBA, among the quietest 18-inch machines
+- Six wash cycles plus wash zones
+- Backlit front touch controls are easy to read
 
 **What to know before you buy:**
 
-- Plastic containers come out wet
-- It costs more than budget 18-inch models
-- Five wash cycles, fewer than some budget models
+- 8 place settings, fewer than the ZLINE's 10
+- Like any built-in, it needs a water line, a drain and power, so budget for installation
+- Sharp's listing does not give energy use figures
 
-**Who should buy it:** Anyone with a real 18-inch cabinet opening who wants the most capacity and the least noise. It suits a couple who cooks most nights, or a solo cook who runs it every two or three days.
+**Who should buy it:** Anyone with a real 18-inch cabinet opening who wants a third rack and low noise. It suits a couple who cooks most nights, or a solo cook who runs it every two or three days.
 
-[Check Price on Amazon](https://www.amazon.com/300-Dishwasher-Stainless-Steel-Anti-fingerprint/dp/B0FVLP1YZH/?tag=kitchenpot-20)
+[Check Price on Amazon](https://www.amazon.com/Sharp-SDW4523MS-Dishwasher-Stainless-Settings/dp/B0FHS43RZ5/?tag=kitchenpot-20)
 
 ## 2. [ZLINE Tallac DWV-18 18-Inch Panel Ready Dishwasher](https://www.amazon.com/Control-Dishwasher-Custom-Stainless-DWV-18/dp/B096L948ND/?tag=kitchenpot-20): Best Panel-Ready
 
@@ -126,7 +128,7 @@ Plan the install carefully. ZLINE calls for a dedicated 15-amp circuit, which me
 
 - Panel and handle cost extra and need fitting
 - Needs a dedicated 15-amp circuit
-- 51 dBA is louder than the Bosch
+- 51 dBA is louder than the Sharp
 
 **Who should buy it:** Owners doing a small remodel who want the dishwasher to vanish into the cabinets. If you are planning a refresh, our [small kitchen remodel ideas on a budget](/blog/small-kitchen-remodel-ideas-on-a-budget/) cover where the money goes furthest.
 
@@ -138,9 +140,9 @@ Plan the install carefully. ZLINE calls for a dedicated 15-amp circuit, which me
 - **Capacity:** 8 place settings
 - **Noise:** 47 dBA
 - **Cycles:** 8 programs plus Half Load, Sanitize, Extra Dry, Hi-Temp and Extra Fast
-- **Best for:** Low counters, accessible kitchens and buyers who want near-Bosch quiet for less
+- **Best for:** Low counters, accessible kitchens and buyers who want top-pick quiet for less
 
-Most budget 18-inch machines run at 52 dBA. The Summit runs at 47, only one decibel above the Bosch. You hear a soft hum, not a wash.
+Most budget 18-inch machines run at 52 dBA. The Summit runs at 47, the same as the Sharp. You hear a soft hum, not a wash.
 
 The Half Load option is the clever part for small households. It washes only one rack, so a solo cook can run a few plates and a pan without waiting two days to fill the tub. That cuts the urge to hand wash in between, which is where most wasted water goes.
 
@@ -383,9 +385,9 @@ Let the machine finish drying, then crack the door. Anything still damp can go o
 
 Start with your situation, then pick the model.
 
-- **You own your home and want the best all-rounder:** the Bosch 300 Series SPE53C55UC. It is quiet, holds 10 settings and has a third rack.
+- **You own your home and want the best all-rounder:** the Sharp SDW4523MS. It is quiet and keeps a third rack in a slim body.
 - **You want the dishwasher hidden behind a cabinet door:** the ZLINE Tallac DWV-18.
-- **You want quiet without the Bosch price, or have low counters:** the Summit DW185SSADA.
+- **You want quiet for less, or have low counters:** the Summit DW185SSADA.
 - **You are replacing an old 18-inch unit on a budget:** the Midea MDF18A1AST.
 - **You pay less for power at night:** the SPT SD-9254SS, with its 24-hour delay start.
 - **You rent and need something simple:** the Danby DDW1805EWP.

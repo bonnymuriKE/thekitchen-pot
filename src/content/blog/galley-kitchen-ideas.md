@@ -120,7 +120,7 @@ A trash can, step stool or pet bowl parked in the aisle shrinks the room by a th
 
 - **Trash:** Put it in a pull-out under the sink, or use a slim can beside the fridge. The [simplehuman 40 Liter Slim Step Trash Can](https://www.amazon.com/simplehuman-40L-Slim-Step-Trash-Can/dp/B004L9L42O/?tag=kitchenpot-20) is about 10 inches wide, and its foot pedal keeps your hands free mid-recipe.
 - **Recycling:** Hang a bag on the inside of a cabinet door, or keep a flat bin on top of the fridge for paper.
-- **Step stool:** Use a folding one that hangs at the end of a run. The [COSCO 2-Step Big Step Folding Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) folds to about 2 inches flat.
+- **Step stool:** Use a folding one that hangs at the end of a run. The [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) folds to about 2.5 inches flat.
 - **Pet bowls:** Move them to the room next door.
 
 ### Win Back One 36-Inch Prep Stretch

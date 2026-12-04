@@ -279,7 +279,7 @@ Organize by zone, not by item type. Put each thing next to the place you use it.
 - **Dish zone** (near the sink or dishwasher): plates, bowls, glasses and flatware, so unloading takes one step
 - **Food zone** (pantry and fridge): dry goods, snacks and the "use first" shelf
 
-The things you use daily go between your hip and your shoulder. Heavy pots go low. Rare things go up high or out of the kitchen. If you have a tall top shelf, the [COSCO 2-Step Big Step Folding Steel Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) folds to about 2 inches flat, so it slides into the gap beside the fridge.
+The things you use daily go between your hip and your shoulder. Heavy pots go low. Rare things go up high or out of the kitchen. If you have a tall top shelf, the [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) folds to about 2.5 inches flat, so it slides into the gap beside the fridge.
 
 For layout help, read [how to stock a small kitchen for solo cooking](/blog/how-to-stock-a-small-kitchen-for-solo-cooking/) and our [studio apartment kitchen ideas](/blog/studio-apartment-kitchen-ideas/). A cleared kitchen also looks larger. We cover more tricks in [how to make a small kitchen look bigger](/blog/make-a-small-kitchen-look-bigger/).
 

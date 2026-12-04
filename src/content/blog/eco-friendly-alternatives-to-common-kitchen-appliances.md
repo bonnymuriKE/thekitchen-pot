@@ -7,7 +7,7 @@ modDate: 2026-10-07
 author: Boniface Muriuki
 image: ""
 coverAlt: "A French press, a ceramic pour-over dripper, a stovetop kettle and a countertop compost bin on a small kitchen counter"
-excerpt: "Many everyday kitchen appliances have a simpler, lower-impact alternative that is also smaller and cheaper. Here are seven practical swaps from Bodum, Hario, Presto, OXO, Zulay and Stasher, what each replaces, and when the swap is not worth it."
+excerpt: "Many everyday kitchen appliances have a simpler, lower-impact alternative that is also smaller and cheaper. Here are seven practical swaps from RealPero, Hario, Presto, OXO, Zulay and Stasher, what each replaces, and when the swap is not worth it."
 description: "Eco-friendly alternatives to common kitchen appliances: seven swaps, from a French press and pour-over cone to a stovetop pressure cooker and compost bins."
 seo: "Eco-friendly alternatives to common kitchen appliances: a French press, pour-over dripper, stovetop pressure cooker, stovetop kettle, manual juicer, compost bin and reusable bags."
 category: Small Appliances
@@ -34,7 +34,7 @@ Going greener in the kitchen does not mean throwing everything out. Many applian
 
 Often that alternative is smaller, cheaper and lasts longer too. Here are seven swaps worth making, and when to keep the appliance instead.
 
-**The short version:** Replace a drip coffee maker with a [Bodum Chambord French press](https://www.amazon.com/Bodum-Chambord-French-Press-Coffee-Maker/dp/B00008XEWG/?tag=kitchenpot-20) or a [Hario V60 pour-over dripper](https://www.amazon.com/Hario-V60-Ceramic-Coffee-Dripper/dp/B000P4D5HG/?tag=kitchenpot-20). Swap single-use bags for [Stasher silicone bags](https://www.amazon.com/Stasher-Silicone-Reusable-Sandwich-Bag-Clear/dp/B01DZQT9CU/?tag=kitchenpot-20). Keep scraps out of the trash with the [OXO Easy-Clean Compost Bin](https://www.amazon.com/OXO-Good-Grips-Easy-Clean-Compost/dp/B07ZDRTFYN/?tag=kitchenpot-20), the easiest countertop bin to live with.
+**The short version:** Replace a drip coffee maker with a [RealPero French press](https://www.amazon.com/French-Coffee-Carafe-4-Stage-Filter/dp/B0G8D55GS6/?tag=kitchenpot-20) or a [Hario V60 pour-over dripper](https://www.amazon.com/Hario-V60-Ceramic-Coffee-Dripper/dp/B000P4D5HG/?tag=kitchenpot-20). Swap single-use bags for [Stasher silicone bags](https://www.amazon.com/Stasher-Silicone-Reusable-Sandwich-Bag-Clear/dp/B01DZQT9CU/?tag=kitchenpot-20). Keep scraps out of the trash with the [OXO Easy-Clean Compost Bin](https://www.amazon.com/OXO-Good-Grips-Easy-Clean-Compost/dp/B07ZDRTFYN/?tag=kitchenpot-20), the easiest countertop bin to live with.
 
 ## What Makes a Swap Eco-Friendly?
 
@@ -49,7 +49,7 @@ The greenest product is often the one you already own. Use your current applianc
 
 ## Our Picks at a Glance
 
-- **Instead of a drip coffee maker:** [Bodum Chambord French Press, 34 Oz](https://www.amazon.com/Bodum-Chambord-French-Press-Coffee-Maker/dp/B00008XEWG/?tag=kitchenpot-20)
+- **Instead of a drip coffee maker:** [RealPero French Press, 34 Oz](https://www.amazon.com/French-Coffee-Carafe-4-Stage-Filter/dp/B0G8D55GS6/?tag=kitchenpot-20)
 - **Instead of a single-cup brewer:** [Hario V60 Ceramic Dripper, Size 02](https://www.amazon.com/Hario-V60-Ceramic-Coffee-Dripper/dp/B000P4D5HG/?tag=kitchenpot-20)
 - **Instead of an electric multicooker:** [Presto 6-Quart Stainless Steel Pressure Cooker](https://www.amazon.com/Presto-01362-Stainless-Steel-Pressure/dp/B00006ISG6/?tag=kitchenpot-20)
 - **Instead of a plastic electric kettle:** [OXO Good Grips Classic Tea Kettle](https://www.amazon.com/OXO-Good-Grips-Classic-Kettle/dp/B003L0OP20/?tag=kitchenpot-20)
@@ -67,36 +67,37 @@ The greenest product is often the one you already own. Use your current applianc
 | Compost bin | Garbage disposal | Food waste becomes compost | Small |
 | Silicone bags | Plastic bags and wrap | Reusable for years | Tiny |
 
-## 1. [Bodum Chambord French Press, 34 Oz](https://www.amazon.com/Bodum-Chambord-French-Press-Coffee-Maker/dp/B00008XEWG/?tag=kitchenpot-20): Instead of a Drip Coffee Maker
+## 1. [RealPero French Press, 34 Oz](https://www.amazon.com/French-Coffee-Carafe-4-Stage-Filter/dp/B0G8D55GS6/?tag=kitchenpot-20): Instead of a Drip Coffee Maker
 
-- **Capacity:** 34 oz (8 cups)
-- **Material:** Borosilicate glass carafe, stainless steel frame and plunger
-- **Filter:** Built-in stainless mesh; no paper filters
+- **Capacity:** 34 oz
+- **Material:** Heat-resistant borosilicate glass carafe
+- **Filter:** 4-stage stainless steel mesh; no paper filters
+- **Care:** Removable parts are dishwasher safe
 - **Power:** None; just hot water
 
 A drip coffee maker often keeps a warming plate on for hours. It also uses a paper filter every time and has electronics that eventually fail.
 
-A French press needs only hot water. The stainless mesh filter is permanent, so there are no paper filters to buy or throw away.
+A French press needs only hot water. The stainless steel filter is permanent, so there are no paper filters to buy or throw away.
 
-The Bodum Chambord is the design most people picture when they hear "French press," and it has barely changed in decades because it works. The stainless frame protects the glass, and every part, from the carafe to the mesh filter, can be replaced. The thin glass does lose heat, so pour the coffee once it has brewed rather than leaving it in the press.
+The RealPero follows the classic French press design, which has barely changed in decades because it works. Its 4-stage stainless mesh filter keeps fine grounds out of your cup, and the removable parts go in the dishwasher, so cleanup takes a minute. The glass does lose heat, so pour the coffee once it has brewed rather than leaving it in the press.
 
 The 34 oz size makes about four mugs. If you drink one cup a day, a smaller 12 oz press saves more water and coffee.
 
 **What we like:**
 
 - No electricity, filters or warming plate
-- Simple design with replaceable parts
-- Rich, full-bodied coffee
+- 4-stage filter for a cleaner cup
+- Dishwasher-safe removable parts
 - Small footprint
 
 **What to know before you buy:**
 
 - Glass can break if dropped
-- Thin glass loses heat; pour once brewed
+- Glass loses heat; pour once brewed
 
 **Who should buy it:** Coffee drinkers who brew two or more cups at a time.
 
-[Check Price on Amazon](https://www.amazon.com/Bodum-Chambord-French-Press-Coffee-Maker/dp/B00008XEWG/?tag=kitchenpot-20)
+[Check Price on Amazon](https://www.amazon.com/French-Coffee-Carafe-4-Stage-Filter/dp/B0G8D55GS6/?tag=kitchenpot-20)
 
 ## 2. [Hario V60 Ceramic Dripper, Size 02](https://www.amazon.com/Hario-V60-Ceramic-Coffee-Dripper/dp/B000P4D5HG/?tag=kitchenpot-20): Instead of a Single-Cup Brewer
 

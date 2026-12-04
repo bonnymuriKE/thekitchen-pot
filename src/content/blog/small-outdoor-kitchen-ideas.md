@@ -132,7 +132,7 @@ What you do need is a way to wash your hands. Hands that touch raw chicken shoul
 Here is the no-plumbing version:
 
 1. **A water jug with a spigot.** The [Reliance Products Aqua-Tainer 7 Gallon Rigid Water Container](https://www.amazon.com/Reliance-Products-Aqua-Tainer-Gallon-Container/dp/B001QC31G6/?tag=kitchenpot-20) has a spigot that stores inside the cap. Set it on the edge of your cart or storage box so the spigot hangs over the side.
-2. **A basin under the spigot.** The [Sea to Summit Collapsible Kitchen Sink, 10 Liter](https://www.amazon.com/Sea-Summit-Collapsible-Kitchen-Sink/dp/B0B7ZHGJCV/?tag=kitchenpot-20) holds its shape when full and folds flat when you are done. It is safe with hot water and dish soap.
+2. **A basin under the spigot.** The [Advanced Elements 10 Liter Portable Sink](https://www.amazon.com/ADVANCED-ELEMENTS-10-Liter-Portable-Foldup/dp/B001Q3L720/?tag=kitchenpot-20) holds 10 liters of water and folds flat when you are done, so it stores in a drawer with the rest of your outdoor gear.
 3. **Soap and a towel on a hook.** Pump soap and a dedicated hand towel keep the station quick. A stack of the [best kitchen towels](/blog/best-kitchen-towels/) means a clean one for every cookout.
 
 Empty the gray water onto soil, not a storm drain, and use biodegradable soap. On a balcony, carry it inside to the sink. The same water jug and basin go camping too, along with the gear in our [best camping cookware](/blog/best-camping-cookware/) guide.

@@ -241,7 +241,7 @@ Upper shelves often have 12 inches or more of air above a stack of mugs. A corne
 
 Put light, rarely used things on the top shelf: a cake stand, a pitcher, extra glasses for guests. Never put heavy dishes or glass bakeware up high. They are hard to lift down safely from overhead.
 
-Get a real step stool, not a chair. The [COSCO 2-Step Big Step Folding Step Stool](https://www.amazon.com/Cosco-2-Step-Big-Step-Folding-Stool/dp/B0032JRVPI/?tag=kitchenpot-20) has two wide steps and folds to about 2 inches flat. It slides into the gap beside the fridge.
+Get a real step stool, not a chair. The [Rubbermaid 2-Step Steel Step Stool with Hand Grip](https://www.amazon.com/Rubbermaid-RMS-2-TRV205044-Steel-Stool/dp/B01B9K23WC/?tag=kitchenpot-20) has a hand grip at the top and folds to about 2.5 inches flat. It slides into the gap beside the fridge.
 
 ### Upper Corner Cheat Sheet
 
