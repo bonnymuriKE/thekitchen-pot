@@ -102,20 +102,6 @@ function linkHeading(h2, l) {
   return name;
 }
 
-function nextElement(blocks, i) {
-  for (let k = i + 1; k < blocks.length; k++) if (isEl(blocks[k])) return blocks[k];
-  return null;
-}
-
-/** Puts the photo inside the product's spec card: photo left, specs right. */
-function addPhotoToSpecCard(card, href, photo) {
-  const kids = card.children || [];
-  const g = kids.findIndex((c) => isEl(c, 'dl') && classesOf(c).includes('spec-grid'));
-  if (g < 0) return false;
-  kids[g] = el('div', { className: ['spec-body'] }, [link(href, [photo], 'spec-photo'), kids[g]]);
-  return true;
-}
-
 function articleName(file) {
   const p = file?.path || file?.history?.[0] || '';
   return p ? p.split(/[\\/]/).pop().replace(/\.mdx?$/, '') : 'an article';
@@ -165,22 +151,18 @@ export default function rehypeAmazonImages() {
       }
     }
     // Pass 2: build the new tree.
-    for (let i = 0; i < blocks.length; i++) {
-      const n = blocks[i];
+    for (const n of blocks) {
       out.push(n);
 
       const h = headingFor.get(n);
       if (h) {
         const name = h.name || textOf(n).replace(NUMBERED_H2_RE, '').split(':')[0].trim();
-        const photo = img(photos.get(h.asin), name, 'product-photo-img');
-        const card = nextElement(blocks, i);
-        if (card && classesOf(card).includes('spec-card') && addPhotoToSpecCard(card, h.href, photo)) continue;
         out.push(
           el('figure', { className: ['product-photo', 'not-prose'] }, [
             link(
               h.href,
               [
-                el('span', { className: ['product-photo-frame'] }, [photo]),
+                el('span', { className: ['product-photo-frame'] }, [img(photos.get(h.asin), name, 'product-photo-img')]),
                 el('span', { className: ['product-photo-name'] }, [txt(name)]),
               ],
               'product-photo-link',
