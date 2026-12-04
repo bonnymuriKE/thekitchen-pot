@@ -30,6 +30,7 @@ const RETRY_WAITS = [3000, 6000, 12000, 24000]; // waits after a 429
 const MAX_THROTTLED_BATCHES = 5; // give up after this many batches stay throttled
 
 const results = new Map(); // asin -> Promise<{ url, width, height } | null>
+const reasons = new Map(); // asin -> why Amazon gave no photo
 let token = null;
 let tokenExpires = 0;
 let tokenPromise = null;
@@ -178,7 +179,13 @@ async function callAmazon(asins) {
     throttledBatches = 0;
     const data = await res.json().catch(() => null);
     collectPhotos(data, found);
-    if (!found.size) warnOnce('shape', `Reply had no photos. Sample: ${JSON.stringify(data).slice(0, 400)}`);
+    for (const e of data?.errors || data?.Errors || []) {
+      const msg = String(e.message || e.Message || '');
+      const m = msg.match(/\b([A-Z0-9]{10})\b/);
+      if (m) reasons.set(m[1], e.code || e.Code || 'error');
+    }
+    if (!found.size && !(data?.errors || data?.Errors)?.length)
+      warnOnce('shape', `Reply had no photos. Sample: ${JSON.stringify(data).slice(0, 400)}`);
     stats.photos += found.size;
     return found;
   }
@@ -193,6 +200,11 @@ function enqueue(asins) {
   });
   queue = job;
   return job;
+}
+
+/** Why Amazon gave no photo for this ASIN, if it said. */
+export function missingReason(asin) {
+  return reasons.get(asin) || (disabled ? 'photo step stopped' : 'no photo returned');
 }
 
 /** Returns a Map of asin -> { url, width, height } for the ASINs Amazon returned. */
