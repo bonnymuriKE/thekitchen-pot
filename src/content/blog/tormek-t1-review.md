@@ -203,7 +203,7 @@ Less often than most people think. The honing wheel does the day-to-day work, an
 | Small chip or a bent tip | Grind with more passes until the damage is gone | When it happens |
 | Knife used a few times a week | Hone monthly, grind once or twice a year | Light use |
 
-Between machine sessions, a few strokes on a fine ceramic rod keeps the edge lined up. The [Idahone Fine Ceramic Sharpening Rod](https://www.amazon.com/Idahone-Ceramic-Sharpening-Black-Handle/dp/B01C9L1PC4/?tag=kitchenpot-20) is a gentle option for that. A rod does not replace sharpening. It just stretches the time between sessions.
+Between machine sessions, a few strokes on a fine ceramic rod keeps the edge lined up. The [Mercer Culinary Ceramic Honing Rod, 10 Inch](https://www.amazon.com/Mercer-Culinary-Ceramic-Knife-Honing/dp/B00JGJBIGG/?tag=kitchenpot-20) is a gentle option for that, with fine 1200-grit ceramic. A rod does not replace sharpening. It just stretches the time between sessions.
 
 Cutting surface matters as much as frequency. Glass, stone and plastic boards with hard grooves dull edges quickly. A wood or soft rubber board from our [cutting board guide](/blog/best-cutting-board/) keeps the edge you just made for longer. Small kitchens can get the same benefit from an [over-the-sink cutting board](/blog/best-over-the-sink-cutting-board/) made of wood.
 

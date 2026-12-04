@@ -89,7 +89,7 @@ It is worth it if you have open space above the sink. That usually means a sink 
 
 ### The Racks We Recommend
 
-For a full load, we recommend the [LEPO Over The Sink Dish Drying Rack 2 Tier](https://www.amazon.com/LEPO-Over-Sink-Dish-Drying-Rack-2-Tier/dp/B09S8N4RSR/?tag=kitchenpot-20). Its length adjusts from 25.6 to 33.5 inches, so it fits most single and double sinks. The height adjusts from 20.5 to 24.4 inches. It is stainless steel, has a utensil holder and stands on its own, so it is renter-safe.
+For a full load, we recommend the [SAYZH Over The Sink Dish Drying Rack, 2-Tier](https://www.amazon.com/SAYZH-Adjustable-Utensil-Countertop-Organizer/dp/B09C3J3KFH/?tag=kitchenpot-20). Its length adjusts from 25.5 to 33.5 inches, so it fits sinks up to 33 inches wide. It has a strong metal frame and non-slip feet, and it stands on its own, so it is renter-safe.
 
 If you want a lighter rack from a big brand, the [OXO Good Grips Extendable Over-The-Sink Aluminum Dish Rack](https://www.amazon.com/OXO-Good-Grips-Extendable-Over-Sink-Aluminum-Dish-Rack/dp/B09C7YML48/?tag=kitchenpot-20) extends to span the sink and needs no install. Aluminum does not rust, which matters on a rack that is wet every day.
 
@@ -212,7 +212,7 @@ Use this table to go straight to the right answer.
 
 | Your kitchen | What we would do |
 |---|---|
-| Single sink under a window, no upper cabinet | LEPO 2-tier over-sink rack |
+| Single sink under a window, no upper cabinet | SAYZH 2-tier over-sink rack |
 | Single sink under a low upper cabinet | Roll-up rack plus a silicone mat |
 | Double sink | Umbra Sinkin in the small bowl |
 | Tiny studio, cooking for one | OXO Compact rack or a roll-up rack |

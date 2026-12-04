@@ -38,12 +38,12 @@ A mandoline slices vegetables thinner and more evenly than most people can with 
 
 It is also one of the sharpest tools in the kitchen. The right mandoline is the one with a good guard that you will actually use.
 
-**The short version:** The [de Buyer Kobra Mandoline](https://www.amazon.com/De-Buyer-2011-00-Kobra-Slicer/dp/B001GS7A0S/?tag=kitchenpot-20) is the best mandoline slicer for cooks who slice often. It adjusts from 0.2 mm to 5 mm with a knob in the handle and stands steady on anti-slip legs. For occasional use, the [Kyocera Ceramic Mandoline Adjustable Slicer](https://www.amazon.com/Kyocera-Csn-202-rd-Adjustable-Mandoline-Slicer/dp/B01GY8NIP0/?tag=kitchenpot-20) costs $29 and fits in a drawer.
+**The short version:** The [de Buyer Kobra Mandoline](https://www.amazon.com/De-Buyer-2011-00-Kobra-Slicer/dp/B001GS7A0S/?tag=kitchenpot-20) is the best mandoline slicer for cooks who slice often. It adjusts from 0.2 mm to 5 mm with a knob in the handle and stands steady on anti-slip legs. For occasional use, the [Kyocera Ceramic Mandoline Adjustable Slicer](https://www.amazon.com/Kyocera-Adjustable-Mandoline-Vegetable-Handguard-Red/dp/B000HZBXOA/?tag=kitchenpot-20) costs $29 and fits in a drawer.
 
 ## Our Picks at a Glance
 
 - **Best overall:** [de Buyer Kobra Mandoline](https://www.amazon.com/De-Buyer-2011-00-Kobra-Slicer/dp/B001GS7A0S/?tag=kitchenpot-20)
-- **Best budget:** [Kyocera Ceramic Mandoline Adjustable Slicer](https://www.amazon.com/Kyocera-Csn-202-rd-Adjustable-Mandoline-Slicer/dp/B01GY8NIP0/?tag=kitchenpot-20)
+- **Best budget:** [Kyocera Ceramic Mandoline Adjustable Slicer](https://www.amazon.com/Kyocera-Adjustable-Mandoline-Vegetable-Handguard-Red/dp/B000HZBXOA/?tag=kitchenpot-20)
 - **Best for cabbage and large produce:** [Kyocera Wide Adjustable Mandoline Slicer](https://www.amazon.com/Kyocera-Advanced-Ceramic-Adjustable-Handguard/dp/B005HC80J4/?tag=kitchenpot-20)
 - **Best set:** [Kyocera Multi-Slicer Set](https://www.amazon.com/Kyocera-Advanced-Adjustable-Mandoline-Julienne/dp/B00N2TA4CK/?tag=kitchenpot-20)
 - **Best compact julienne:** [De Buyer Komi Mandoline](https://www.amazon.com/De-Buyer-2018-00-DeBuyer-Mandolin/dp/B07NP6V177/?tag=kitchenpot-20)
@@ -96,7 +96,7 @@ The Amazon listing linked here is model 2011.00. De Buyer USA sells it as 2011.0
 
 [Check Price on Amazon](https://www.amazon.com/De-Buyer-2011-00-Kobra-Slicer/dp/B001GS7A0S/?tag=kitchenpot-20)
 
-## 2. [Kyocera Ceramic Mandoline Adjustable Slicer](https://www.amazon.com/Kyocera-Csn-202-rd-Adjustable-Mandoline-Slicer/dp/B01GY8NIP0/?tag=kitchenpot-20): Best Budget
+## 2. [Kyocera Ceramic Mandoline Adjustable Slicer](https://www.amazon.com/Kyocera-Adjustable-Mandoline-Vegetable-Handguard-Red/dp/B000HZBXOA/?tag=kitchenpot-20): Best Budget
 
 - **Model:** CSN-202, red
 - **Blade:** Zirconium oxide ceramic, made in Japan
@@ -132,7 +132,7 @@ Red is linked here. Kyocera also sells it in black.
 
 **Who should buy it:** Cooks who slice now and then and want a simple, cheap, compact mandoline.
 
-[Check Price on Amazon](https://www.amazon.com/Kyocera-Csn-202-rd-Adjustable-Mandoline-Slicer/dp/B01GY8NIP0/?tag=kitchenpot-20)
+[Check Price on Amazon](https://www.amazon.com/Kyocera-Adjustable-Mandoline-Vegetable-Handguard-Red/dp/B000HZBXOA/?tag=kitchenpot-20)
 
 ## 3. [Kyocera Wide Adjustable Mandoline Slicer](https://www.amazon.com/Kyocera-Advanced-Ceramic-Adjustable-Handguard/dp/B005HC80J4/?tag=kitchenpot-20): Best for Cabbage and Large Produce
 

@@ -43,7 +43,7 @@ It is a specialty pan. You need one only if you cook whole fish. For fillets, a 
 ## Our Picks at a Glance
 
 - **Best overall:** [RSVP International Endurance 18-Inch Fish Poacher](https://www.amazon.com/RSVP-Endurance-Stainless-Poacher-ST-18P/dp/B000F7FX8W/?tag=kitchenpot-20)
-- **Best budget:** [Norpro 18-Inch Stainless Steel Fish Poacher](https://www.amazon.com/Norpro-Stainless-Steel-Poacher-Perforated/dp/B01J060MMA/?tag=kitchenpot-20)
+- **Best budget:** [Norpro 18-Inch Stainless Steel Fish Poacher](https://www.amazon.com/Norpro-Stainless-Steel-Fish-Poacher/dp/B0002IBJG4/?tag=kitchenpot-20)
 - **Best for fillets and small kitchens:** [Misen 4 QT Stainless Steel All-Purpose Pan](https://www.amazon.com/Misen-4-Quart-All-Purpose-Stainless-Steel/dp/B0G5QNN569/?tag=kitchenpot-20)
 
 Every pan above was listed as available on its maker's own store when we checked. Prices are the makers' own and change often.
@@ -89,7 +89,7 @@ At 19.75 inches long, it covers two burners on most stoves. That helps it heat e
 
 [Check Price on Amazon](https://www.amazon.com/RSVP-Endurance-Stainless-Poacher-ST-18P/dp/B000F7FX8W/?tag=kitchenpot-20)
 
-## 2. [Norpro 18-Inch Stainless Steel Fish Poacher](https://www.amazon.com/Norpro-Stainless-Steel-Poacher-Perforated/dp/B01J060MMA/?tag=kitchenpot-20): Best Budget
+## 2. [Norpro 18-Inch Stainless Steel Fish Poacher](https://www.amazon.com/Norpro-Stainless-Steel-Fish-Poacher/dp/B0002IBJG4/?tag=kitchenpot-20): Best Budget
 
 - **Model:** 280
 - **Overall size:** 20.5 x 6.1 x 5 inches
@@ -122,7 +122,7 @@ Norpro recommends hand washing. A soft sponge keeps the mirror finish bright.
 
 **Who should buy it:** Budget buyers who poach whole fish occasionally and want a lid included.
 
-[Check Price on Amazon](https://www.amazon.com/Norpro-Stainless-Steel-Poacher-Perforated/dp/B01J060MMA/?tag=kitchenpot-20)
+[Check Price on Amazon](https://www.amazon.com/Norpro-Stainless-Steel-Fish-Poacher/dp/B0002IBJG4/?tag=kitchenpot-20)
 
 ## 3. [Misen 4 QT Stainless Steel All-Purpose Pan](https://www.amazon.com/Misen-4-Quart-All-Purpose-Stainless-Steel/dp/B0G5QNN569/?tag=kitchenpot-20): Best for Fillets and Small Kitchens
 

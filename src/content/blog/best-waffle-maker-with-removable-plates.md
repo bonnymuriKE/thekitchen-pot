@@ -43,7 +43,7 @@ faq:
   - question: Can you use a waffle maker as a sandwich press?
     answer: Only if it takes flat plates. Waffle grids press a deep pattern into
       bread and squeeze filling into the pockets. Multi-plate machines such as
-      the Black+Decker Morning Meal Station and the G48TD swap the waffle plates
+      the Black+Decker Morning Meal Station and the GreenPan 3-in-1 swap the waffle plates
       for smooth or ribbed ones, so the same base does sandwiches and grilling.
       A fixed-grid waffle iron cannot do that.
   - question: Why do my waffles stick to the removable plates?
@@ -77,7 +77,7 @@ The catch is that "removable" gets thrown around loosely in product listings. So
 
 So every pick below was checked against the manufacturer's own spec page. All six have plates that release by hand and go in the sink.
 
-> **Quick answer:** the [Cuisinart WAF-300P1](https://www.amazon.com/Cuisinart-WAF-300P1-Belgian-Waffle-Maker-with-Pancake-Plates/dp/B00EQT6EBU/?tag=kitchenpot-20) is the best all-rounder, because the plates pop out and a second set turns it into a pancake griddle. For a cheaper flip model, the Hamilton Beach 26031 uses ceramic grids that go in the dishwasher. For classic thin waffles plus a grill, take the Black+Decker G48TD.
+> **Quick answer:** the [Cuisinart WAF-300P1](https://www.amazon.com/Cuisinart-WAF-300P1-Belgian-Waffle-Maker-with-Pancake-Plates/dp/B00EQT6EBU/?tag=kitchenpot-20) is the best all-rounder, because the plates pop out and a second set turns it into a pancake griddle. For a cheaper flip model, the Hamilton Beach 26031 uses ceramic grids that go in the dishwasher. For waffles plus a full grill and griddle, take the GreenPan 3-in-1.
 
 ## Our Picks at a Glance
 
@@ -85,7 +85,7 @@ So every pick below was checked against the manufacturer's own spec page. All si
 - **Best budget Belgian:** [Hamilton Beach 26031 Durathon Removable-Grid Waffle Maker](https://www.amazon.com/Hamilton-Beach-26031-Durathon-Removable-Grid-Waffle-Maker/dp/B07H81RRHJ/?tag=kitchenpot-20)
 - **Best premium:** [All-Clad Gourmet 4-Slice Waffle Maker](https://www.amazon.com/All-Clad-Gourmet-4-Slice-Waffle-Maker/dp/B08JMD5Z6K/?tag=kitchenpot-20)
 - **Best plate-swapping system:** [Black+Decker WM2000SD 3-in-1 Morning Meal Station](https://www.amazon.com/Black-Decker-WM2000SD-3-in-1-Morning-Meal-Station/dp/B07D7DTFM5/?tag=kitchenpot-20)
-- **Best for classic waffles and griddle work:** [Black+Decker G48TD 3-in-1 Waffle Maker and Grill](https://www.amazon.com/Black-Decker-G48TD-3-in-1-Waffle-Maker-and/dp/B01NARYDPA/?tag=kitchenpot-20)
+- **Best for waffles and griddle work:** [GreenPan 3-in-1 Grill, Griddle and Waffle Maker](https://www.amazon.com/Ceramic-Nonstick-Griddle-Waffle-Stainless/dp/B0BTMWFY3Q/?tag=kitchenpot-20)
 - **Best for back-to-back batches:** [Hamilton Beach 26201MN Double Flip Belgian Waffle Maker](https://www.amazon.com/Hamilton-Beach-26201MN-Double-Flip-Belgian-Waffle-Maker/dp/B084P5CCZC/?tag=kitchenpot-20)
 
 ## Side-by-Side Specs
@@ -96,7 +96,7 @@ So every pick below was checked against the manufacturer's own spec page. All si
 | Hamilton Beach 26031 | Belgian, flip | Removable ceramic grids | Adjustable dial | No |
 | All-Clad Gourmet 4-Slice | Belgian, 4 at once | Removable, dishwasher safe | 6 levels | No |
 | Black+Decker WM2000SD | Belgian style, compact | Removable and reversible | None | Grill and sandwich plates |
-| Black+Decker G48TD | Classic depth | Removable and reversible | Adjustable dial | Grill and griddle sides |
+| GreenPan 3-in-1 | Not listed | Removable and reversible, ceramic | Time and temperature knob | Grill and griddle plates |
 | Hamilton Beach 26201MN | Belgian, double flip | Removable, dishwasher safe | Indicator lights only | No |
 
 Note the last column. Two of these are not really waffle makers; they are plate systems that happen to include waffle plates. More on why that matters below.
@@ -261,40 +261,40 @@ The footprint is the headline: 9 inches square and 4 inches tall. That fits in a
 
 [Check Price on Amazon](https://www.amazon.com/Black-Decker-WM2000SD-3-in-1-Morning-Meal-Station/dp/B07D7DTFM5/?tag=kitchenpot-20)
 
-## 5. Black+Decker G48TD: Best for Classic Waffles and Griddle Work
+## 5. GreenPan 3-in-1 Grill, Griddle and Waffle Maker: Best for Waffles and Griddle Work
 
-- **Type:** 3-in-1 waffle maker, contact grill and flat griddle
-- **Plates:** Removable and reversible, nonstick, dishwasher safe
-- **Cooking surface:** 8 by 8 inches closed, double that opened flat
-- **Hinge:** Opens flat to 180 degrees
-- **Controls:** Adjustable temperature dial, drip tray, grease channels
+- **Type:** 3-in-1 waffle maker, contact grill and griddle
+- **Plates:** Removable and reversible grill, griddle and waffle plates, ceramic nonstick
+- **Power:** 1600 watts
+- **Controls:** One knob for time and temperature, with an LED display
+- **Extras:** Removable drip tray, cord wrap, non-skid rubber feet
 
-Most removable-plate waffle makers are Belgian. This one is not, and that is exactly why it is here. The waffle side makes classic shallow waffles with a fine grid, so you can use ordinary pancake-style batter without thinning it.
+This one is a grill and griddle first, with waffle plates in the box. You swap the plates to change jobs, so one base covers pancakes and eggs in the morning and burgers or paninis at lunch.
 
-Flip the plates and you have a grill. Open the hinge to 180 degrees and the two plates lie side by side as one 8 by 16 inch flat griddle. That is enough room for eight servings, or a full breakfast of eggs and bacon.
+At 1600 watts it has more power than most machines in this guide. The plates heat up fast and recover quickly between batches, which matters when you are feeding a family one waffle at a time.
 
-Black+Decker gives you a temperature dial rather than fixed heat, which the waffle side needs. Classic waffles cook in three to five minutes and burn faster than Belgian ones, because there is less batter mass to absorb the heat.
+The knob sets both time and temperature, and the LED display shows what you picked. Waffles need that control. A thin batter burns at the same heat a thick batter needs to cook through.
 
-Owner reviews on this model split along one line. People who bought it as a griddle that also makes waffles are happy. People who wanted a dedicated deep Belgian iron are not, because that is not what it is. Buy it for the flat top and treat the waffles as a bonus. Our guide to [cleaning an electric griddle](/blog/how-to-clean-electric-griddle/) covers the upkeep either way.
+Close the lid for waffles, paninis and burgers. The top plate adjusts to the height of the food, so a thick sandwich still gets even contact top and bottom.
+
+The coating is ceramic nonstick. It wipes clean easily but lasts longest with soft tools and gentle washing. Our guide to [cleaning an electric griddle](/blog/how-to-clean-electric-griddle/) covers the upkeep.
 
 **What we like:**
 
-- Classic-depth waffles that work with normal batter.
-- Plates are removable, reversible and dishwasher safe.
-- Opens flat to an 8 by 16 inch griddle.
-- Adjustable temperature dial.
-- Grease channels and a drip tray.
-- One machine covering three jobs.
+- Grill, griddle and waffle plates all included.
+- 1600 watts for fast heat-up and recovery.
+- Time and temperature control with a display.
+- Removable drip tray and cord wrap.
 
 **What to know before you buy:**
 
-- Not a deep Belgian iron, so pockets are shallow.
-- Black+Decker does not publish a wattage figure.
-- Bigger than a dedicated waffle maker when open.
+- Bigger than a dedicated waffle maker.
+- Ceramic coating needs soft tools to last.
+- GreenPan does not list the waffle depth or plate size.
 
-**Who should buy it:** Cooks who want a flat griddle first and waffles second. It is also the pick if you cook pancakes often, alongside the options in our [griddle pan roundup](/blog/best-griddle-pan-for-pancakes/).
+**Who should buy it:** Cooks who want a grill and griddle first and waffles second. It is also a good pick if you cook pancakes often, alongside the options in our [griddle pan roundup](/blog/best-griddle-pan-for-pancakes/).
 
-[Check Price on Amazon](https://www.amazon.com/Black-Decker-G48TD-3-in-1-Waffle-Maker-and/dp/B01NARYDPA/?tag=kitchenpot-20)
+[Check Price on Amazon](https://www.amazon.com/Ceramic-Nonstick-Griddle-Waffle-Stainless/dp/B0BTMWFY3Q/?tag=kitchenpot-20)
 
 ## 6. Hamilton Beach 26201MN Double Flip: Best for Back-to-Back Batches
 
@@ -410,7 +410,7 @@ Clean the plates while they are still warm, whichever model you buy. Even dishwa
 - **You want a flip model without the premium price:** [Hamilton Beach 26031](https://www.amazon.com/Hamilton-Beach-26031-Durathon-Removable-Grid-Waffle-Maker/dp/B07H81RRHJ/?tag=kitchenpot-20).
 - **You make big batches and want the best crust:** [All-Clad Gourmet 4-Slice](https://www.amazon.com/All-Clad-Gourmet-4-Slice-Waffle-Maker/dp/B08JMD5Z6K/?tag=kitchenpot-20).
 - **Your cupboard is the constraint:** [Black+Decker WM2000SD](https://www.amazon.com/Black-Decker-WM2000SD-3-in-1-Morning-Meal-Station/dp/B07D7DTFM5/?tag=kitchenpot-20).
-- **You want classic waffles and a flat griddle:** [Black+Decker G48TD](https://www.amazon.com/Black-Decker-G48TD-3-in-1-Waffle-Maker-and/dp/B01NARYDPA/?tag=kitchenpot-20).
+- **You want waffles plus a grill and griddle:** [GreenPan 3-in-1](https://www.amazon.com/Ceramic-Nonstick-Griddle-Waffle-Stainless/dp/B0BTMWFY3Q/?tag=kitchenpot-20).
 - **You are feeding a table, not a person:** [Hamilton Beach 26201MN](https://www.amazon.com/Hamilton-Beach-26201MN-Double-Flip-Belgian-Waffle-Maker/dp/B084P5CCZC/?tag=kitchenpot-20).
 
 One last filter, if you are still torn. Count how many weekends a year you will actually make waffles. Under ten, buy the multi-plate system and let it earn its shelf on other jobs. Over ten, buy the dedicated iron and enjoy the deeper pockets.

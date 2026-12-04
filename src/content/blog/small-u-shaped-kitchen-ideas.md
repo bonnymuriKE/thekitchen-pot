@@ -198,7 +198,7 @@ LEDs suit task lighting. They aim their light in one direction and use at least 
 
 ### Light the Inside of the Corners
 
-A blind corner stays dark even with the door open. The [Energizer Rechargeable LED Motion-Sensing Light Bar](https://www.amazon.com/Energizer-Rechargeable-Motion-Sensing-Stick/dp/B0DGJN3BZC/?tag=kitchenpot-20) puts out 200 lumens, turns on when it senses motion, and recharges through USB-C. It mounts with a magnetic strip, so no wiring is needed. That makes it ideal for renters.
+A blind corner stays dark even with the door open. The [Energizer 9.5-Inch Motion Sensor Rechargeable Under Cabinet Light, 2 Pack](https://www.amazon.com/Energizer-Motion-Rechargeable-Cabinet-Lighting/dp/B0HHDP8LJ1/?tag=kitchenpot-20) gives you two slim bars. Each puts out 200 lumens, turns on when it senses motion, and recharges through USB-C. They mount with magnets, so no wiring is needed, and the second bar can light the other end of the U. That makes it ideal for renters.
 
 For the full set of layers, including ceiling, pendant and accent lights, read our [small kitchen lighting ideas](/blog/small-kitchen-lighting-ideas/). Light paint helps too. Our [small kitchen colors](/blog/small-kitchen-colors/) guide shows which shades bounce light into a closed end.
 

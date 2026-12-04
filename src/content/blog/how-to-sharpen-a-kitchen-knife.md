@@ -158,7 +158,7 @@ This is one of the most searched questions, and the honest answer is that a rod 
 
 Pointing the rod down into a towel is far safer than the in-the-air flourish you see on cooking shows. The blade always moves away from your hand.
 
-Steel rods with fine ridges are fine for soft German knives. For anything else, choose ceramic. The [Idahone Fine Ceramic Sharpening Rod](https://www.amazon.com/Idahone-Ceramic-Sharpening-Black-Handle/dp/B01C9L1PC4/?tag=kitchenpot-20) is a 10-inch fine ceramic rod made in the USA. It is gentle enough for hard Japanese steel and removes just a whisper of metal, so it straightens and lightly refreshes the edge in one go. Give the rod a scrub with a damp scouring pad when it turns gray with steel.
+Steel rods with fine ridges are fine for soft German knives. For anything else, choose ceramic. The [Mercer Culinary Ceramic Honing Rod, 10 Inch](https://www.amazon.com/Mercer-Culinary-Ceramic-Knife-Honing/dp/B00JGJBIGG/?tag=kitchenpot-20) is made of fine 1200-grit ceramic, and its nylon handle has a hand guard that stays grippy when wet. It is gentle enough for hard Japanese steel and removes just a whisper of metal, so it straightens and lightly refreshes the edge in one go. Give the rod a scrub with a damp scouring pad when it turns gray with steel.
 
 ## Pull-Through and Electric Sharpeners: When They Make Sense
 

@@ -188,7 +188,7 @@ If none of that works, the pump itself may have failed. At that point the repair
 
 Pods are the expensive part of Keurig ownership and the part people feel worst about throwing away. A reusable filter fixes both.
 
-The [Keurig My K-Cup Universal Reusable Filter](https://www.amazon.com/Keurig-My-K-Cup-Universal-Reusable-Filter/dp/B07TKGJMJT/?tag=kitchenpot-20) is a small mesh basket that sits in the pod holder in place of a K-Cup. You fill it with your own grounds and brew as normal.
+The [Keurig My K-Cup Universal Reusable Filter](https://www.amazon.com/Keurig-Reusable-Ground-Compatible-Classic/dp/B01CU9WU10/?tag=kitchenpot-20) is a small mesh basket that sits in the pod holder in place of a K-Cup. You fill it with your own grounds and brew as normal.
 
 A few things make the difference between a good cup and a muddy one:
 
@@ -199,7 +199,7 @@ A few things make the difference between a good cup and a muddy one:
 
 Grinding your own beans is the bigger upgrade, since ground coffee goes stale within a couple of weeks of opening. A machine with a built-in grinder handles that automatically, and our roundup of the [best coffee maker with a grinder](/blog/best-coffee-maker-with-a-grinder/) covers the options. Keep whatever you buy in a sealed container, not the bag it came in, and these [airtight food storage containers](/blog/best-airtight-food-storage-containers/) work well for beans.
 
-[Check Price on Amazon](https://www.amazon.com/Keurig-My-K-Cup-Universal-Reusable-Filter/dp/B07TKGJMJT/?tag=kitchenpot-20) [Shop Coffee at Equator Coffees](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=how-to-use-a-keurig-coffee-maker&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fcollections%2Fcoffees)
+[Check Price on Amazon](https://www.amazon.com/Keurig-Reusable-Ground-Compatible-Classic/dp/B01CU9WU10/?tag=kitchenpot-20) [Shop Coffee at Equator Coffees](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=how-to-use-a-keurig-coffee-maker&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fcollections%2Fcoffees)
 
 ## What a Keurig Cannot Do
 

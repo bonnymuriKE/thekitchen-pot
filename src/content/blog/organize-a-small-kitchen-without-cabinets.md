@@ -142,7 +142,7 @@ Here is the setup we recommend:
 - **Silverware:** In a caddy on the counter or in a drawer insert on a cart.
 - **Extra dishes:** In a lidded bin on a high shelf. Lids keep dust and grease off the things you rarely use.
 
-A rack over the sink does two jobs. It dries plates and stores them in the same spot, with no drilling. The [LEPO Over The Sink Dish Drying Rack](https://www.amazon.com/LEPO-Over-Sink-Dish-Drying-Rack-2-Tier/dp/B09S8N4RSR/?tag=kitchenpot-20) has two stainless tiers and stretches from 25.6 to 33.5 inches, so it fits most sinks. If you want something lighter, the [OXO Good Grips Extendable Over-The-Sink Aluminum Dish Rack](https://www.amazon.com/OXO-Good-Grips-Extendable-Over-Sink-Aluminum-Dish-Rack/dp/B09C7YML48/?tag=kitchenpot-20) is aluminum, so it will not rust.
+A rack over the sink does two jobs. It dries plates and stores them in the same spot, with no drilling. The [SAYZH Over The Sink Dish Drying Rack](https://www.amazon.com/SAYZH-Adjustable-Utensil-Countertop-Organizer/dp/B09C3J3KFH/?tag=kitchenpot-20) has two tiers and stretches from 25.5 to 33.5 inches, so it fits most sinks. If you want something lighter, the [OXO Good Grips Extendable Over-The-Sink Aluminum Dish Rack](https://www.amazon.com/OXO-Good-Grips-Extendable-Over-Sink-Aluminum-Dish-Rack/dp/B09C7YML48/?tag=kitchenpot-20) is aluminum, so it will not rust.
 
 An [over-the-sink cutting board](/blog/best-over-the-sink-cutting-board/) adds prep space without taking up any shelf at all. If you are thinking about plates, our explainer on [what ceramic dinnerware is](/blog/what-is-ceramic-dinnerware/) helps you pick sets that stack tightly. Lighter, thinner dishes are easier on open shelves too.
 

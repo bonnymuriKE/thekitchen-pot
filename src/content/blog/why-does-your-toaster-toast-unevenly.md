@@ -104,7 +104,7 @@ For crumbs or off-center bread, there's nothing to repair. You just fix the habi
 
 For a genuinely failing heating element, repair is technically possible on some models, but it usually means opening the toaster and tracking down a specific part. For most people, by the time an element is failing, the toaster has had a long life already, and a new one is the more practical choice.
 
-If you're shopping for a replacement, look for one with a dedicated single-slice setting if you often toast just one piece. It's a small feature that directly solves the most common cause of "uneven" toast that isn't actually a defect at all. The [Cuisinart CPT-160P1 Metal Classic Toaster](https://www.amazon.com/Cuisinart-2-Slice-Custom-Select-Toaster/dp/B0CH7943LJ/?tag=kitchenpot-20) includes exactly this kind of single-slice adjustment, built specifically to even out heat when you're only toasting one piece of bread.
+If you're shopping for a replacement, look for one with a dedicated single-slice setting if you often toast just one piece. It's a small feature that directly solves the most common cause of "uneven" toast that isn't actually a defect at all. If you mostly toast two slices at a time, the [Cuisinart CPT-160P1 Metal Classic Toaster](https://www.amazon.com/Cuisinart-CPT-160-Classic-2-Slice-Stainless/dp/B0000A1ZN0/?tag=kitchenpot-20) is a simple, sturdy pick. It has six browning settings, reheat, defrost and bagel buttons, and wide 1.5-inch slots that fit thick bread without squeezing it.
 
 ## Listen to It, Not Just Look at It
 

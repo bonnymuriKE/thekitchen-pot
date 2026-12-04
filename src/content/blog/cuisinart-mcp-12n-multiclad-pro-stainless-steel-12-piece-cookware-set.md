@@ -66,7 +66,7 @@ This review covers the build, what you get, how it cooks and how it compares to 
 
 That is six cooking vessels plus a steamer. The mix covers most daily cooking: eggs and sautéing in the skillets, rice and sauces in the saucepans, braises in the sauté pan and pasta or soup in the stockpot.
 
-The main gap is a 12-inch skillet. If you often cook for four, you will want one. Cuisinart sells the [MultiClad Pro 12-inch skillet with helper handle](https://www.amazon.com/Cuisinart-Multiclad-Stainless-12-Piece-Cookware/dp/B08XWSS82T/?tag=kitchenpot-20) bundled with this set.
+The main gap is a 12-inch skillet. If you often cook for four, you will want one. Cuisinart sells the [MultiClad Pro 12-inch skillet with helper handle](https://www.amazon.com/Cuisinart-MCP22-30HN-MultiClad-Stainless-12-Inch/dp/B009P485FY/?tag=kitchenpot-20) on its own, in the same triple-ply build as this set.
 
 ## How It Is Built
 

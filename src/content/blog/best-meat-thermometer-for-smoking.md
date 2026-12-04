@@ -48,7 +48,7 @@ You need to track two numbers: the meat and the smoker. The best thermometers fo
 - **Best multi-probe value:** [Inkbird IBT-4XS Bluetooth Thermometer](https://www.amazon.com/Inkbird-Wireless-Thermometer-Grilling-Rechargeable/dp/B076QDC5VL/?tag=kitchenpot-20)
 - **Best wired alarm (no app):** [ThermoWorks ChefAlarm](https://www.amazon.com/ThermoWorks-ChefAlarm-Cooking-Alarm-Thermometer/dp/B00EHNH3RY/?tag=kitchenpot-20)
 - **Best budget dual probe:** [TempPro TP17 Dual Probe Thermometer](https://www.amazon.com/ThermoPro-TP-17-Digital-Backlight-Thermometer/dp/B07477NMF4/?tag=kitchenpot-20)
-- **Best instant-read for spot checks:** [TempPro TP622W Lightning Instant-Read Thermometer](https://www.amazon.com/TempPro-TP622W-Lightning-Instant-Read-Thermometer/dp/B0HGXLBP4Y/?tag=kitchenpot-20)
+- **Best instant-read for spot checks:** [TempPro Lightning TP622 Instant-Read Thermometer](https://www.amazon.com/ThermoPro-Lightning-Thermometer-Calibratable-Ambidextrous/dp/B0BBR2RL6X/?tag=kitchenpot-20)
 
 Every thermometer above was listed as available on its maker's own store when we checked. Prices are the makers' own and change often.
 
@@ -60,7 +60,7 @@ Every thermometer above was listed as available on its maker's own store when we
 | Inkbird IBT-4XS | Wired probes, Bluetooth base | 4 | Up to 150 ft Bluetooth | $52.99 |
 | ThermoWorks ChefAlarm | Wired probe, alarm unit | 1 | No wireless | $51.75 (sale) |
 | TempPro TP17 | Wired probes | 2 | No wireless | $29.99 |
-| TempPro TP622W | Instant-read | Folding probe | Handheld | $34.99 |
+| TempPro Lightning TP622 | Instant-read | Folding probe | Handheld | $69.99 |
 
 ## 1. [TempPro TempSpike Pro TP980 Wireless Meat Thermometer](https://www.amazon.com/TempPro-TempSpike-TP980-Wireless-Thermometer/dp/B0HGXHV8M6/?tag=kitchenpot-20): Best Overall
 
@@ -270,17 +270,16 @@ It has no wireless connection. You check it at the smoker. For the price, it is 
 
 [Check Price on Amazon](https://www.amazon.com/ThermoPro-TP-17-Digital-Backlight-Thermometer/dp/B07477NMF4/?tag=kitchenpot-20)
 
-## 7. [TempPro TP622W Lightning Instant-Read Thermometer](https://www.amazon.com/TempPro-TP622W-Lightning-Instant-Read-Thermometer/dp/B0HGXLBP4Y/?tag=kitchenpot-20): Best Instant-Read for Spot Checks
+## 7. [TempPro Lightning TP622 Instant-Read Thermometer](https://www.amazon.com/ThermoPro-Lightning-Thermometer-Calibratable-Ambidextrous/dp/B0BBR2RL6X/?tag=kitchenpot-20): Best Instant-Read for Spot Checks
 
-- **Speed:** 0.1-second read, per TempPro
+- **Speed:** Full reading in about 1 second, per TempPro
 - **Accuracy:** ±0.5°F
-- **Warranty:** 10 years, per TempPro's listing
-- **Color:** Red
-- **Maker's price:** $34.99, available
+- **Display:** Rotates 180 degrees, with auto wake and sleep
+- **Build:** IP67 waterproof, folding probe
 
 A leave-in probe tells you the temperature at one spot. An instant-read thermometer lets you check several spots fast. That matters on a brisket, where the flat and the point cook at different speeds.
 
-TempPro lists a 0.1-second read and ±0.5°F accuracy. Probe the thickest part, then a few other spots, before you pull the meat.
+TempPro lists a full reading in about one second and ±0.5°F accuracy. The display turns to face you, so it reads the right way up from either hand. Probe the thickest part, then a few other spots, before you pull the meat.
 
 It is also the tool for checking chicken pieces, ribs and sausages, where a leave-in probe is awkward.
 
@@ -288,7 +287,7 @@ It is also the tool for checking chicken pieces, ribs and sausages, where a leav
 
 - Very fast reads
 - ±0.5°F accuracy, per TempPro
-- 10-year warranty, per TempPro
+- Waterproof, so it rinses clean under the tap
 - Checks several spots quickly
 
 **What to know before you buy:**
@@ -298,7 +297,7 @@ It is also the tool for checking chicken pieces, ribs and sausages, where a leav
 
 **Who should buy it:** Every smoker, as a second thermometer for checking doneness.
 
-[Check Price on Amazon](https://www.amazon.com/TempPro-TP622W-Lightning-Instant-Read-Thermometer/dp/B0HGXLBP4Y/?tag=kitchenpot-20)
+[Check Price on Amazon](https://www.amazon.com/ThermoPro-Lightning-Thermometer-Calibratable-Ambidextrous/dp/B0BBR2RL6X/?tag=kitchenpot-20)
 
 ## Wireless vs Wired Thermometers for Smoking
 
@@ -397,7 +396,7 @@ Go with the **ThermoWorks ChefAlarm** if you want a simple, loud, no-app alarm.
 
 Choose the **TempPro TP17** if you want meat and pit temps on a tight budget.
 
-Add the **TempPro TP622W** to any setup for fast spot checks.
+Add the **TempPro Lightning TP622** to any setup for fast spot checks.
 
 ## Related Guides
 
