@@ -14,6 +14,7 @@ import react from "@astrojs/react";
 import rehypeStringify from 'rehype-stringify'
 import rehypeSlug from 'rehype-slug'
 import rehypeProductBlocks from './src/lib/rehypeProductBlocks.mjs'
+import rehypeAmazonImages from './src/lib/rehypeAmazonImages.mjs'
    function rehypeLinksNewTab() {
      return (tree) => {
        function visit(node) {
@@ -74,7 +75,7 @@ export default defineConfig({
   markdown: {
 
     remarkPlugins: [ ],
-    rehypePlugins: [rehypeSlug, rehypeProductBlocks, rehypeLinksNewTab, rehypeStringify],
+    rehypePlugins: [rehypeSlug, rehypeProductBlocks, rehypeAmazonImages, rehypeLinksNewTab, rehypeStringify],
     shikiConfig: {
       // Choose from Shiki's built-in themes (or add your own)
       // https://shiki.style/themes
