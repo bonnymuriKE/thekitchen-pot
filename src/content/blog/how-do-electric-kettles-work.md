@@ -8,6 +8,7 @@ slug: how-do-electric-kettles-work
 pubDate: 2022-10-03
 modDate: 2026-09-24
 image: ""
+coverAsin: B07T1CH2HH
 category: Small Appliances
 author: Boniface Muriuki
 authorImage: ""

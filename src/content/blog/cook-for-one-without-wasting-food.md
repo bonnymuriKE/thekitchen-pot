@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B0F5BVX7HM
 coverAlt: "A small apartment counter with a cutting board holding half a roast chicken, a bunch of parsley in a herb keeper, a small cast iron skillet and three labeled single-portion containers"
 excerpt: "Cooking for one wastes food when every recipe buys its own ingredients. Plan so each ingredient feeds three meals, store produce so it lasts, and cook in small pans. Here is the full system, with a sample week."
 description: "How to cook for one person without wasting food: plan so each ingredient feeds three meals, store produce so it lasts, cook small and freeze your portions."

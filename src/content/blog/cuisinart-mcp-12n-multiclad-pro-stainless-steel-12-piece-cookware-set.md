@@ -8,6 +8,7 @@ slug: cuisinart-mcp-12n-multiclad-pro-stainless-steel-12-piece-cookware-set
 pubDate: 2021-02-28
 modDate: 2026-10-07
 image: ""
+coverAsin: B009JXPS6U
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

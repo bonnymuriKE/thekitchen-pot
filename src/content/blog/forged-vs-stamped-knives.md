@@ -8,6 +8,7 @@ slug: forged-vs-stamped-knives
 pubDate: 2021-01-30
 modDate: 2026-10-07
 image: ""
+coverAsin: B07H4SNQD2
 category: Kitchenware
 author: Boniface Muriuki
 authorImage: ""

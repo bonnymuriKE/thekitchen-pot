@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B001E2864K
 coverAlt: "A small apartment kitchen mid-declutter, with three labeled boxes marked keep, donate and toss on the floor and a nearly clear counter holding only a kettle and a cutting board"
 excerpt: "Most small kitchens are not short on storage. They are holding too much. Here is our cull-first process, with clear keep and toss rules for every category, before you spend a cent on organizers."
 description: "How to declutter a kitchen step by step: clear the counters, then utensils, cabinets, pantry and fridge, use keep and toss rules, then buy organizers last."

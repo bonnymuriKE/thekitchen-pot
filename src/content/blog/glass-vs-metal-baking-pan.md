@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B0029JOC6I
 coverAlt: "A clear glass 9x13 baking dish of lasagna next to a light aluminum 9x13 pan of brownies and a cream ceramic baker on a small kitchen counter, with an oven thermometer between them"
 excerpt: "Glass and metal pans bake the same batter in different ways. Here is how each one handles heat, when to drop the oven 25°F, how bake times shift, and which pan to grab for brownies, cake, bread, lasagna, pie and roasting."
 description: "Glass vs metal baking pan: how each bakes, when to lower the oven 25°F for glass, how bake times change, glass safety rules and the best pan for each bake."

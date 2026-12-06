@@ -6,6 +6,7 @@ pubDate: 2026-09-28
 modDate: 2026-09-28
 author: Boniface Muriuki
 image: ""
+coverAsin: B00E4WPVUY
 excerpt: Electric coil burners are slow, uneven, and hard on thin pans. The right
   cookware fixes most of that. Here's how to choose pans for a coil stove, how
   to test for flatness, and how to cook well on burners that lag behind you.

@@ -6,6 +6,7 @@ pubDate: 2026-10-02
 modDate: 2026-10-02
 author: boniface-muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B00FDOON8S
 excerpt: If your building bans open flame, the fuel choice is already made for
   you. If it doesn't, here's the real cost of running a gas grill versus an
   electric one, plus which one actually makes sense for a balcony.

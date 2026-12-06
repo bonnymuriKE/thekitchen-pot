@@ -8,6 +8,7 @@ slug: hexclad-hybrid-cookware-review
 pubDate: 2021-03-07
 modDate: 2026-09-22
 image: ""
+coverAsin: B0CVH8FXKB
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

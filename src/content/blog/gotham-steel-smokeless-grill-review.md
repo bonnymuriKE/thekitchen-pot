@@ -11,6 +11,7 @@ slug: gotham-steel-smokeless-grill-review
 pubDate: 2021-01-24
 modDate: 2026-09-29
 image: /images/Gotham-Steel-Smokeless-Grill.jpg
+coverAsin: B0C8VHBBZK
 description: "Gotham Steel Smokeless Grill review: how its downdraft fan
   actually works, where the smokeless claim fails, and three current indoor
   grills to buy instead."

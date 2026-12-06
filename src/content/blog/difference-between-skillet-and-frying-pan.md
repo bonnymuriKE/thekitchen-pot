@@ -8,6 +8,7 @@ slug: difference-between-skillet-and-frying-pan
 pubDate: 2020-06-03
 modDate: 2026-09-24
 image: ""
+coverAsin: B00JAP2IPQ
 category: Pans And Pots
 author: Boniface Muriuki
 authorImage: ""

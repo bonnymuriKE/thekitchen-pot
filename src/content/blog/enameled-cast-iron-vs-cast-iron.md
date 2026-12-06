@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B00006JSUA
 coverAlt: "A cream-lined enameled cast iron Dutch oven of beef stew beside a black bare cast iron skillet with seared chicken thighs on a small gas stove"
 excerpt: "Same iron, different surface. Here is how enameled and bare cast iron differ on acidic food, searing, sticking, chipping, heat limits, dishwashers and price, and which one to buy for each pot and dish."
 description: "Enameled cast iron vs cast iron: seasoning, tomato sauce, searing, chips, heat limits and price compared, and which one to buy for a skillet or Dutch oven."

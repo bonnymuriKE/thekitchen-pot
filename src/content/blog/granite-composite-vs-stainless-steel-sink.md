@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B07FKS1BF1
 coverAlt: "Two kitchen sinks side by side: a matte black granite composite single bowl and a brushed stainless steel single bowl, each under a pull-down faucet"
 excerpt: "Composite is quiet, hard and colorful. Stainless is light, cheap to replace and almost impossible to break. Here is how the two sinks really differ on chips, dents, heat, stains, noise, weight and cost, and which one fits your kitchen."
 description: "Granite composite vs stainless steel sink: how chips, dents, heat, stains, noise, weight, install and cost compare, and which sink suits your kitchen best."

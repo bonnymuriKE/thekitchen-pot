@@ -6,6 +6,7 @@ pubDate: 2026-10-02
 modDate: 2026-10-02
 author: boniface-muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B09ZLT4FZJ
 excerpt: A recipe that works perfectly in a metal pan can turn out overbaked at
   the edges in glass, even at the exact same temperature and time. Here's why
   the material actually changes the outcome, and which one belongs in your oven

@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B009HBKQ16
 coverAlt: "A small apartment kitchen counter with a skillet, a saucepan, a chef's knife on a cutting board, glass storage containers and a printed checklist"
 excerpt: "A first kitchen needs fewer things than the store aisles suggest. Here is a first apartment kitchen essentials list in priority order, from day-one basics to the gear that can wait, plus what to skip."
 description: "First apartment kitchen essentials list in priority order: the pans, knives, prep tools, storage and small appliances to buy first, and the things to skip."

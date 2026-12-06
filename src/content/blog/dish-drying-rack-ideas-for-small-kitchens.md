@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B09C3J3KFH
 coverAlt: "A narrow apartment kitchen with a stainless roll-up dish rack laid across a single-bowl sink, clean plates drying on it and a clear counter on both sides"
 excerpt: "The dish rack is often the biggest thing on a small kitchen counter. Here is where to put it, which over-sink, roll-up, in-sink and fold-flat racks free the most space, and how to keep any rack clean."
 description: "Dish drying rack ideas for small kitchens: where to put it, which over-sink, roll-up, in-sink and fold-flat racks free counter, and how to stop the mildew."

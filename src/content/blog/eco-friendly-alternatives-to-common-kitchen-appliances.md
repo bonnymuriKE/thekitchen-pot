@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-10-07
 author: Boniface Muriuki
 image: ""
+coverAsin: B0G8D55GS6
 coverAlt: "A French press, a ceramic pour-over dripper, a stovetop kettle and a countertop compost bin on a small kitchen counter"
 excerpt: "Many everyday kitchen appliances have a simpler, lower-impact alternative that is also smaller and cheaper. Here are seven practical swaps from RealPero, Hario, Presto, OXO, Zulay and Stasher, what each replaces, and when the swap is not worth it."
 description: "Eco-friendly alternatives to common kitchen appliances: seven swaps, from a French press and pour-over cone to a stovetop pressure cooker and compost bins."

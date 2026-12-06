@@ -10,6 +10,7 @@ slug: griswold-cast-iron-skillet-review
 pubDate: 2021-02-07
 modDate: 2026-09-30
 image: /images/Griswold-cast-iron-skillet-size-10-1.jpg
+coverAsin: B097QC2WBY
 description: "Griswold cast iron skillet review: Griswold stopped making
   skillets in 1957. How to buy a real vintage one safely, plus 5 new skillets
   with that same feel."

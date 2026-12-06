@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B004L9L42O
 coverAlt: "A narrow galley kitchen with white cabinets on both walls, warm under-cabinet lights, a clear aisle and a bright window at the far end"
 excerpt: "A galley kitchen can be the hardest-working room in a small home. These ideas cover the right aisle width, a hot side and a wet side, storage on every wall, smart microwave spots and light that ends the tunnel feel."
 description: "Galley kitchen ideas for narrow rooms: ideal aisle width, a hot side and wet side layout, storage on every wall, microwave spots and lighting for each run."
