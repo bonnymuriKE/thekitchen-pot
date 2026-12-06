@@ -8,6 +8,7 @@ slug: how-to-clean-stainless-steel-pans
 pubDate: 2020-09-09
 modDate: 2026-09-22
 image: ""
+coverAsin: B000QYLEBE
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

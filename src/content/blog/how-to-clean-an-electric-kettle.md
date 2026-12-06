@@ -10,6 +10,7 @@ slug: how-to-clean-an-electric-kettle
 pubDate: 2021-02-01
 modDate: 2026-09-22
 image: /images/Clean-an-electrric-kettle-1-scaled.jpg
+coverAsin: B0BZHQFWJX
 description: How to clean an electric kettle and clear the limescale inside it,
   using citric acid or white vinegar, plus how often to descale for your water's
   hardness.

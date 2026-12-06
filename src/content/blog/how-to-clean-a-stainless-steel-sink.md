@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B01NAWQB33
 coverAlt: "Brushed stainless steel kitchen sink wiped dry and gleaming, with a box of baking soda, a blue non-scratch sponge and a folded microfiber cloth on the edge"
 excerpt: "A daily 30-second habit, a weekly baking soda scrub with the grain, and the right fix for cloudy film, rust spots, scratches and a smelly drain, plus the cleaners that quietly ruin stainless steel."
 description: "How to clean a stainless steel sink: a nightly rinse and dry, a weekly baking soda scrub with the grain, and fixes for dull film, rust spots and scratches."

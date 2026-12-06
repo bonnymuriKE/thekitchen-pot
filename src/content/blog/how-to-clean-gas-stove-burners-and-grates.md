@@ -6,6 +6,7 @@ pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
 image: ""
+coverAsin: B003M8GMS6
 coverAlt: "Cast iron gas stove grates and burner caps soaking in a sink of soapy water next to a clean gas cooktop with steady blue flames"
 excerpt: "A yellow flame or a burner that clicks and will not light usually means dirt in the wrong place. Here is how to take apart, soak, unclog, dry and refit gas burners and grates the right way."
 description: "How to clean gas stove burners and grates: soak caps and grates, clear clogged ports with a pin, clean the igniter, and dry it all for a steady blue flame."

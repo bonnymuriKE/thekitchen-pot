@@ -8,6 +8,7 @@ slug: how-to-cook-frozen-french-fries-in-an-air-fryer
 pubDate: 2020-06-28
 modDate: 2026-09-22
 image: ""
+coverAsin: B0815KJCM1
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

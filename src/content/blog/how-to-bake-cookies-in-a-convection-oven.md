@@ -8,6 +8,7 @@ slug: how-to-bake-cookies-in-a-convection-oven
 pubDate: 2020-06-01
 modDate: 2026-09-22
 image: ""
+coverAsin: B0049C2S32
 category: How To Guides
 author: Boniface Muriuki
 authorBio: Boniface Muriuki is the founder and editor of The Kitchen Pot, where he writes about making small kitchens, apartments, and studios work better.

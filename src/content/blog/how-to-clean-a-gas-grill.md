@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B087QR4DHK
 coverAlt: "Gas grill with the lid open, grates and flavorizer bars laid out on a patio table beside a bristle-free brush, a bamboo scraper and a bucket of soapy water"
 excerpt: "A five-minute routine after every cook and a proper deep clean once or twice a season. Grates by material, burners, grease tray, firebox, exterior and a soapy-water leak check, in the right order."
 description: "How to clean a gas grill inside and out: a quick clean after every cook, plus a seasonal deep clean of grates, burners, firebox, grease tray and gas hoses."

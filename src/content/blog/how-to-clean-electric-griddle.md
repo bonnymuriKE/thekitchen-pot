@@ -8,6 +8,7 @@ slug: how-to-clean-electric-griddle
 pubDate: 2020-05-31
 modDate: 2026-09-22
 image: ""
+coverAsin: B005FYF3OY
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

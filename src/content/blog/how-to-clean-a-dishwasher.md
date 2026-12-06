@@ -10,6 +10,7 @@ slug: how-to-clean-a-dishwasher
 pubDate: 2020-11-01
 modDate: 2026-09-22
 image: /images/how-to-clean-a-dishwasher-filter-t1.jpg
+coverAsin: B002R0DXQE
 description: "How to clean a dishwasher the right way: pull out the filter,
   clear the blocked spray arms, wipe the door seal, then fix smells, film and
   hard water scale."

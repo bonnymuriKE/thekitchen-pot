@@ -6,6 +6,7 @@ pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
 image: ""
+coverAsin: B00T3C8NBE
 coverAlt: "Open oven door with a white baking soda paste spread across the dark enamel walls, a spray bottle of vinegar and rubber gloves on the counter beside it"
 excerpt: "Baking soda overnight, a safe way to use oven cleaner, when the self-clean cycle is a bad idea, and how to get racks, door glass and the gaps between the panes clean without wrecking anything."
 description: "How to clean an oven the easy way: baking soda and vinegar overnight, safe oven cleaner use, self-clean and steam cycles, plus racks, the glass and gasket."

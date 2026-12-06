@@ -8,6 +8,7 @@ slug: how-to-clean-ceramic-pan
 pubDate: 2020-09-04
 modDate: 2026-09-22
 image: ""
+coverAsin: B07M6R4LPN
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

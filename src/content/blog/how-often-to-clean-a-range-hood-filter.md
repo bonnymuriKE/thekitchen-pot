@@ -6,6 +6,7 @@ pubDate: 2026-09-28
 modDate: 2026-09-28
 author: boniface-muriuki
 image: ""
+coverAsin: B07BT5H4XP
 excerpt: A greasy range hood filter doesn't just look bad. It actually stops
   doing its job, pulling less air and letting more smoke and odor into your
   kitchen. Here's how often to clean it, the signs you're overdue, and the

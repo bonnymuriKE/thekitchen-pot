@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B00006JSUB
 coverAlt: "A thick ribeye with a deep brown crust resting on a wooden board next to a black cast iron skillet holding melted butter, garlic cloves and thyme sprigs"
 excerpt: "A dry surface, a properly hot pan and a thermometer are what give steak a dark crust and a pink middle. Here is how to cook steak in a cast iron skillet on the stove, with butter, or finished in the oven."
 description: "How to cook steak in a cast iron skillet with a dark crust: when to salt it, how to preheat, sear time, butter basting, the oven finish and doneness temps."

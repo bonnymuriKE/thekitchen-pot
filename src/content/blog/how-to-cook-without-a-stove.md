@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B006CVVA7I
 coverAlt: "A small studio counter with an induction burner, a mini rice cooker, an electric kettle and a compact air fryer spaced apart on an open countertop, with a bowl of rice and steamed vegetables in front"
 excerpt: "No stove, no oven, no problem. Here is which plug-in appliance cooks what, how to make pasta, rice and eggs without a burner, and how to run it all safely in a small apartment or dorm."
 description: "How to cook without a stove: which plug-in appliances cook what, how to make pasta, rice and eggs without a burner, and how to use them safely in a studio."

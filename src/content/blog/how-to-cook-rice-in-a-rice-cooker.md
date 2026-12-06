@@ -8,6 +8,7 @@ slug: how-to-cook-rice-in-a-rice-cooker
 pubDate: 2021-02-03
 modDate: 2026-09-22
 image: ""
+coverAsin: B00007J5U7
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

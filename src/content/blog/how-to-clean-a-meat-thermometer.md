@@ -10,6 +10,7 @@ slug: how-to-clean-a-meat-thermometer
 pubDate: 2022-01-18
 modDate: 2026-09-22
 image: /images/Clean-a-Meat-Thermometer.jpg
+coverAsin: B09FLTW388
 description: "How to clean a meat thermometer after raw meat: wash the probe in
   hot, soapy water, sanitize it, and keep water out of the case on digital and
   dial models."

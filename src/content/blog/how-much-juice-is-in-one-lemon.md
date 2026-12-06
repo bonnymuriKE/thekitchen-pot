@@ -8,6 +8,7 @@ slug: how-much-juice-is-in-one-lemon
 pubDate: 2021-02-09
 modDate: 2026-10-07
 image: ""
+coverAsin: B002XOB0P0
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

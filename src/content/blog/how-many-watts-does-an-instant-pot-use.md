@@ -8,6 +8,7 @@ slug: how-many-watts-does-an-instant-pot-use
 pubDate: 2021-12-19
 modDate: 2026-09-22
 image: ""
+coverAsin: B00009MDBU
 category: Small Appliances
 author: Boniface Muriuki
 authorImage: ""

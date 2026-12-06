@@ -8,6 +8,7 @@ slug: how-to-cook-sausages-in-the-oven
 pubDate: 2021-02-02
 modDate: 2026-09-22
 image: ""
+coverAsin: B000G0KJG4
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

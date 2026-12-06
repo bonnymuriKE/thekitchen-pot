@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B004QJVU78
 coverAlt: "A small open fridge with clear glass containers of leftovers on the middle shelf, each with a dated label, a fridge thermometer hanging from the shelf and a stack of flat freezer bags in the door"
 excerpt: "Cooked leftovers last 3 to 4 days in the fridge and stay safe for good in a 0°F freezer. Here is our food-by-food chart, the cooling and reheating rules, and a simple labeling system that stops waste in a small household."
 description: "How long do leftovers last? Most cooked leftovers keep 3 to 4 days in the fridge and stay safe frozen at 0°F. Use our chart, plus cooling and reheat rules."

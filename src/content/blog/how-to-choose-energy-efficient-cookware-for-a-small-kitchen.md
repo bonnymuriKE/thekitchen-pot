@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-10-07
 author: Boniface Muriuki
 image: ""
+coverAsin: B00JAQ4DNU
 coverAlt: "A flat-bottomed saucepan with a tight lid on an induction burner next to a stacked bamboo steamer and a pressure cooker"
 excerpt: "The pots you cook in waste or save energy every time you use them. Here are the rules that matter, from flat bases and tight lids to matching pan size to the burner, plus seven efficient pieces from Tramontina, Lodge, Presto, Misen, Joyce Chen, All-Clad and GreenPan."
 description: "How to choose energy-efficient cookware for a small kitchen: flat bases, tight lids, the right pan sizes and induction-ready materials, plus 7 pans to buy."

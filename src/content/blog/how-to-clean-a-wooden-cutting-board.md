@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B0000CFV4K
 coverAlt: "A wooden cutting board being scrubbed with coarse salt and half a lemon beside a sink, with a brush and a bottle of mineral oil nearby"
 excerpt: "Garlic smell, beet stains, raw chicken, black spots, a board that rocks on the counter. Here is how to clean a wooden cutting board for every one of those problems, and when it is time to let it go."
 description: "How to clean a wooden cutting board: wash it daily, sanitize after raw chicken, lift stains and smells with salt and lemon, and fix mold, warps and cracks."

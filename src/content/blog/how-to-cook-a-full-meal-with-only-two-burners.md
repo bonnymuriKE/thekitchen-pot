@@ -6,6 +6,7 @@ pubDate: 2026-09-27
 modDate: 2026-09-27
 author: Boniface Muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B00080QJYI
 excerpt: A two-burner stove feels limiting until you learn to sequence your
   cooking instead of spreading it out. Here's how to plan, pick cookware, and
   time a full meal, main and side included, using just two burners and

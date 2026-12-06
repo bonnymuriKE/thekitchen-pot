@@ -8,6 +8,7 @@ slug: how-does-a-meat-tenderizer-work
 pubDate: 2020-11-21
 modDate: 2026-10-07
 image: ""
+coverAsin: B08Q28WQ72
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""
