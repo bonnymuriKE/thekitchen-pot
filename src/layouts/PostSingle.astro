@@ -38,7 +38,7 @@ interface Author {
 
 // End of Author Import
 
-const { frontmatter, entry, headings = [] } = Astro.props;
+const { frontmatter, entry, headings = [], coverProduct = null } = Astro.props;
 const showToc = frontmatter.showTableOfContents !== false;
 const hasFaq = !!(frontmatter.faq && frontmatter.faq.length > 0);
 
@@ -172,7 +172,20 @@ const { tags } = frontmatter; // Assuming you're using frontmatter to get articl
       </div>
     </header>
 
-{frontmatter.image && (
+{coverProduct ? (
+  <figure class="cover-product">
+    <a href={coverProduct.link} target="_blank" rel="nofollow sponsored noopener" class="cover-product-link">
+      <img
+        src={coverProduct.url}
+        alt={coverProduct.name}
+        width={coverProduct.width}
+        height={coverProduct.height}
+        loading="eager"
+        class="cover-product-img"
+      />
+    </a>
+  </figure>
+) : frontmatter.image && (
   <img
     src={frontmatter.image}
     alt={frontmatter.title}
