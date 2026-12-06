@@ -59,7 +59,7 @@ const pageNumbers = Array.from(
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
       {posts.map((post) => (
         <div class="bg-white shadow-md rounded-lg overflow-hidden transition-transform hover:scale-[1.02] duration-200">
-          <div class="aspect-video overflow-hidden">
+          <a href={`/blog/${post.id}/`} tabindex="-1" aria-hidden="true" class="block aspect-video overflow-hidden">
             <img
               src={coverPhotos.get(post.id) ?? getCoverImage(post.data.image, post.data.category)}
               width="800"
@@ -68,7 +68,7 @@ const pageNumbers = Array.from(
               alt={post.data.title}
               class={`w-full h-full ${coverPhotos.has(post.id) ? 'object-contain bg-white p-4' : 'object-cover'}`}
             />
-          </div>
+          </a>
           <div class="p-4">
             <h2 class="text-xl font-semibold mb-2 line-clamp-2">
               <a href={`/blog/${post.id}/`} class="text-golf-secondary">{post.data.title}</a>
