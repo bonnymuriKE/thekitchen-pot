@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B0F7RB5BQ8
 coverAlt: "A small kitchen with a compact microwave on a sturdy open shelf just below shoulder height, a clear counter beneath it and a plug-in outlet beside it"
 excerpt: "Your microwave needs air, a safe height and its own outlet. Here are the seven places it can live in a small kitchen, ranked from best to worst, plus the one spot to avoid and smart alternatives."
 description: "Where to put the microwave in a small kitchen: seven spots ranked best to worst, with venting clearance, safe height, outlet rules, and space-saving swaps."

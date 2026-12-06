@@ -6,6 +6,7 @@ pubDate: 2026-10-02
 modDate: 2026-10-02
 author: boniface-muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B081LQMXKP
 excerpt: Those white flakes aren't dirt, and your kettle isn't broken. It's
   limescale, mineral deposits left behind as hard water evaporates, and it's one
   of the easiest kitchen problems to fix with things already in your pantry.

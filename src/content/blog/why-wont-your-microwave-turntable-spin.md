@@ -6,6 +6,7 @@ pubDate: 2026-10-04
 modDate: 2026-10-04
 author: boniface-muriuki
 image: ""
+coverAsin: B0DXKWFKTP
 excerpt: You pull your plate out and one side is still cold. The turntable
   stopped spinning again. It's annoying, but it's almost never the whole
   microwave. Usually it's one small part, and you can probably fix it tonight.

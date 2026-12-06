@@ -10,6 +10,7 @@ slug: xtrema-cookware-review
 pubDate: 2021-03-19
 modDate: 2026-09-29
 image: ""
+coverAsin: B004AL1PA4
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

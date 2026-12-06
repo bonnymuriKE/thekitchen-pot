@@ -10,6 +10,7 @@ slug: wusthof-knives-review
 pubDate: 2021-01-22
 modDate: 2026-09-22
 image: /images/Wusthof-kitchen-knife-buying-guide-FB.png
+coverAsin: B000YMURSE
 description: A frank Wusthof knives review covering Classic, Classic Ikon,
   Gourmet and Pro, the steel and hardness Wusthof publishes, plus where the
   price does pay off.

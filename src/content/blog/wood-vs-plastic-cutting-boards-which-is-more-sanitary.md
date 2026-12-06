@@ -6,6 +6,7 @@ pubDate: 2026-10-04
 modDate: 2026-10-04
 author: boniface-muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B0CBV71SGS
 excerpt: Plastic became the "safe" choice decades ago, but the research behind
   that recommendation tells a more complicated story. Here's what food science
   actually says about wood versus plastic, and a practical system for using

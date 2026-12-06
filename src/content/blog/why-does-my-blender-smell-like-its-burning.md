@@ -6,6 +6,7 @@ pubDate: 2026-10-02
 modDate: 2026-10-02
 author: boniface-muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B01L6UJRC4
 excerpt: A burning smell from a blender is alarming, but it isn't always a sign
   something's broken. Sometimes it's a brand-new motor curing. Sometimes it's a
   worn-out drive coupling. Here's how to tell the difference and what to do

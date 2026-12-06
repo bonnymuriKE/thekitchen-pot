@@ -6,6 +6,7 @@ pubDate: 2026-10-04
 modDate: 2026-10-04
 author: boniface-muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B007F183LK
 excerpt: You press the plunger down, pour your first cup, and there it is again.
   That gritty sludge at the bottom. You're not doing it wrong. You're just
   missing one or two small things, and they're easy to fix.

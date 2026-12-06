@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 modDate: 2026-10-14
 author: Boniface Muriuki
 image: ""
+coverAsin: B076B1VM3W
 coverAlt: "A tilt-head stand mixer with a stainless steel bowl of cookie dough on a small kitchen counter"
 excerpt: "Seven stand mixers worth buying, from a budget Hamilton Beach to the KitchenAid Artisan, a compact Artisan Mini and a bread-ready Ankarsrum. Plus tilt-head vs bowl-lift, bowl size and wattage explained."
 description: "The best stand mixer for most home bakers is the KitchenAid Artisan, but bowl size, tilt-head or bowl-lift design and counter space matter more than watts."

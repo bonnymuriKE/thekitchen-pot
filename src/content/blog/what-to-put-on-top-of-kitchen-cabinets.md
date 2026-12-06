@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B07PFLRXN4
 coverAlt: "A small kitchen with white upper cabinets topped by matching woven baskets and clear lidded bins, a warm LED glow along the cabinet tops, and an empty clear zone above the range hood"
 excerpt: "The space above your cabinets and fridge can hold the platters, roasting pans and party gear you use a few times a year. Here is what to put up there, what to keep off, and how to keep it clean."
 description: "What to put on top of kitchen cabinets: lidded bins for seasonal gear, baskets above the fridge, washable liners against grease and the zones to keep bare."

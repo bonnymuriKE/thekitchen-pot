@@ -6,6 +6,7 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-28
 modDate: 2026-09-28
 image: /images/Emeril-Lagasse-62929-Griddle-Pan.jpg
+coverAsin: B087QR4DHK
 excerpt: A low, flickering flame doesn't always mean you're out of propane. Nine
   times out of ten it's a tripped regulator, a clogged burner, or even spiders
   in the gas line. Here's how to diagnose it and get back to full heat in a few

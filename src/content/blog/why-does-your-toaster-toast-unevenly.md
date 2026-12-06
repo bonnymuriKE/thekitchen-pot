@@ -6,6 +6,7 @@ pubDate: 2026-10-04
 modDate: 2026-10-04
 author: boniface-muriuki
 image: ""
+coverAsin: B0000A1ZN0
 excerpt: One side golden, the other pale or burnt. Same slot, same setting,
   every single morning. It feels like your toaster is broken. Most of the
   time, it isn't. Here's what's actually going on, and when it's worth

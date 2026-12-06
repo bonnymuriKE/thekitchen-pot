@@ -6,6 +6,7 @@ pubDate: 2026-09-28
 modDate: 2026-09-28
 author: boniface-muriuki
 image: ""
+coverAsin: B000G0KJG4
 excerpt: That loud bang from the oven mid-bake isn't your baking sheet
   breaking. It's thermal stress bending thin metal, and it's both common and
   mostly preventable. Here's why it happens, whether it's harmful, and how to
