@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 modDate: 2026-10-14
 author: Boniface Muriuki
 image: ""
+coverAsin: B0000CFV4K
 coverAlt: "A maple cutting board, a plastic board and a rubber board side by side on a kitchen counter"
 excerpt: "Eight cutting boards worth owning, from a John Boos maple board and a compact Teakhaus end-grain block to a Japanese rubber board, an Epicurean composite and a cheap OXO set. Plus which material is kindest to knives and how to keep each one food safe."
 description: "The best cutting board for your kitchen, from John Boos maple to rubber, plastic and composite, plus which is kind to knives and how to keep each one safe."

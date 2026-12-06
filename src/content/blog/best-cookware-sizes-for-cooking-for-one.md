@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-10-07
 author: Boniface Muriuki
 image: ""
+coverAsin: B01N8S7YKZ
 coverAlt: "An 8-inch skillet, a small saucepan, a 3-quart enameled pot and a quarter sheet pan lined up on a small kitchen counter"
 excerpt: "Most cookware sets are sized for a family of four. If you cook for one, the right sizes matter more than the brand. Here is exactly what size each pan should be, why, and nine pans in those sizes that earn their cabinet space."
 description: "Best cookware sizes for cooking for one: the right skillet, saucepan, pot, baking dish and sheet pan sizes for a solo cook, and the nine pans we recommend."

@@ -10,6 +10,7 @@ slug: best-coffee-maker-with-a-grinder
 pubDate: 2020-04-08
 modDate: 2026-09-22
 image: /images/Best-Coffee-Makers-with-Grinders-Reviews-.jpg
+coverAsin: B00VGGVQCI
 description: The best coffee maker with a grinder starts with real burrs, not a
   blade. Six picks compared on grinder type, brew sizes, counter space and
   cleaning needs.

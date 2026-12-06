@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-10-07
 author: Boniface Muriuki
 image: ""
+coverAsin: B07TFKPT39
 coverAlt: "A compact refrigerator, an 18-inch dishwasher and a countertop dishwasher fitted into a narrow apartment kitchen"
 excerpt: "A tiny kitchen does not mean giving up efficient appliances. These five compact appliances are on the ENERGY STAR certified list, with their published yearly energy use, sizes and the trade-offs that matter in a small space."
 description: "Best compact Energy Star appliances for small kitchens: five certified mini fridges, apartment fridges and dishwashers, with energy use per year and sizes."

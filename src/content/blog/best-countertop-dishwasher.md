@@ -6,6 +6,7 @@ pubDate: 2026-10-17
 modDate: 2026-10-17
 author: Boniface Muriuki
 image: ""
+coverAsin: B0CLL43CJB
 coverAlt: "A white countertop dishwasher beside a kitchen sink with a hose clipped to the faucet in a small apartment kitchen"
 excerpt: "Six countertop dishwashers for kitchens with no room for a built-in, from faucet-hookup Midea, BLACK+DECKER, SPT and Danby models to a no-hookup water tank machine and an 18-inch portable step up. What really fits, how the faucet hookup works, drying, water use and counter space in plain English."
 description: "The best countertop dishwasher for a small kitchen hooks up to a faucet or uses a water tank. Compare six picks by plate size, water use and counter space."

@@ -10,6 +10,7 @@ slug: best-bread-proofing-basket-reviews
 pubDate: 2020-09-13
 modDate: 2026-09-30
 image: /images/Best-bread-proofing-baskets.png
+coverAsin: B07SQ9TCMM
 description: "The best bread proofing baskets for sourdough and yeast bread:
   four in-stock Frieling brotforms by shape and size, plus liners, care and a
   King Arthur set."

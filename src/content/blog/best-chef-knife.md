@@ -6,6 +6,7 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-14
 modDate: 2026-10-14
 image: /images/WUSTHOF-Classic-8-Inch-Chefs-KnifeBlack8-Inch.jpg
+coverAsin: B000N5H2XU
 excerpt: Eight chef's knives that are easy to recommend, from the light
   Victorinox Fibrox to the MAC MTH-80, Wüsthof Classic and Global G-2, plus
   plain-English help on German vs Japanese style, blade length, steel and

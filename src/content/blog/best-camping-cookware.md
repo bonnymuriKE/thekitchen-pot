@@ -10,6 +10,7 @@ slug: best-camping-cookware
 pubDate: 2021-02-11
 modDate: 2026-09-22
 image: /images/best-camping-cookware-sets.jpg
+coverAsin: B09G38DZQS
 description: Best camping cookware compared by real weight, packed size and
   material, with separate picks for car camping and for backpacking, plus what
   each costs you.

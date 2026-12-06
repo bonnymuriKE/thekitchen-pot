@@ -10,6 +10,7 @@ slug: best-electric-apple-peeler-corer-slicer
 pubDate: 2025-06-21
 modDate: 2026-09-30
 image: /images/Apple-peelers.jpeg
+coverAsin: B001DLTD1C
 description: The best apple peeler corer slicers, electric vs crank, with three
   in-stock picks from Johnny Apple Peeler and Norpro, plus base types, blades
   and cleanup.

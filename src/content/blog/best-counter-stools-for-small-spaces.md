@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B001FB5K9Y
 coverAlt: "Two backless wooden saddle stools tucked fully under the overhang of a short kitchen island in a small apartment kitchen, leaving the walkway clear"
 excerpt: "A counter stool that sticks out into the walkway turns a small kitchen into an obstacle course. Here are the best counter stools for small spaces, from backless stools that vanish under the counter to stackable, swivel, adjustable and folding picks, plus a simple sizing guide."
 description: "Best counter stools for small spaces: backless, stackable, swivel, low back, adjustable and folding stools that tuck under, plus spacing and height guides."

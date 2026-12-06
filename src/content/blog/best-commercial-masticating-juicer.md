@@ -10,6 +10,7 @@ slug: best-commercial-masticating-juicer
 pubDate: 2020-07-20
 modDate: 2026-09-30
 image: /images/best-masticating-juicer.jpg
+coverAsin: B071QYVR17
 description: "The best commercial masticating juicers and heavy-duty slow
   juicers: five in-stock picks from Tribest, Omega and Nama, with RPM,
   warranties and NSF status."

@@ -10,6 +10,7 @@ slug: best-cookware-set-under-200
 pubDate: 2021-11-15
 modDate: 2026-09-22
 image: /images/abbio-cookware-set.png
+coverAsin: B009JXPS6U
 description: Compare the best cookware sets under $200 from Cuisinart,
   Tramontina, T-fal, Ninja and GreenLife, with real specs, clear pros and cons,
   and who each suits.

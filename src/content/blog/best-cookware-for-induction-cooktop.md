@@ -10,6 +10,7 @@ slug: best-cookware-for-induction-cooktop
 pubDate: 2020-06-07
 modDate: 2026-09-22
 image: /images/Best-Cookware-for-Induction-Cooktop.jpg
+coverAsin: B009JXPS6U
 description: The best cookware for induction cooktops, from tri-ply stainless
   and enameled cast iron to ceramic nonstick, plus how the magnet test shows
   what will work.

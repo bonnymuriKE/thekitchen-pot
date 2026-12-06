@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 modDate: 2026-10-14
 author: Boniface Muriuki
 image: ""
+coverAsin: B0076NOGPY
 coverAlt: "An enameled cast iron Dutch oven with its lid off, holding a braise on a small kitchen stovetop"
 excerpt: "Eight Dutch ovens worth buying, from Le Creuset and Staub to a budget Lodge, a bread-baking pick and a 3-quart pot for one or two. Plus plain answers on size, enamel vs bare cast iron, knobs, induction and care."
 description: "The best Dutch oven for your kitchen: Le Creuset, Staub, Lodge, Made In and others, compared on size, enamel vs bare iron, knob limits, induction and care."

@@ -10,6 +10,7 @@ slug: best-blenders-for-smoothies
 pubDate: 2020-07-27
 modDate: 2026-09-30
 image: /images/Best-Blender-for-Smoothies.jpg
+coverAsin: B0855B5Z6F
 description: "The best blenders for smoothies, from a $90 Ninja to the Vitamix
   5200: four picks for frozen fruit, greens and single cups, plus how to blend
   silky smooth."

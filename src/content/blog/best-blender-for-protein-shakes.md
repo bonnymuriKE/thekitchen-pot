@@ -10,6 +10,7 @@ slug: best-blender-for-protein-shakes
 pubDate: 2020-04-06
 modDate: 2026-09-22
 image: /images/Best-blender-for-protein-shakes.jpg
+coverAsin: B00KVZ27UA
 description: The best blender for protein shakes has to handle frozen fruit and
   ice, not just powder. Six picks compared on power, jar size and how easily
   they wash up.

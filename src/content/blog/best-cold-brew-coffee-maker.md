@@ -6,6 +6,7 @@ pubDate: 2026-10-15
 modDate: 2026-10-15
 author: Boniface Muriuki
 image: ""
+coverAsin: B00JVSVM36
 coverAlt: "A glass cold brew coffee maker full of dark coffee concentrate next to a glass of iced coffee on a kitchen counter"
 excerpt: "Seven cold brew coffee makers that each do one job well, from a big-batch Toddy and a slim Hario glass pot to a KitchenAid with a tap and a Breville that brews in 30 minutes. Plus ratios, steep times and fridge life."
 description: "The best cold brew coffee maker for your kitchen, from OXO and Toddy to Hario glass and a fast Breville, with simple advice on ratio, steeping and storage."
