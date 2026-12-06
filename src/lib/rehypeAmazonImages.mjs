@@ -150,6 +150,8 @@ export default function rehypeAmazonImages() {
         }
       }
     }
+    const isReview = headingFor.size > 0;
+
     // Pass 2: build the new tree.
     for (const n of blocks) {
       out.push(n);
@@ -173,6 +175,9 @@ export default function rehypeAmazonImages() {
       }
 
       if (!isEl(n)) continue;
+      // Review articles (numbered product headings) already show a large photo and a
+      // Check Price button for each pick, so inline product cards are left out there.
+      if (isReview) continue;
       if (!['p', 'ul', 'ol'].includes(n.tagName)) continue;
       if (SKIP_CLASSES.some((c) => classesOf(n).includes(c))) continue;
 
@@ -194,7 +199,10 @@ export default function rehypeAmazonImages() {
               l.href,
               [
                 el('span', { className: ['product-thumb-frame'] }, [img(photos.get(l.asin), l.name, 'product-thumb-img')]),
-                el('span', { className: ['product-thumb-name'] }, [txt(l.name)]),
+                el('span', { className: ['product-thumb-body'] }, [
+                  el('span', { className: ['product-thumb-name'] }, [txt(l.name)]),
+                  el('span', { className: ['product-thumb-cta'] }, [txt('Check Price on Amazon')]),
+                ]),
               ],
               'product-thumb',
             ),
