@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B0713R15D7
 coverAlt: "A narrow butcher-block kitchen cart on locking wheels in a small apartment kitchen, with two backless stools tucked under an overhang and baskets on the lower shelf"
 excerpt: "An island can give a small kitchen more prep space, storage and a place to eat, but only if it fits. Here are the clearance rules, the sizes that work and the island and cart types we recommend for tight rooms."
 description: "Small kitchen island ideas that fit: clearance rules, rolling carts, slim trolleys, drop-leaf islands, seating overhangs and smart storage for tight rooms."

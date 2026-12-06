@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B087CD4PXX
 coverAlt: "A small galley kitchen at dusk with a slim flush ceiling light, warm LED strips under the upper cabinets lighting a clear counter, and a small pendant over the sink"
 excerpt: "One ceiling light is not enough for a small kitchen. Here is how to layer ceiling, counter and accent light, with the bulb numbers, fixture sizes and plug-in options that work in a tiny kitchen or a rental."
 description: "Small kitchen lighting ideas that work: layer ceiling, under-cabinet and accent light, with the right lumens, kelvins, CRI and plug-in options for renters."

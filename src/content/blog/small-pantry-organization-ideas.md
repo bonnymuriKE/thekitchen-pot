@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B00683MM9K
 coverAlt: "A small reach-in pantry with the door open, showing labeled clear containers on eye-level shelves, a two-tier can riser, baskets on the floor and a slim wire rack on the back of the door"
 excerpt: "A small pantry can hold a surprising amount of food if every shelf has a job. Here is how to zone it shelf by shelf, tame deep and wire shelves, use the door, size your containers and keep it tidy in 10 minutes a week."
 description: "Small pantry organization ideas that fit more food in less space: zone every shelf, fix deep and wire shelves, use the door, size containers, label it all."

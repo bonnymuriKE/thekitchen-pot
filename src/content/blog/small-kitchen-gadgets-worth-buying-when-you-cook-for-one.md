@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-10-07
 author: Boniface Muriuki
 image: ""
+coverAsin: B079D9B82W
 coverAlt: "A digital kitchen scale, an instant-read thermometer, kitchen shears, a zester and a mini chopper arranged in a single kitchen drawer"
 excerpt: "Most gadget aisles are full of tools that end up at the back of a drawer. If you cook for one in a small kitchen, only a handful earn their space. Here are the eight we think do, why each one matters for solo cooking, and the gadgets to skip."
 description: "Small kitchen gadgets worth buying when you cook for one: eight tools that earn their space, from a scale and a thermometer to shears, and gadgets to skip."

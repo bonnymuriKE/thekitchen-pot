@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B008BNKK62
 coverAlt: "A small L-shaped kitchen with the sink under a window on the short leg, the stove on the long leg, warm under-cabinet light reaching into the corner and two stools at a short peninsula"
 excerpt: "An L-shape is the most forgiving small kitchen layout, if you plan the corner and the open side. Here are the measurements, appliance positions, corner fixes, island rules and the point where a U-shape works better."
 description: "Small L-shaped kitchen ideas that work: where the sink, stove and fridge go, how to use the blind corner, when an island fits and the storage we recommend."

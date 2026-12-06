@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B001FB5K9Y
 coverAlt: "A small kitchen with a white peninsula off the main counter, two backless wood stools tucked under the overhang and a black pendant light above"
 excerpt: "A peninsula gives a small kitchen the counter, storage and seats of an island without needing floor space on all four sides. Here are the numbers, layouts and add-ons that make one work, including renter-friendly versions."
 description: "Small kitchen with peninsula ideas: when a peninsula beats an island, aisle and overhang sizes, fold-down tops, end storage, slim stools and pendant lamps."

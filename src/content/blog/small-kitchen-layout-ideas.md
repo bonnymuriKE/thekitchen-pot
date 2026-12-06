@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B09JKCG19Y
 coverAlt: "A compact L-shaped kitchen with white cabinets, a short peninsula with two stools and a clear walkway between the sink, stove and fridge"
 excerpt: "Galley, L-shape, U-shape or one-wall? We compare the four small kitchen layouts with real clearance measurements, landing space rules and island advice, so you can pick the layout that fits your room and the way you cook."
 description: "Small kitchen layout ideas compared: galley, L-shape, U-shape and one-wall kitchens, with aisle widths, landing space rules and who each layout suits best."

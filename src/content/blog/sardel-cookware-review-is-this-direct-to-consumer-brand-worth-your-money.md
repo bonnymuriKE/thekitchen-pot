@@ -8,6 +8,7 @@ slug: sardel-cookware-review-is-this-direct-to-consumer-brand-worth-your-money
 pubDate: 2021-06-03
 modDate: 2026-09-30
 image: ""
+coverAsin: B09S12WX42
 category: Pans And Pots
 author: Boniface Muriuki
 authorImage: ""

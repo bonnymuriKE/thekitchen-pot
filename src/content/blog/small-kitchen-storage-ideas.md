@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B01JCNETC0
 coverAlt: "A small apartment kitchen with risers inside an open cabinet, a rail of utensils on the backsplash, a slim rolling cart beside the fridge and matching baskets above the cabinets"
 excerpt: "Over 50 small kitchen storage ideas sorted by zone, from inside cabinets and doors to the toe-kick, the top of the fridge and the space above the cabinets. Pick the zones you waste and fix them this weekend."
 description: "Small kitchen storage ideas for every zone, from cabinets and doors to walls, under the sink, fridge sides, toe-kicks and above cabinets, most renter-safe."

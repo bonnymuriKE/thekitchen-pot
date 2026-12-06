@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B07GV2S1GS
 coverAlt: "A compact coffee station on a tray in the corner of a small apartment counter, with a pour-over brewer, an airtight bean canister, a kettle and mugs hanging from a shelf above"
 excerpt: "A coffee station does not need a wall of its own. These small coffee station ideas fit a tray, a corner, a cart or a single shelf, with the right compact brewer, safe outlet habits and easy cleanup."
 description: "Small coffee station ideas for tiny counters and apartments: tray corners, risers, wall shelves, slim carts, compact brewers, mug hooks, and outlet safety."

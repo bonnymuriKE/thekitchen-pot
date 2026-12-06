@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B016ISHAC8
 coverAlt: "A small apartment kitchen with open shelves, a slim rolling cart beside the fridge, warm under-cabinet lights and new black cabinet pulls"
 excerpt: "You do not need a remodel to fix a small kitchen. These budget upgrades are sorted by cost, under $25, under $100 and under $300, and each one tells you exactly how much space or function it adds."
 description: "Small kitchen ideas on a budget, sorted by cost: free fixes and upgrades under $25, $100 and $300 that add storage, counter room and style with no remodel."

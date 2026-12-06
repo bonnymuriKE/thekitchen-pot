@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B0007GAWNW
 coverAlt: "A small kitchen counter with a digital scale, a half-filled set of measuring spoons, one cracked egg in a small bowl and a 6-inch cake pan next to a handwritten recipe card with halved amounts"
 excerpt: "Most recipes feed four to eight people. Here is how to cut any recipe down to one or two servings, with a printable measurement chart, egg and pan size swaps, and how cooking times change."
 description: "How to scale down a recipe for one or two: simple charts for halving cups and spoons, splitting an egg by weight, choosing a smaller pan and timing a bake."

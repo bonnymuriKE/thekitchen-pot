@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B0798NMS1G
 coverAlt: "A compact outdoor kitchen on a small patio, with an electric grill on a rolling cart, a stainless steel prep cabinet set at a right angle, string lights overhead and a grill mat on the pavers"
 excerpt: "A small outdoor kitchen is a grill, a landing spot, a way to wash hands and somewhere dry to keep the tools. These small outdoor kitchen ideas show how to fit all four on a patio, deck or balcony."
 description: "Small outdoor kitchen ideas for patios, decks and balconies: grill carts, L-shaped corners, prep carts, sinks without plumbing, lighting, shade and safety."

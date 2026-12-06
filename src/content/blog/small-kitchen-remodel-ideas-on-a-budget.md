@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B00O5QLPJK
 coverAlt: "A small remodeled kitchen with painted cabinets that run to the ceiling, a pale quartz counter, a white tile backsplash, wide drawers under the counter and warm under-cabinet lights"
 excerpt: "A small kitchen remodel does not have to mean gutting the room. Here are three budget tiers, what each one includes, rough costs, where to spend and save, and the changes that gain the most storage."
 description: "Small kitchen remodel ideas on a budget: three scope tiers with rough costs, where to spend and save, the order of work and the upgrades that gain storage."

@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B0B9WYTJK7
 coverAlt: "A small rental kitchen with marble-look contact paper on the counter, white peel-and-stick backsplash tile, slim brass cabinet pulls and warm plug-in under-cabinet lights"
 excerpt: "You can make a rental kitchen look and work better without losing a cent of your deposit. Here are the reversible upgrades we recommend, what needs a landlord's yes, and exactly how to undo each one before move-out."
 description: "Renter-friendly kitchen upgrades that come off clean, from new pulls and contact paper to plug-in lights, plus how to undo each one and guard your deposit."

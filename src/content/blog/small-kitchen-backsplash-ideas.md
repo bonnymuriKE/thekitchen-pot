@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B07XCHLLGP
 coverAlt: "A small galley kitchen with glossy white vertical subway tile running up to the ceiling, matching white grout, a stainless rail with utensils and a walnut magnetic knife strip"
 excerpt: "Light, glossy tile, vertical subway, full-height slabs, renter-safe peel-and-stick and a backsplash that holds your knives and spices. Here is how to pick a small kitchen backsplash that makes the room look bigger and work harder."
 description: "Small kitchen backsplash ideas that make a room look bigger: light vertical tile, safe peel-and-stick, rail storage, grout color, tile math and real costs."

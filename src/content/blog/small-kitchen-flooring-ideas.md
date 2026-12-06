@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B06Y61VMC2
 coverAlt: "A narrow galley kitchen with light oak-look vinyl planks running the length of the room, white cabinets and a washable striped runner in front of the sink"
 excerpt: "Vinyl plank, peel-and-stick tile, sheet vinyl, big porcelain tile, laminate and cork, plus the layouts and colors that make a tight kitchen floor look bigger. Here is what to lay, how to lay it, and how to keep it looking good."
 description: "Small kitchen flooring ideas that work: vinyl plank, peel-and-stick tile for renters, large tile, laminate and cork, plus layouts and colors that add room."

@@ -12,6 +12,7 @@ slug: small-kitchen-guide-range-hood-ventilation-cooking-smell
 pubDate: 2026-09-26
 modDate: 2026-09-26
 image: ""
+coverAsin: B00DM8KL0G
 description: The complete guide to cooking smell and range hood ventilation in a
   small kitchen, and every real fix, ranked by effort.
 category: Range Hoods

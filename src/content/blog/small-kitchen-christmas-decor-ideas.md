@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B07FN6JQHS
 coverAlt: "A small apartment kitchen at Christmas with a garland across the window, mini wreaths on the upper cabinet doors, a tiny lit tree on an open shelf and a clear counter below"
 excerpt: "Eighteen small kitchen Christmas decor ideas that use the window, cabinet doors, shelves, walls and fridge, so the counter stays free for cooking and nothing that burns sits near the stove."
 description: "Small kitchen Christmas decor ideas that use the window, cabinet doors, shelves and fridge, with renter-friendly hooks, timer lights and a safe stove zone."

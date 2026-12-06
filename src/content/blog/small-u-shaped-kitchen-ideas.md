@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B01D0FW71G
 coverAlt: "A small U-shaped kitchen with white cabinets on three walls, a sink under the window at the closed end, a slim range on one leg and LED lights under the wall cabinets"
 excerpt: "A U-shaped kitchen packs the most counter into a small room, but only if the aisle, the corners and the appliances are planned with real numbers. Here are the measurements, the placement rules and the corner fixes that make a small U work."
 description: "Small U-shaped kitchen ideas with real measurements: aisle widths, where to put the sink, range and fridge, blind corner fixes, peninsulas and task lights."

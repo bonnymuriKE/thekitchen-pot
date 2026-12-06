@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B0DK46DHRD
 coverAlt: "A small kitchen with soft warm white walls, pale sage lower cabinets, white upper cabinets, a light glossy tile backsplash and a pale wood counter in morning light"
 excerpt: "The right small kitchen colors can make a tight room feel wider, brighter and calmer. Here is how to pick wall, cabinet, backsplash and counter colors that work together, with ready-made palettes and the shades to skip."
 description: "Small kitchen colors that make the room feel bigger: how to read LRV and undertones, pick a sheen, and pair walls, cabinets, backsplash and counters right."

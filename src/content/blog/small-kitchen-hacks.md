@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B09C7YML48
 coverAlt: "A tidy small apartment kitchen with mugs hanging under a shelf, a dish rack bridging the sink, a wood board covering the stove and a slim rolling cart tucked beside the fridge"
 excerpt: "The best small kitchen hacks use space you already have: the air over the sink, the back of a door, the side of the fridge and the gap nobody measured. Here are the tricks that work, and the product that makes each one happen."
 description: "Small kitchen hacks that save real space: clever tricks for counters, cabinets, doors, the fridge and under the sink, and the products that make them work."

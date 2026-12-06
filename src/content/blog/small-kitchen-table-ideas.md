@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B0BRP19JQW
 coverAlt: "A small kitchen corner with a 30-inch round pedestal table, two slim wooden chairs, a built-in bench under a window and a low pendant light above the table"
 excerpt: "A table can fit in almost any small kitchen if you pick the right size, shape and seating. Here are the exact table sizes for two and four people, the clearance you need, and the drop-leaf, wall-mounted and nook ideas that work."
 description: "Small kitchen table ideas with sizes for two and four people, the clearance needed behind chairs, and when to pick round, drop-leaf or wall-mounted tables."
