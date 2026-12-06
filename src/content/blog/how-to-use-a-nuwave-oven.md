@@ -8,6 +8,7 @@ slug: how-to-use-a-nuwave-oven
 pubDate: 2020-10-06
 modDate: 2026-10-07
 image: ""
+coverAsin: B0DD2F9XK4
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

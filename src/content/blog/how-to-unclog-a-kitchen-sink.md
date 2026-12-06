@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B073Z9FRB2
 coverAlt: "Double kitchen sink with a cup plunger in one basin, a bucket and rubber gloves on the cabinet floor below and the P-trap removed beside it"
 excerpt: "Find where the clog sits, then work from the gentlest fix to the strongest: hot water, dish soap, a cup plunger, the P-trap, a hand auger and a garbage disposal reset, with the mistakes that crack pipes."
 description: "How to unclog a kitchen sink: see where the clog sits, then try hot water, dish soap, a cup plunger, the P-trap, a drain snake or a garbage disposal reset."

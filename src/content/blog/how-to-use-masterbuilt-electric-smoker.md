@@ -8,6 +8,7 @@ slug: how-to-use-masterbuilt-electric-smoker
 pubDate: 2021-01-26
 modDate: 2026-10-07
 image: ""
+coverAsin: B07CN38M23
 category: Gas And Charcoal Grills
 author: Boniface Muriuki
 authorImage: ""

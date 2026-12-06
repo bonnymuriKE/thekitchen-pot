@@ -8,6 +8,7 @@ slug: how-to-use-a-double-boiler
 pubDate: 2021-01-26
 modDate: 2026-09-22
 image: ""
+coverAsin: B00004RGB7
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

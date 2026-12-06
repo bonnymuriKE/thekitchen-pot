@@ -6,6 +6,7 @@ pubDate: 2026-09-28
 modDate: 2026-09-28
 author: boniface-muriuki
 image: ""
+coverAsin: B000S5S3M4
 excerpt: Grill tanks don't have a fuel window, so running out mid-cookout
   always feels sudden. Here's how to actually check your grill's propane
   level, with or without a gauge, and how to tell a truly empty tank from a

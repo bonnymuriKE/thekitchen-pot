@@ -6,6 +6,7 @@ pubDate: 2026-10-13
 modDate: 2026-10-13
 author: boniface-muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B0FBW8B51R
 excerpt: You've got one strip of counter and a stove that's cold most of the
   day. A simple board changes that math completely. Here's how to do it safely,
   what to buy, and the one stove type where this trick doesn't work.

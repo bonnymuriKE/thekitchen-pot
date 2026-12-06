@@ -6,6 +6,7 @@ pubDate: 2026-09-28
 modDate: 2026-09-28
 author: Boniface Muriuki
 image: ""
+coverAsin: B00946QH8U
 excerpt: Charcoal grilling looks harder than it is. Once you understand how much
   charcoal to use, how to light it without lighter fluid, and how to build a
   two-zone fire, the rest is just practice. Here's the full beginner's guide.

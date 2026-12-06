@@ -8,6 +8,7 @@ slug: how-to-use-non-induction-cookware-on-induction-cooktop
 pubDate: 2022-01-18
 modDate: 2026-09-22
 image: ""
+coverAsin: B00213L3PK
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

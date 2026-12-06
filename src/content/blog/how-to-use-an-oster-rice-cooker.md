@@ -8,6 +8,7 @@ slug: how-to-use-an-oster-rice-cooker
 pubDate: 2020-09-03
 modDate: 2026-09-22
 image: ""
+coverAsin: B001KBY9M8
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

@@ -8,6 +8,7 @@ slug: instant-pot-vs-ninja-foodi
 pubDate: 2020-08-11
 modDate: 2026-09-29
 image: ""
+coverAsin: B0B1G5M31V
 category: Small Appliances
 author: Boniface Muriuki
 authorImage: ""

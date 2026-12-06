@@ -8,6 +8,7 @@ slug: how-to-use-a-vacuum-sealer
 pubDate: 2021-05-16
 modDate: 2026-09-22
 image: ""
+coverAsin: B088W61T4H
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

@@ -8,6 +8,7 @@ slug: how-to-use-an-electric-smoker
 pubDate: 2020-08-12
 modDate: 2026-09-24
 image: ""
+coverAsin: B07CN38M23
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

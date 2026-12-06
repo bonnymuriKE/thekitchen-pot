@@ -8,6 +8,7 @@ slug: how-to-use-a-keurig-coffee-maker
 pubDate: 2021-02-05
 modDate: 2026-09-22
 image: ""
+coverAsin: B01CU9WU10
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

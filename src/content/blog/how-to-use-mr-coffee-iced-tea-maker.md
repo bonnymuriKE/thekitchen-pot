@@ -8,6 +8,7 @@ slug: how-to-use-mr-coffee-iced-tea-maker
 pubDate: 2020-10-13
 modDate: 2026-10-07
 image: ""
+coverAsin: B07QKFZBLJ
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

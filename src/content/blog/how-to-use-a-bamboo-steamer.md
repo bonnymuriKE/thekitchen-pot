@@ -8,6 +8,7 @@ slug: how-to-use-a-bamboo-steamer
 pubDate: 2021-01-27
 modDate: 2026-09-22
 image: ""
+coverAsin: B0DTJHWFPF
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

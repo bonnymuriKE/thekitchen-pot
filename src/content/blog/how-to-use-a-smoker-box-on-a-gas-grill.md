@@ -8,6 +8,7 @@ slug: how-to-use-a-smoker-box-on-a-gas-grill
 pubDate: 2020-05-25
 modDate: 2026-09-22
 image: ""
+coverAsin: B005LRKF7U
 category: How To Guides
 author: Boniface Muriuki
 authorBio: Boniface Muriuki is the founder and editor of The Kitchen Pot, where he writes about making small kitchens, apartments, and studios work better.

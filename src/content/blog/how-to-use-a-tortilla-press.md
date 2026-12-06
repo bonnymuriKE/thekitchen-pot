@@ -10,6 +10,7 @@ slug: how-to-use-a-tortilla-press
 pubDate: 2020-05-16
 modDate: 2026-09-22
 image: /images/How-to-Use-a-Tortilla-Press.jpg
+coverAsin: B00HWEIKZO
 description: "How to use a tortilla press for soft corn tortillas: mix the masa,
   line the plates with plastic, press to 1/8 inch, then cook on a hot pan until
   they puff."

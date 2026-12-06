@@ -6,6 +6,7 @@ pubDate: 2026-10-02
 modDate: 2026-10-02
 author: boniface-muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B00M2J7PCI
 excerpt: Not owning the exact pan a recipe calls for shouldn't mean you can't
   make it. Here's how to figure out what you can substitute, a volume conversion
   chart for the most common pan sizes, and how to adjust temperature and time so

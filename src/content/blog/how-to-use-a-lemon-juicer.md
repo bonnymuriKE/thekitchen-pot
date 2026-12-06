@@ -8,6 +8,7 @@ slug: how-to-use-a-lemon-juicer
 pubDate: 2020-06-02
 modDate: 2026-09-22
 image: ""
+coverAsin: B01B7HSI76
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

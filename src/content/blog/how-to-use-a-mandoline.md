@@ -8,6 +8,7 @@ slug: how-to-use-a-mandoline
 pubDate: 2020-05-31
 modDate: 2026-09-22
 image: ""
+coverAsin: B001THGPDO
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

@@ -8,6 +8,7 @@ slug: how-to-use-a-fondue-pot
 pubDate: 2021-01-26
 modDate: 2026-10-07
 image: ""
+coverAsin: B0778251K9
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

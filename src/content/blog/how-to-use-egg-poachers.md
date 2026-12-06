@@ -8,6 +8,7 @@ slug: how-to-use-egg-poachers
 pubDate: 2020-05-12
 modDate: 2026-09-22
 image: ""
+coverAsin: B00004W4UR
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""
