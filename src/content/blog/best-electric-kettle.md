@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 modDate: 2026-10-14
 author: Boniface Muriuki
 image: ""
+coverAsin: B003KYSLNQ
 coverAlt: "A brushed stainless steel electric kettle and a black gooseneck kettle on a small kitchen counter next to a mug of tea"
 excerpt: "Seven electric kettles worth your counter space, from a plain 1,500-watt boiler to temperature-control models for green tea and gooseneck kettles for pour-over coffee. With a comparison table and the right water temperatures."
 description: "Find the best electric kettle for tea, pour-over coffee or a small kitchen, from Cuisinart, Fellow, COSORI, Hamilton Beach and BUYDEEM, with specs compared"

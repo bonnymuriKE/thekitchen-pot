@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B076CPZ1L3
 coverAlt: "A tall white freestanding pantry cabinet with its doors open, showing cans, jars and cereal boxes on adjustable shelves, next to a fridge in a small apartment kitchen"
 excerpt: "No built-in pantry? These seven freestanding pantry cabinets fit renters and small kitchens, from a 7.9-inch rolling cart for the fridge gap to a welded steel cabinet that arrives ready to fill."
 description: "Best freestanding pantry cabinet picks for small kitchens and renters: slim, two-door, rolling, wood, steel and microwave hutch units, plus anchoring tips."

@@ -10,6 +10,7 @@ slug: best-griddle-pan-for-pancakes
 pubDate: 2025-06-12
 modDate: 2026-09-22
 image: /images/Best-Pancake-Griddle.jpg
+coverAsin: B00008GKDN
 description: The best griddle pan for pancakes browns evenly from edge to edge.
   See six real picks, with verified specs, honest pros and cons, plus clear
   sizing advice.

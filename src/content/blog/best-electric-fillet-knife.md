@@ -8,6 +8,7 @@ slug: best-electric-fillet-knife
 pubDate: 2021-02-28
 modDate: 2026-09-30
 image: ""
+coverAsin: B08SJ5WBPY
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

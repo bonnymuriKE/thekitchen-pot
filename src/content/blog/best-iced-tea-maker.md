@@ -8,6 +8,7 @@ slug: best-iced-tea-maker
 pubDate: 2020-06-01
 modDate: 2026-09-30
 image: ""
+coverAsin: B0095ZBJSS
 category: Beverages Equipment
 author: Boniface Muriuki
 authorImage: ""

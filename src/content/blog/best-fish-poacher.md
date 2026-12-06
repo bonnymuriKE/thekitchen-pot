@@ -8,6 +8,7 @@ slug: best-fish-poacher
 pubDate: 2020-07-09
 modDate: 2026-09-30
 image: ""
+coverAsin: B000F7FX8W
 category: Pans And Pots
 author: Boniface Muriuki
 authorImage: ""

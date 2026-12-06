@@ -10,6 +10,7 @@ slug: best-induction-cooktop-for-the-money
 pubDate: 2020-10-31
 modDate: 2026-09-22
 image: /images/Best-Induction-Cooktop.jpg
+coverAsin: B01FLR0ET8
 description: "Compare the best induction cooktop for the money: 1800W portable
   burners and 30-inch built-ins, with verified wattages, cutout sizes and
   cookware guidance."

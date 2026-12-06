@@ -10,6 +10,7 @@ slug: best-ice-maker-for-home-use
 pubDate: 2020-06-25
 modDate: 2026-09-22
 image: /images/Ice-maker.jpg
+coverAsin: B0964BF4N7
 description: The best ice maker for home use sits on the counter making nugget
   or bullet ice. Six picks compared on output, basket size, noise and the
   cleaning routine.

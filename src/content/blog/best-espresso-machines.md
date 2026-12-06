@@ -8,6 +8,7 @@ slug: best-espresso-machines
 pubDate: 2020-06-30
 modDate: 2026-09-30
 image: ""
+coverAsin: B0BBYNPV33
 category: Beverages Equipment
 author: Boniface Muriuki
 authorImage: ""

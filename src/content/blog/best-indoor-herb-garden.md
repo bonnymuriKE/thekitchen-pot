@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B076CNZKWX
 coverAlt: "A white countertop smart garden with a glowing LED lamp growing basil, parsley and dill on a narrow apartment kitchen counter under a wall cabinet"
 excerpt: "A pack of fresh basil wilts in three days. A countertop herb garden keeps it growing. Here are the best indoor herb gardens for small kitchens, from silent smart gardens to under-cabinet grow lights."
 description: "Best indoor herb garden picks for small kitchens: silent smart gardens, hydroponic kits, under-cabinet grow lights, and a self-watering windowsill planter."

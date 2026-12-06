@@ -8,6 +8,7 @@ slug: best-food-processor-under-100
 pubDate: 2020-06-27
 modDate: 2026-09-30
 image: ""
+coverAsin: B005OYE6NO
 category: Small Appliances
 author: Boniface Muriuki
 authorImage: ""

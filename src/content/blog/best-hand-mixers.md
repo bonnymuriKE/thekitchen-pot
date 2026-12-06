@@ -8,6 +8,7 @@ slug: best-hand-mixers
 pubDate: 2020-08-06
 modDate: 2026-09-30
 image: ""
+coverAsin: B07H7T65LF
 category: Bakeware
 author: Boniface Muriuki
 authorImage: ""

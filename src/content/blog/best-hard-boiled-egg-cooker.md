@@ -10,6 +10,7 @@ slug: best-hard-boiled-egg-cooker
 pubDate: 2020-06-21
 modDate: 2026-09-22
 image: /images/hard-boiled-egg.jpg
+coverAsin: B00DDXWFY0
 description: The best hard boiled egg cooker picks, from a $15 seven-egg model
   to a 14-egg batch cooker, plus how they work, water amounts and safe fridge
   storage tips.

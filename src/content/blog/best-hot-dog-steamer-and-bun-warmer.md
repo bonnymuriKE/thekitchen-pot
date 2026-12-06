@@ -8,6 +8,7 @@ slug: best-hot-dog-steamer-and-bun-warmer
 pubDate: 2020-06-03
 modDate: 2026-09-30
 image: ""
+coverAsin: B09V8BG18L
 category: Bakeware
 author: Boniface Muriuki
 authorImage: ""

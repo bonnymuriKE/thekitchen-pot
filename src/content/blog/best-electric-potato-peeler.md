@@ -8,6 +8,7 @@ slug: best-electric-potato-peeler
 pubDate: 2020-08-20
 modDate: 2026-09-30
 image: ""
+coverAsin: B01FFRR7NK
 category: Small Appliances
 author: Boniface Muriuki
 authorImage: ""

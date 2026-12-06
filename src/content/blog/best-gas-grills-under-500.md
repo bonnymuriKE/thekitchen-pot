@@ -10,6 +10,7 @@ slug: best-gas-grills-under-500
 pubDate: 2020-03-22
 modDate: 2026-09-22
 image: /images/best-gas-grills-under-500.jpg
+coverAsin: B0DPH7QGTP
 description: Seven of the best gas grills under $500, compared on grate area,
   BTU per square inch and build quality, plus a clear look at what that price
   cap costs you.

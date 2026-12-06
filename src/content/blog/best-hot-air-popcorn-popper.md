@@ -10,6 +10,7 @@ slug: best-hot-air-popcorn-popper
 pubDate: 2020-06-07
 modDate: 2026-09-24
 image: /images/Best-Hot-Air-Popcorn-Popper.jpg
+coverAsin: B00006IUWA
 description: Air-popped corn tastes like corn, not oil. Six hot air popcorn
   poppers are compared on wattage, bowl size, the butter tray and how many
   kernels they waste.

@@ -6,6 +6,7 @@ pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
 image: ""
+coverAsin: B074KNNBVJ
 coverAlt: "A stainless steel gas cooktop with cast iron grates and blue flames, built into a light stone counter"
 excerpt: "Eight gas cooktops from 12 to 36 inches, compared on burner power, low simmer, grates, flame-failure safety, propane conversion and the cutout each one needs."
 description: "Find the best gas cooktop for your kitchen: 30-inch, 36-inch and compact picks compared on burner power, low simmer, grates, safety and propane conversion."
