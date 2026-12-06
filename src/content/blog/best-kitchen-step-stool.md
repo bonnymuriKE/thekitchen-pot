@@ -6,6 +6,7 @@ pubDate: 2026-10-17
 modDate: 2026-10-17
 author: Boniface Muriuki
 image: ""
+coverAsin: B004DSAMEO
 coverAlt: "A folded two-step kitchen step stool tucked in the narrow gap between a refrigerator and a cabinet in a small kitchen"
 excerpt: "Seven kitchen step stools compared, from a classic COSCO two-step and a slim BIRDROCK HOME folding stool to a GOLYTON rated for 500 pounds and a handle stool for seniors. Height, weight ratings, storage and safe use, in plain English."
 description: "The best step stool for kitchen cabinets is steady, tall enough and easy to store. Compare 7 folding stools by step height, weight rating, handle and fold."

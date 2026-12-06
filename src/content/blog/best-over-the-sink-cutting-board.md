@@ -10,6 +10,7 @@ slug: best-over-the-sink-cutting-board
 pubDate: 2020-06-27
 modDate: 2026-09-22
 image: /images/cutting-boards.jpg
+coverAsin: B07GZBFJ17
 description: The best over the sink cutting board for extra prep space, compared
   by size, colander design and sink fit, with verified specs and practical
   buying advice.

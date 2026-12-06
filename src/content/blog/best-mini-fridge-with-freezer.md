@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B00MVVIMFG
 coverAlt: "A black two-door mini fridge with its small top freezer door open, showing ice cube trays and frozen meal bags, tucked beside a desk in a studio apartment"
 excerpt: "A two-door mini fridge gives the freezer its own door and its own cold. These six compact picks from 3.1 to 4.6 cubic feet keep ice cream firm at 0°F and fit dorms, studios, offices and kitchenettes."
 description: "The best mini fridge with freezer has two doors, so the freezer holds 0°F for ice cream and meat. Compare six compact picks for dorms, studios and offices."

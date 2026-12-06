@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B000GWED7I
 coverAlt: "A stainless steel kitchen cart with a wire basket and lower shelf parked beside a short run of counter in a narrow apartment kitchen, with a cutting board and bowls on top"
 excerpt: "A good kitchen cart adds a counter, a pantry shelf and a coffee bar to a kitchen that has room for none of them. Here are the best kitchen carts for small kitchens, from stainless prep carts to butcher block, drop-leaf, folding and slim gap carts."
 description: "The best kitchen cart for small kitchens adds prep space and storage on wheels. Compare stainless, butcher block, drop-leaf, folding and narrow-gap models."

@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B0DT7RRFHR
 coverAlt: "A stainless steel microwave convection oven combo on a narrow apartment counter, with a small roast chicken and a crisp pizza on the turntable inside"
 excerpt: "One box that microwaves, bakes, roasts and air fries can free up a whole stretch of counter. Here are the microwave convection oven combos worth buying for small kitchens, plus what they can really bake and how to power them safely."
 description: "The best microwave convection oven combo for small kitchens: countertop and built-in picks that bake, air fry and microwave, plus sizing and wiring advice."

@@ -8,6 +8,7 @@ slug: best-offset-smoker-for-beginners
 pubDate: 2020-10-29
 modDate: 2026-09-30
 image: ""
+coverAsin: B0CWPQZ7JS
 category: Gas And Charcoal Grills
 author: Boniface Muriuki
 authorImage: ""

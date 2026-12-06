@@ -8,6 +8,7 @@ slug: best-infrared-grills-for-the-money
 pubDate: 2020-10-13
 modDate: 2026-09-30
 image: ""
+coverAsin: B0CSPKXRST
 category: Gas And Charcoal Grills
 author: Boniface Muriuki
 authorImage: ""

@@ -6,6 +6,7 @@ pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
 image: ""
+coverAsin: B00XK69NRW
 coverAlt: "A stack of folded kitchen towels in terry, waffle weave, flour sack and linen beside a small sink with a drying rack and a rolled Swedish dishcloth"
 excerpt: "The best kitchen towels for drying dishes, wiping counters and handling hot pans: a three-towel kit, flour sack, waffle weave, linen, colorful terry and a Swedish dishcloth."
 description: "The best kitchen towels for every job: flour sack, waffle weave, terry, linen and Swedish dishcloths, plus which absorb most and how to wash them properly."

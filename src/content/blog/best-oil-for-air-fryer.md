@@ -10,6 +10,7 @@ slug: best-oil-for-air-fryer
 pubDate: 2020-06-27
 modDate: 2026-09-22
 image: /images/best-oil-for-air-fryer.jpg
+coverAsin: B00K4QF4HO
 description: The best oil for air fryer cooking comes down to smoke point. Here
   are real figures for eight oils, why aerosol spray ruins baskets, and what to
   buy first.

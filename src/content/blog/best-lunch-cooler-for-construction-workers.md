@@ -8,6 +8,7 @@ slug: best-lunch-cooler-for-construction-workers
 pubDate: 2021-02-04
 modDate: 2026-09-30
 image: ""
+coverAsin: B06XGJTTRY
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

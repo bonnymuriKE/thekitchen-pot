@@ -8,6 +8,7 @@ slug: best-meat-thermometer-for-smoking
 pubDate: 2020-05-25
 modDate: 2026-09-30
 image: ""
+coverAsin: B0HGXHV8M6
 category: Gas And Charcoal Grills
 author: Boniface Muriuki
 authorImage: ""

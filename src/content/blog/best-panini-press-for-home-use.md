@@ -8,6 +8,7 @@ slug: best-panini-press-for-home-use
 pubDate: 2020-10-05
 modDate: 2026-09-30
 image: ""
+coverAsin: B0FFTRHTNP
 category: Bakeware
 author: Boniface Muriuki
 authorImage: ""

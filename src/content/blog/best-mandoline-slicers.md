@@ -8,6 +8,7 @@ slug: best-mandoline-slicers
 pubDate: 2020-06-27
 modDate: 2026-09-30
 image: ""
+coverAsin: B001GS7A0S
 category: Kitchenware
 author: Boniface Muriuki
 authorImage: ""

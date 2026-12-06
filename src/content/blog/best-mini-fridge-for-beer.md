@@ -10,6 +10,7 @@ slug: best-mini-fridge-for-beer
 pubDate: 2020-06-15
 modDate: 2026-09-22
 image: /images/Best-mini-fridge-for-beer.jpg
+coverAsin: B07PH477F8
 description: The best mini fridge for beer, sized in cans and bottles, with
   compressor and thermoelectric picks, real temperature ranges, noise levels and
   shelf advice.

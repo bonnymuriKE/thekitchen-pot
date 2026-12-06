@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 modDate: 2026-10-14
 author: Boniface Muriuki
 image: ""
+coverAsin: B0D6PQJ2PF
 coverAlt: "A small portable outdoor pizza oven on a patio table with a pizza baking inside"
 excerpt: "Six portable pizza ovens for a patio or backyard, from a compact gas oven to a real wood-fired one and a countertop electric for homes where flames are not allowed."
 description: "Best outdoor pizza oven picks for a patio or small backyard, from light gas ovens to a real wood-fired one, plus an electric model where flames are banned."

@@ -8,6 +8,7 @@ slug: best-nespresso-pod-flavors
 pubDate: 2020-07-30
 modDate: 2026-09-30
 image: ""
+coverAsin: B0768N9N6M
 category: Beverages Equipment
 author: Boniface Muriuki
 authorImage: ""

@@ -8,6 +8,7 @@ slug: best-knife-sharpener
 pubDate: 2020-07-13
 modDate: 2026-10-19
 image: ""
+coverAsin: B08L72P245
 category: Kitchenware
 author: Boniface Muriuki
 authorImage: ""

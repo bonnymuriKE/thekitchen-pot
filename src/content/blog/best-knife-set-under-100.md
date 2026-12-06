@@ -9,6 +9,7 @@ slug: best-knife-set-under-100
 pubDate: 2025-06-20
 modDate: 2026-09-22
 image: /images/Knife-Set-Under-100-1.jpg
+coverAsin: B000IBU9FW
 description: "The best knife set under $100: six top picks compared, what the
   piece count on the box really hides, and the three blades that do most of the
   work at home."

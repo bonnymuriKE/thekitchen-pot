@@ -10,6 +10,7 @@ slug: best-meat-slicer-for-home-use
 pubDate: 2020-05-31
 modDate: 2026-09-22
 image: /images/Best-meat-slicer-for-home.jpg
+coverAsin: B01AQH636Q
 description: The best meat slicer for home use, compared by blade size, motor
   wattage and drive type, with honest pros and cons, plus tips for cutting
   deli-thin slices.
