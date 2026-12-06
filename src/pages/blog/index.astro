@@ -1,4 +1,5 @@
 ---
+import { getCoverPhotos } from '@/lib/coverPhotos.mjs';
 import Layout from '@/layouts/Layout.astro'
 
 import { getCollection } from 'astro:content';
@@ -36,6 +37,7 @@ if (currentPage > totalPages) currentPage = totalPages;
 const startIndex = (currentPage - 1) * itemsPerPage;
 const endIndex = startIndex + itemsPerPage;
 const paginatedPosts = sortedPosts.slice(startIndex, endIndex);
+const coverPhotos = await getCoverPhotos(paginatedPosts);
 
 // Calculate pagination range
 const maxVisiblePages = 5;
@@ -57,7 +59,7 @@ title="Blog"
     <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       {paginatedPosts.map((post) => (
         <article class="bg-white shadow-md rounded-lg overflow-hidden">
-          <img src={getCoverImage(post.data.image, post.data.category)} alt={post.data.title} class="w-full h-48 object-cover" />
+          <img src={coverPhotos.get(post.id) ?? getCoverImage(post.data.image, post.data.category)} alt={post.data.title} class={`w-full h-48 ${coverPhotos.has(post.id) ? 'object-contain bg-white p-4' : 'object-cover'}`} />
           <div class="p-4">
             <h2 class="text-xl font-semibold mb-2"><a href={`/blog/${post.data.slug}/`} class="text-blue-500 hover:underline">{post.data.title}</a></h2>
             <p class="text-gray-600 mb-4">{post.data.description}</p>
