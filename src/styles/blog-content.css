@@ -273,3 +273,8 @@
     @apply text-teal-700;
   }
 }
+
+/* Real product photo used as the article cover (frontmatter coverAsin) */
+.cover-product { @apply mb-8; }
+.cover-product-link { @apply flex h-72 w-full items-center justify-center rounded-lg border border-gray-200 bg-white p-6 shadow-lg sm:h-96; }
+.cover-product-img { @apply h-full w-auto max-w-full object-contain; }
