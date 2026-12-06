@@ -10,6 +10,7 @@ slug: 8-best-lazy-susan-organizers-for-your-kitchen
 pubDate: 2020-08-16
 modDate: 2026-09-30
 image: /images/Best-Lazy-Susan-Organizers.jpg
+coverAsin: B0GSCNL52L
 description: "The best lazy Susan organizers for kitchen cabinets, pantries and
   the fridge: four in-stock picks, round vs rectangle, and how to measure before
   you order."

@@ -10,6 +10,7 @@ slug: best-2-slice-toaster
 pubDate: 2020-03-25
 modDate: 2026-09-30
 image: /images/2-slicer-2.jpg
+coverAsin: B00COMHC12
 description: "The best 2 slice toaster for bagels, thick bread and small
   counters: five in-stock picks from Breville, Hamilton Beach, BUYDEEM and
   Cuisinart side by side."

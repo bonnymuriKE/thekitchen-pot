@@ -10,6 +10,7 @@ slug: 7-best-over-the-range-microwaves
 pubDate: 2020-07-15
 modDate: 2026-09-30
 image: /images/Over-the-range-microwaves.png
+coverAsin: B0BJ7SXVDW
 description: The 7 best over-the-range microwaves for 2026, ranked by real CFM
   venting, cubic-foot capacity, sensor cooking, and the required 30-inch install
   clearance.

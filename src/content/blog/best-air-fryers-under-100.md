@@ -10,6 +10,7 @@ slug: best-air-fryers-under-100
 pubDate: 2020-04-08
 modDate: 2026-09-22
 image: /images/best-air-fryers-under-100.jpg
+coverAsin: B07FDJMC9Q
 description: Compare the best air fryers under $100 on usable basket space,
   wattage and heat range, with clear pros and cons and a sizing guide that saves
   you a return.

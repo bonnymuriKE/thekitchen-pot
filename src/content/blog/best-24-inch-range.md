@@ -6,6 +6,7 @@ pubDate: 2026-10-17
 modDate: 2026-10-17
 author: Boniface Muriuki
 image: ""
+coverAsin: B082MX83K7
 coverAlt: "A compact 24-inch stainless steel range fitted between two short counters in a small apartment kitchen"
 excerpt: "Seven 24-inch ranges for apartment kitchens, from a cheap coil swap to induction and a pro-style dual fuel model, with oven sizes, the pans that fit and the hookups each one needs."
 description: "Find the best 24-inch range for a small apartment: electric, gas and induction picks compared on oven size, which pans fit, and the hookups each one needs."

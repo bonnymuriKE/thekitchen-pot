@@ -10,6 +10,7 @@ slug: 6-best-ductless-range-hood
 pubDate: 2020-07-14
 modDate: 2026-09-30
 image: /images/Best-ductless-range-hoods.jpg
+coverAsin: B0DHF5CVQP
 description: "The best ductless range hood picks for a kitchen with no duct: six
   current models, charcoal filter costs, CFM, noise and sizing, plus when to
   duct instead."

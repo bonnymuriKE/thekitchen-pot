@@ -10,6 +10,7 @@ slug: 7-best-dinnerware-sets
 pubDate: 2020-08-13
 modDate: 2026-09-22
 image: /images/Best-Dinnerware-Set.jpg
+coverAsin: B00R790CLY
 description: The best dinnerware sets, compared by material, chip resistance,
   cabinet space and open stock, from Vitrelle glass and porcelain to stoneware
   and melamine.

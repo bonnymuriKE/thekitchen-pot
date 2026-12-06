@@ -10,6 +10,7 @@ slug: 7-best-stackable-pots-and-pans
 pubDate: 2021-09-02
 modDate: 2026-09-22
 image: /images/stackable-pots-and-pans.jpg
+coverAsin: B071KP5W84
 description: The best stackable pots and pans for small kitchens, compared on
   stack height, handle design and oven limits, plus which nesting set really
   fits a cabinet.

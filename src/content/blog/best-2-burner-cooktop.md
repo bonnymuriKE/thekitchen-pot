@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B0DCLP6F7R
 coverAlt: "A black glass 12-inch two-burner induction cooktop set into a narrow butcher block counter in a tiny kitchen, with a small pot and a skillet on the two zones"
 excerpt: "Two burners cook most meals for one or two people. Here are the best 2 burner cooktops for gas, induction, radiant electric and plug-in setups, plus how to match one to your wiring, gas line and counter cutout."
 description: "The best 2 burner cooktop for small kitchens, RVs and tiny homes: built-in gas, 240V induction, radiant electric and 120V plug-in picks, plus circuit tips."

@@ -10,6 +10,7 @@ slug: all-clad-copper-core-cookware-set
 pubDate: 2021-04-06
 modDate: 2026-09-30
 image: /images/All-clad-pan.jpg
+coverAsin: B000MI3BD8
 description: "All-Clad Copper Core review: the 5-ply copper build, weight, 600F
   oven limit, induction, care, each current set and pan, and when D3 or D5 is a
   better buy."

@@ -10,6 +10,7 @@ slug: 360-cookware-review
 pubDate: 2021-06-09
 modDate: 2026-09-30
 image: /images/360-waterless-Cookware.jpg
+coverAsin: B00DG08O2W
 description: Our 360 Cookware review explains what vapor cooking does, the T-316
   tri-ply build, weight, prices and warranty, and which USA-made pieces are
   worth buying.

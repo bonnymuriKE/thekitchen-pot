@@ -10,6 +10,7 @@ slug: all-clad-d3-cookware-set-review
 pubDate: 2021-04-08
 modDate: 2026-09-22
 image: /images/All-clad-4403-Stainless-Steel-Sauté-Pan.jpg
+coverAsin: B005H8KD3E
 description: "An honest All-Clad D3 cookware set review: tri-ply build, set
   contents, the 600F oven limit, the handle complaint and how it compares to
   cheaper clad sets."

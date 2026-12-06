@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B0FHS43RZ5
 coverAlt: "A slim 18-inch stainless steel dishwasher with its door open beside a narrow sink cabinet in a small apartment galley kitchen"
 excerpt: "Six inches narrower than a standard machine, an 18-inch dishwasher still washes a day of dishes for one to three people. Here are seven slim built-in, panel-ready and portable picks, plus how to fit one."
 description: "The best 18 inch dishwasher fits small kitchens and rentals. Compare slim built-in, panel-ready and portable models by noise, capacity and install details."

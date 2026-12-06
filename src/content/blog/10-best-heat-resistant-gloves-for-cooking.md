@@ -10,6 +10,7 @@ slug: 10-best-heat-resistant-gloves-for-cooking
 pubDate: 2025-05-01
 modDate: 2026-09-30
 image: /images/Best-heat-resistant-gloves.jpg
+coverAsin: B00RKBGRBI
 description: "Heat resistant gloves for cooking, grilling and smoking: five
   in-stock picks by material, what a 932°F rating means, and which glove to wear
   for every job."

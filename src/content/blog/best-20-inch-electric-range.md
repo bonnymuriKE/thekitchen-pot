@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B07S95Z8SJ
 coverAlt: "A stainless steel 20-inch electric range with a glass cooktop tucked between a narrow counter and a small fridge in an apartment kitchenette"
 excerpt: "A 20-inch electric range puts four burners and a real oven into a space narrower than a dishwasher. Here are the coil and smooth-top models worth buying, plus what fits inside and what power they need."
 description: "Best 20 inch electric range picks for apartments, ADUs and cabins, with coil and glass top models compared on oven size, outlets, power needs and pan fits."

@@ -6,6 +6,7 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-02
 modDate: 2026-10-02
 image: /images/Air-Fryer-Vs-Nuwave-Oven-1.jpg
+coverAsin: B0936FGLQS
 excerpt: An air fryer and a full-size oven can cook the same chicken thighs, but
   not for the same price. Here's the real math on wattage, cooking time, and
   electricity cost, and when the oven still wins despite using more power.

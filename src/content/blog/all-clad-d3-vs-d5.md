@@ -10,6 +10,7 @@ slug: all-clad-d3-vs-d5
 pubDate: 2021-03-16
 modDate: 2026-09-30
 image: /images/Cook-Standard-Multi-ply-Clad-Deep-Sauté-pan.jpg
+coverAsin: B005H8KD3E
 description: All-Clad D3 vs D5 compared on layers, weight, heat-up speed,
   evenness and price, with six current picks from All-Clad's own lineup, and who
   each one suits.

@@ -10,6 +10,7 @@ slug: best-airtight-food-storage-containers
 pubDate: 2020-10-13
 modDate: 2026-09-22
 image: /images/Best-Airtight-Storage.jpg
+coverAsin: B07TBBL1C2
 description: Compare the best airtight food storage containers on seal type,
   capacity and stacking, with picks for pantry staples, leftovers, and
   small-kitchen lunches.

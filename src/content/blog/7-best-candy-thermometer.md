@@ -10,6 +10,7 @@ slug: 7-best-candy-thermometer
 pubDate: 2020-08-23
 modDate: 2026-09-30
 image: /images/Reviews-of-Best-Candy-Thermometer.png
+coverAsin: B00279OPDU
 description: "The best candy thermometer for fudge, caramel and brittle: five
   in-stock picks, candy stage temps, how to test one in boiling water, and the
   altitude rule."
