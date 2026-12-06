@@ -8,6 +8,7 @@ slug: le-creuset-cast-iron-skillet
 pubDate: 2021-01-19
 modDate: 2026-09-22
 image: ""
+coverAsin: B01N0Z8AIZ
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

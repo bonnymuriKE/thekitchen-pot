@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-10-07
 author: Boniface Muriuki
 image: ""
+coverAsin: B01FLR0ET8
 coverAlt: "A portable induction burner, an electric kettle, a small air fryer and a smart plug on a compact kitchen counter"
 excerpt: "A full-size oven is the least efficient way to cook one meal. These eight small appliances, from Duxtop, Cuisinart, Cosori, Breville, Instant Pot, Zojirushi, Toshiba and Kasa, cook small portions with less energy and help you see what each one really uses."
 description: "Most energy-efficient small kitchen appliances: eight picks, from an induction burner and a kettle to a small air fryer, plus a smart plug that tracks use."

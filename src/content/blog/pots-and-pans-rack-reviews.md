@@ -8,6 +8,7 @@ slug: pots-and-pans-rack-reviews
 pubDate: 2021-05-11
 modDate: 2026-10-07
 image: ""
+coverAsin: B0895WPHQK
 category: Pans And Pots
 author: Boniface Muriuki
 authorImage: ""

@@ -8,6 +8,7 @@ slug: ninja-foodi-cookware-set-reviews
 pubDate: 2021-06-04
 modDate: 2026-09-30
 image: ""
+coverAsin: B0HCPNWFDQ
 category: Pans And Pots
 author: Boniface Muriuki
 authorImage: ""

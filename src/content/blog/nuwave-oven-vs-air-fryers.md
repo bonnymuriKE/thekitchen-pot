@@ -8,6 +8,7 @@ slug: nuwave-oven-vs-air-fryers
 pubDate: 2020-08-09
 modDate: 2026-10-07
 image: ""
+coverAsin: B0DD2F9XK4
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

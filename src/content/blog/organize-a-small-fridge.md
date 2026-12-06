@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B000BPE88E
 coverAlt: "An open apartment-size fridge with clear bins, leftovers in glass containers on the top shelf, a tray of raw chicken on the bottom shelf and condiments lined up in the door"
 excerpt: "A small fridge holds plenty when every shelf has a job. Here is our shelf-by-shelf layout, crisper and freezer setup, mini fridge plan and a 10-minute weekly reset that keeps food safe and nothing forgotten."
 description: "How to organize a small fridge with a food-safe shelf layout, crisper drawer settings, flat-frozen freezer food, mini fridge tips and a quick weekly reset."

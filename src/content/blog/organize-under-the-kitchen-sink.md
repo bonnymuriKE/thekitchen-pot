@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B0C5DBMYZF
 coverAlt: "An open under-sink cabinet with a gray leak mat, a two-tier sliding organizer beside the drain pipe, spray bottles hanging from a tension rod and a slim trash bin on a pull-out"
 excerpt: "The cabinet under the sink is awkward, damp and full of pipes. This plan shows how to measure around the plumbing, pick organizers that fit, store cleaners safely and catch leaks before they ruin the cabinet floor."
 description: "How to organize under the kitchen sink around the pipes and a garbage disposal, with sliding organizers, tension rods, safe cleaner storage and leak trays."

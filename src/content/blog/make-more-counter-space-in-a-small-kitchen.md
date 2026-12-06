@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B071YDN95T
 coverAlt: "A small apartment kitchen with a cutting board bridging the sink, a wooden cover over the stove and a narrow rolling cart pulled up beside the counter"
 excerpt: "No counter space? You can build more without a contractor. Here is how to add real prep surface over the sink, over the stove, on the wall and on wheels, with the measurements that make each one work."
 description: "How to make more counter space in a small kitchen: over-sink boards, stove covers, rolling carts and fold-down shelves, with the sizes that make them work."

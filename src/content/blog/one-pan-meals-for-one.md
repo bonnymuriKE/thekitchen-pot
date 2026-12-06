@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B01N8S7YKZ
 coverAlt: "A small cast iron skillet of seared chicken thighs, golden potatoes and green beans on a narrow apartment stove, with a quarter sheet pan of roasted salmon and asparagus on the counter beside it"
 excerpt: "Ten real one pan meals for one, built for small kitchens: skillet, quarter sheet pan and small pot dinners with exact amounts, temperatures and times, plus the pans that make them easy and the tricks that stop soggy results."
 description: "One pan meals for one that fit a tiny kitchen: ten skillet, sheet-pan and one-pot recipes with amounts, safe temperatures and times, and which pans to use."

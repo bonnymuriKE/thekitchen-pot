@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B00X1N67QO
 coverAlt: "A bright one-wall kitchen with a fridge at one end, a sink under a window in the middle, a range near the other end, white upper cabinets to the ceiling and a small rolling cart in front"
 excerpt: "One wall can hold a whole kitchen if you put things in the right order. Here is how to line up the fridge, sink and stove, how long the run should be, and how to stack storage above and below."
 description: "One wall kitchen ideas that work: put the fridge at one end, the sink in the middle and the stove near the other. Stack storage up the wall to the ceiling."

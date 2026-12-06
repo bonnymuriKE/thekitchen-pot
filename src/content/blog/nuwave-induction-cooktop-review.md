@@ -8,6 +8,7 @@ slug: nuwave-induction-cooktop-review
 pubDate: 2021-01-23
 modDate: 2026-10-07
 image: ""
+coverAsin: B085J2PQRB
 category: Small Appliances
 author: Boniface Muriuki
 authorImage: ""

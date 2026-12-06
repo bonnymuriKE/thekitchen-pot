@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B00MN9NVH0
 coverAlt: "An open kitchen drawer holding clear food storage containers nested by size on the left and matching lids filed upright in a white lid organizer on the right"
 excerpt: "Most container cabinets are a mess because of too many shapes, not too little space. Here is how to cut your collection down to one nesting set, pick a lid system and keep it tidy in a small kitchen."
 description: "How to organize Tupperware in a small kitchen: cull to one nesting set, file lids upright, and give your food storage containers a drawer or pull-out home."

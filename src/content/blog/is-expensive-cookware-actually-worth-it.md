@@ -6,6 +6,7 @@ pubDate: 2026-09-27
 modDate: 2026-09-27
 author: Boniface Muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B00E4WPVUY
 excerpt: >
   A $300 skillet and a $30 skillet can look nearly identical in a product photo.
   Here's what actually changes as cookware gets more expensive, where the extra

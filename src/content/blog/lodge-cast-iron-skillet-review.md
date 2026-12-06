@@ -10,6 +10,7 @@ slug: lodge-cast-iron-skillet-review
 pubDate: 2021-01-21
 modDate: 2026-10-19
 image: /images/Lodge-cast.jpg
+coverAsin: B00006JSUA
 description: A Lodge cast iron skillet review with real sizes, weights,
   seasoning steps and warranty detail, plus four alternatives and a clear pick
   for your first pan.

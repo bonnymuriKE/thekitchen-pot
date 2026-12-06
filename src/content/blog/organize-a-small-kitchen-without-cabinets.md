@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B00NUS53CY
 coverAlt: "A small cabinet-free kitchen with a wire shelving unit holding dishes in bins, a rolling cart beside the stove and a wall rail with hanging utensils"
 excerpt: "No cabinets, or only one or two? You can still run a tidy, working kitchen. Here is how to pick freestanding storage, where each item should live, and how to keep open shelves clean and calm."
 description: "How to organize a small kitchen without cabinets: use freestanding shelves, rolling carts, wall rails and a simple zone plan that gives each item its home."

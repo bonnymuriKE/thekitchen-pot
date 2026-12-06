@@ -8,6 +8,7 @@ slug: red-copper-cookware-reviews
 pubDate: 2021-06-03
 modDate: 2026-10-07
 image: ""
+coverAsin: B01MRI635K
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

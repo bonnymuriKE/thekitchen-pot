@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B0C89RBGJ1
 coverAlt: "A small white kitchen with two warm wood open shelves beside a window, holding stacked white plates, glass jars of pasta and rice, and a row of mugs, with no shelf above the stove"
 excerpt: "Open shelves can make a tiny kitchen feel bigger and easier to use, or turn it into a dusty, greasy mess. Here is when to use them, how to hang them safely, and what to put on them."
 description: "Open shelving small kitchen ideas that work: where to hang shelves, how deep to build them, weight limits for studs and anchors, and what to store on them."

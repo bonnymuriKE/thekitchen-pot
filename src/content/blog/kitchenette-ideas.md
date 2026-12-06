@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B07HGVP3S9
 coverAlt: "A compact basement kitchenette along one wall with a small bar sink, a two-burner induction cooktop, a mini fridge under the counter and open shelves above"
 excerpt: "A kitchenette is a small kitchen with the expensive parts taken out. Here is how to plan one for a basement, studio, guest suite, bedroom or office: layouts, sink or no sink, cooking without a range, power, safety and budget."
 description: "Kitchenette ideas for a basement, studio, guest suite or office: the core kit, smart layouts, sink and no-sink setups, cooking without a range, and safety."

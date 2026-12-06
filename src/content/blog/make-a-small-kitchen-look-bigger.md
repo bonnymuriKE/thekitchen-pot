@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B003LQZKIC
 coverAlt: "A small galley kitchen with white upper cabinets, a pale wood counter, a clear counter top, warm under-cabinet lights and a bright window at the end"
 excerpt: "You cannot move the walls, but you can change how big your kitchen feels. These 15 tricks use light, color, clear counters and clean sightlines, and most of them take a weekend and no landlord approval."
 description: "How to make a small kitchen look bigger with light paint, better lighting, clear counters, slim hardware and open sightlines, plus a weekend plan to do it."

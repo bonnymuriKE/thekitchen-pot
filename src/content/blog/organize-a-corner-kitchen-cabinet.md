@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B00H4Q79CU
 coverAlt: "An open corner base cabinet in a small kitchen with a white two-tier lazy susan holding mixing bowls and a stockpot, next to a blind corner with a chrome pull-out swung into the room"
 excerpt: "Corner cabinets eat the most space and give back the least. Here is how to organize every type, from lazy susan corners to blind corners and upper corners, with the exact fixes and products that bring the back corner out to you."
 description: "How to organize a corner cabinet of any type: fixes for blind corners, lazy susan corners and upper corners, plus renter-safe picks and what to keep there."
