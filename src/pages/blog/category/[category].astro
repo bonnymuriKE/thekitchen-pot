@@ -58,13 +58,15 @@ function formatDate(dateString: Date | undefined) {
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
       {posts.map(post => (
         <article class="bg-white rounded-lg overflow-hidden shadow-lg transform transition-transform hover:scale-105">
-          <img
-            src={coverPhotos.get(post.id) ?? getCoverImage(post.data.image, post.data.category)}
-            width={1200}
-            height={620}
-            alt={post.data.title}
-            class={`w-full h-48 ${coverPhotos.has(post.id) ? 'object-contain bg-white p-4' : 'object-cover'}`}
-          />
+          <a href={`/blog/${post.data.slug}/`} tabindex="-1" aria-hidden="true" class="block">
+            <img
+              src={coverPhotos.get(post.id) ?? getCoverImage(post.data.image, post.data.category)}
+              width={1200}
+              height={620}
+              alt={post.data.title}
+              class={`w-full h-48 ${coverPhotos.has(post.id) ? 'object-contain bg-white p-4' : 'object-cover'}`}
+            />
+          </a>
           <div class="p-6">
             <h2 class="text-xl font-semibold mb-2">{post.data.title}</h2>
             <p class="text-teal-600 mb-4">{formatDate(post.data.modDate)}</p>
