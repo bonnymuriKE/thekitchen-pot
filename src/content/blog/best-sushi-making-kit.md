@@ -8,6 +8,7 @@ slug: best-sushi-making-kit
 pubDate: 2021-01-27
 modDate: 2026-09-30
 image: ""
+coverAsin: B008YWRTB4
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

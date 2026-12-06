@@ -8,6 +8,7 @@ slug: best-substitutes-for-whole-milk
 pubDate: 2021-02-05
 modDate: 2026-09-22
 image: ""
+coverAsin: B0B4GN82NQ
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

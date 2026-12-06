@@ -10,6 +10,7 @@ slug: best-steamer-basket-for-instant-pot
 pubDate: 2020-06-07
 modDate: 2026-09-22
 image: /images/Best-Steamer-Basket-for-Instant-Pot.jpg
+coverAsin: B074CPVFN8
 description: The best steamer basket for Instant Pot fits your pot size and
   lifts food clear of the water. See six real picks, with specs, honest pros,
   cons and sizing.

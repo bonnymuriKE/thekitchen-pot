@@ -10,6 +10,7 @@ slug: best-waffle-maker-with-removable-plates
 pubDate: 2020-06-06
 modDate: 2026-09-22
 image: /images/Best-Waffle-Maker-with-Removable-Plates.jpg
+coverAsin: B00EQT6EBU
 description: The best waffle maker with removable plates, with that claim
   checked on all six picks. Plus Belgian vs. classic depth, plate coatings, and
   swap-in systems.

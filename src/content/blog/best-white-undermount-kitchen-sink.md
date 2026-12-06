@@ -8,6 +8,7 @@ slug: best-white-undermount-kitchen-sink
 pubDate: 2022-01-16
 modDate: 2026-10-07
 image: ""
+coverAsin: B00703YV14
 category: Kitchenware
 author: Boniface Muriuki
 authorImage: /images/authors/chris-thompson.png

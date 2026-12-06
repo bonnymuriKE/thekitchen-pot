@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B08NCLQN5F
 coverAlt: "A small 6-inch round cake cooling beside an open basket air fryer on a clear counter, with a tray of four air fryer cookies and a mini loaf of bread"
 excerpt: "Yes, an air fryer bakes small cakes, cookies and even yeast bread. Here is the temperature rule, the pans that fit each basket size, and small-batch examples that come out right the first time."
 description: "Can you bake in an air fryer? Yes. Lower the oven heat by 25°F, check early, and use a pan that fits to bake small cakes, cookies and yeast breads at home."

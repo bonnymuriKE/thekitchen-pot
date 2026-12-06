@@ -10,6 +10,7 @@ slug: best-under-cabinet-range-hood
 pubDate: 2020-04-20
 modDate: 2026-09-22
 image: /images/Best-Under-Cabinet-Range-Hood-1.jpg
+coverAsin: B0DHF5CVQP
 description: "How to pick the best under cabinet range hood: CFM sizing by width
   and BTU, ducted versus ductless, duct size, sone ratings, plus seven picks
   worth buying."

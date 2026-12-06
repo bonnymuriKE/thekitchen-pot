@@ -10,6 +10,7 @@ slug: best-stockpot-with-a-lid
 pubDate: 2026-02-03
 modDate: 2026-09-22
 image: /images/Best-stockpot-with-a-lid.jpg
+coverAsin: B00JAQ9CX6
 description: "How to choose the best stockpot with a lid: six sizes from 6 to
   15.5 quarts compared, with verified specs, base construction notes and a
   canning checklist."

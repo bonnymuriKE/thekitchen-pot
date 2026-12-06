@@ -10,6 +10,7 @@ slug: best-vegetable-choppers
 pubDate: 2020-09-03
 modDate: 2026-09-22
 image: /images/Vegetable-choppers.png
+coverAsin: B0764HS4SL
 description: "The best vegetable choppers come in three types: hand-press,
   pull-cord and electric. Six picks sorted by type, plus blade cleaning and
   catch tray pointers."

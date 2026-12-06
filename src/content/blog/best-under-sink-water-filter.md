@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B07P1XFYJP
 coverAlt: "A slim under sink water filter mounted beside a garbage disposal inside a small apartment kitchen sink cabinet, with a glass of water on the counter above"
 excerpt: "An under sink water filter clears a pitcher off your counter and out of your fridge. Here are seven picks for small kitchens and renters, from no-drill direct connect filters to tankless reverse osmosis."
 description: "The best under sink water filter frees counter space in a small kitchen. Compare tankless RO, no-drill direct connect and 2-stage picks by size and rating."

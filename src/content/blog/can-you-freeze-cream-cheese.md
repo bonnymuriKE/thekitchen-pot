@@ -10,6 +10,7 @@ slug: can-you-freeze-cream-cheese
 pubDate: 2021-02-05
 modDate: 2026-09-22
 image: /images/can-you-freeze-cream-cheese-1-950x535-1.jpg
+coverAsin: B08B514B5R
 description: Can you freeze cream cheese? Yes, but it turns grainy. Learn how to
   freeze and thaw cream cheese, how to smooth it out, and which recipes it works
   well in.

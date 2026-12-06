@@ -10,6 +10,7 @@ slug: best-wok-for-electric-stove
 pubDate: 2020-06-02
 modDate: 2026-09-22
 image: /images/top-best-woks.jpg
+coverAsin: B084DQYNNM
 description: The best wok for electric stove use has a flat bottom that sits
   level on coils or glass. Six picks in carbon steel, clad stainless, nonstick
   and cast iron.

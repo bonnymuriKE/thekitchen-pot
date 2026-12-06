@@ -8,6 +8,7 @@ slug: best-waterless-cookware-reviews
 pubDate: 2020-09-30
 modDate: 2026-09-30
 image: ""
+coverAsin: B00DG08O2W
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

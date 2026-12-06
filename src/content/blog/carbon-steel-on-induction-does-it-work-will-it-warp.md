@@ -6,6 +6,7 @@ pubDate: 2026-09-28
 modDate: 2026-09-28
 author: Boniface Muriuki
 image: ""
+coverAsin: B08XWTH26B
 excerpt: Carbon steel is magnetic, so it works on induction. The real question
   is whether it holds its shape. Here's why some pans warp, how to preheat
   without bending one, and which carbon steel pans suit an induction cooktop.

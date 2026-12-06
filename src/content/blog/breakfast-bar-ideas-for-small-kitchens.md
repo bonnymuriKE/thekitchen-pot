@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B07MCMGDFS
 coverAlt: "A narrow wood breakfast bar mounted on steel brackets under a kitchen window, with two backless stools tucked beneath and a toaster and mugs at one end"
 excerpt: "A breakfast bar can be 12 inches deep and still seat two. Here are wall-mounted, fold-down, window, pass-through and rolling bar ideas for small kitchens, with the heights, depths and knee space that make them comfortable."
 description: "Breakfast bar ideas for small kitchens: wall-mounted and fold-down bars, window ledges, half walls, bar carts, and the right height, depth and stool sizes."

@@ -10,6 +10,7 @@ slug: best-tea-kettle-for-gas-stove
 pubDate: 2020-04-08
 modDate: 2026-09-22
 image: /images/Tea-Kettle-for-Gas-Stove.jpg
+coverAsin: B003L0OP20
 description: A gas flame wraps around a kettle, not just under it. These six
   stovetop picks have the base width, a cool handle and a good whistle for a
   live gas burner.

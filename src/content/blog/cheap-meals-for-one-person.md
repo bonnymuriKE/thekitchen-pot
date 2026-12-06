@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B075BP5JN3
 coverAlt: "A small apartment counter with a bowl of rice, black beans and a fried egg, a quarter sheet pan of roasted chicken thighs and potatoes, a mini rice cooker and stacked glass containers"
 excerpt: "Eating cheap on your own is easy once you stop cooking single servings from scratch every night. Here are eight simple budget recipes, one shared shopping list, a full weekly plan and the few small-kitchen tools that make it work."
 description: "Cheap meals for one person, made simple: eight budget recipes with steps, a weekly meal plan, one shared shopping list and the small tools that help a lot."

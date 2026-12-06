@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B00M8ZEAW4
 coverAlt: "A sheet of heavy-duty aluminum foil folded into a shallow tray inside an air fryer basket, holding glazed chicken wings with the edges of the basket holes left uncovered"
 excerpt: "Yes, foil can go in a basket air fryer, but only in the basket, under food, and never in the drawer below. Here are the rules, when to skip it, and how foil compares with parchment and silicone."
 description: "Can you put aluminum foil in an air fryer? Yes, in the basket with food on top. Learn where foil is safe, when to skip it, and foil vs parchment vs liners."
