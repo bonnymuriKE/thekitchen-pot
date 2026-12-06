@@ -31,11 +31,17 @@ let coverProduct = null;
 const coverAsin = entry.data.coverAsin;
 if (coverAsin) {
   const body = entry.body || '';
-  const linkRe = new RegExp(`\\[([^\\]]+)\\]\\((https://www\\.amazon\\.com/[^)\\s]*/dp/${coverAsin}/[^)\\s]*)\\)`);
-  const m = body.match(linkRe);
-  const photo = (await getProductImages([coverAsin])).get(coverAsin);
-  if (photo && m) {
-    coverProduct = { ...photo, name: m[1].replace(/\*/g, ''), link: m[2] };
+  const linkRe = new RegExp(`\\[([^\\]]+)\\]\\((https://www\\.amazon\\.com/[^)\\s]*/dp/${coverAsin}/[^)\\s]*)\\)`, 'g');
+  const generic = /^(check|buy|see|view|shop|get)\b|price|on amazon/i;
+  const links = [...body.matchAll(linkRe)];
+  const named = links.find((l) => !generic.test(l[1].replace(/\*/g, '').trim()));
+  const photo = links.length ? (await getProductImages([coverAsin])).get(coverAsin) : null;
+  if (photo) {
+    coverProduct = {
+      ...photo,
+      name: named ? named[1].replace(/\*/g, '').trim() : entry.data.title,
+      link: links[0][2],
+    };
   }
 }
 ---
