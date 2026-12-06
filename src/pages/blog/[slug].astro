@@ -2,6 +2,7 @@
 // import { getCollection } from 'astro:content';
 import PostLayout from '@/layouts/PostSingle.astro';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { getProductImages } from '@/lib/amazonImages.mjs';
 
 interface Props {
   entry: CollectionEntry<'blog'>;
@@ -23,8 +24,22 @@ if (!entry) {
   throw new Error('Could not find blog post 1');
 }
 const { Content, headings } = await render(entry);
+
+// Real product photo as the cover: set `coverAsin` in the frontmatter to one of
+// the products linked in the article. Falls back to `image` if Amazon has no photo.
+let coverProduct = null;
+const coverAsin = entry.data.coverAsin;
+if (coverAsin) {
+  const body = entry.body || '';
+  const linkRe = new RegExp(`\\[([^\\]]+)\\]\\((https://www\\.amazon\\.com/[^)\\s]*/dp/${coverAsin}/[^)\\s]*)\\)`);
+  const m = body.match(linkRe);
+  const photo = (await getProductImages([coverAsin])).get(coverAsin);
+  if (photo && m) {
+    coverProduct = { ...photo, name: m[1].replace(/\*/g, ''), link: m[2] };
+  }
+}
 ---
 
-<PostLayout frontmatter={entry.data} headings={headings}>
+<PostLayout frontmatter={entry.data} headings={headings} coverProduct={coverProduct}>
   <Content />
 </PostLayout>
