@@ -1,23 +1,25 @@
 ---
 import { Image } from 'astro:assets';
+import { getCoverPhotos } from '@/lib/coverPhotos.mjs';
 interface Props {
   posts: any[];
 }
 
 const { posts } = Astro.props;
+const coverPhotos = await getCoverPhotos(posts);
 ---
 
 <ul class="space-y-4">
   {posts.map((post) => (
     <li class="group">
       <a href={`/blog/${post.id}/`} class="flex gap-3 items-start">
-        {post.data.image && (
+        {(coverPhotos.has(post.id) || post.data.image) && (
           <img
-            src={post.data.image}
+            src={coverPhotos.get(post.id) ?? post.data.image}
             alt={post.data.title}
             width={80}
             height={80}
-            class="w-20 h-20 object-cover rounded-md group-hover:opacity-90 transition-opacity"
+            class={`w-20 h-20 ${coverPhotos.has(post.id) ? 'object-contain bg-white p-1 border border-gray-100' : 'object-cover'} rounded-md group-hover:opacity-90 transition-opacity`}
           />
         )}
         <div class="flex-1">
