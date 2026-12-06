@@ -28,6 +28,7 @@ const blog = defineCollection({
     category: z.string(),
     seo: z.string().optional().default(description),
     image: z.string().optional(),
+    coverAsin: z.string().optional(),
     faq: z.array(z.object({
       question: z.string(),
       answer: z.string(),
