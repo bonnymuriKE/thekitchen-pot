@@ -8,6 +8,7 @@ slug: how-to-defrost-a-mini-fridge
 pubDate: 2020-09-06
 modDate: 2026-10-06
 image: ""
+coverAsin: B000BPE88E
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

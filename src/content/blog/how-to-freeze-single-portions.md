@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B000BPE88E
 coverAlt: "Labeled flat freezer bags of soup and rice standing upright in a clear bin, next to a silicone tray of frozen one-cup soup blocks and a small sheet pan of frozen lasagna squares"
 excerpt: "Cook once, eat well for weeks. Here is how to freeze single portions of soup, rice, casseroles, meat and sauces so they stay good, thaw fast and actually fit in a small freezer."
 description: "How to freeze single portions of soup, rice and lasagna: cool food fast, pack it flat, label it, fit it in a small freezer, then thaw and reheat it safely."

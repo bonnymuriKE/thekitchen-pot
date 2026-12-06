@@ -8,6 +8,7 @@ slug: how-to-season-red-copper-pan
 pubDate: 2020-09-09
 modDate: 2026-10-07
 image: ""
+coverAsin: B01CRBQ1JI
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

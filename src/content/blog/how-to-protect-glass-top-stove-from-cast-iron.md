@@ -8,6 +8,7 @@ slug: how-to-protect-glass-top-stove-from-cast-iron
 pubDate: 2020-09-09
 modDate: 2026-09-22
 image: ""
+coverAsin: B097QC2WBY
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

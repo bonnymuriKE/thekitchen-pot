@@ -8,6 +8,7 @@ slug: how-to-reheat-pizza
 pubDate: 2020-09-04
 modDate: 2026-09-22
 image: ""
+coverAsin: B00006JSUA
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

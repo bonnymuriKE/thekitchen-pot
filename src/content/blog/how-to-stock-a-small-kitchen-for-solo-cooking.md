@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-09-24
 author: Boniface Muriuki
 image: ""
+coverAsin: B009HBKPD0
 coverAlt: A small kitchen counter with one skillet, one saucepan, a chef's knife and a few jars of pantry staples
 excerpt: "Recipes feed four. Grocery packs feed four. You are one. Here is how to stock a small kitchen for solo cooking, from the pans that earn their space to the staples that get used up before they spoil."
 description: "How to stock a small kitchen for solo cooking: the pans, tools and pantry staples that earn their space when you cook for one, and the gear to skip buying."

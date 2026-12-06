@@ -6,6 +6,7 @@ pubDate: 2026-09-28
 modDate: 2026-09-28
 author: Boniface Muriuki
 image: ""
+coverAsin: B00KX4KFG2
 excerpt: A pan that spins on a glass cooktop or lets oil pool to one side is
   warped, and it's not always a lost cause. Here's how to tell which way it
   bent, two safe ways to flatten it, and when the honest answer is to replace

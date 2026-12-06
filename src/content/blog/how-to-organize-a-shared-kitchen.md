@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B002BRXYQW
 coverAlt: "A small shared apartment kitchen with clear fridge bins labeled with two names, a magnetic dry-erase chore chart on the fridge door and color-coded cutting boards in a slim case"
 excerpt: "Whose milk is this, and who left the pan? How to organize a shared kitchen with roommates, a partner or coworkers: zones, labels, a short agreement, a cleaning rota, leftovers rules and a staples kitty."
 description: "How to organize a shared kitchen with roommates, a partner or coworkers: give each person fridge and pantry zones, label food, and agree on cleaning rules."

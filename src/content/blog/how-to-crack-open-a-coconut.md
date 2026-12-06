@@ -10,6 +10,7 @@ slug: how-to-crack-open-a-coconut
 pubDate: 2021-03-04
 modDate: 2026-09-24
 image: /images/how-to-open-coconut-2647735.jpg
+coverAsin: B008HA4F60
 description: "How to crack open a coconut without a mess: first drain the water
   through the soft eye, then split the shell in the freezer or the oven and free
   the flesh."

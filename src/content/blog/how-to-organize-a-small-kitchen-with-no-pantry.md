@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-09-24
 author: Boniface Muriuki
 image: ""
+coverAsin: B00NUS53CY
 coverAlt: A narrow kitchen shelf holding labeled airtight containers of rice, pasta and flour beside stacked cans
 excerpt: "A pantry is a rule about where food lives, not a room. Here is how to organize a small kitchen with no pantry: find the space you already own, give every category one address, and keep it working."
 description: "How to organize a small kitchen with no pantry: find the storage you already own, give every food one home, decant the dry goods and keep the system going."

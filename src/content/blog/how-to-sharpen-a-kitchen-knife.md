@@ -6,6 +6,7 @@ pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
 image: ""
+coverAsin: B01FZZUL30
 coverAlt: "A chef's knife held at a low angle on a wet two-sided whetstone set over a kitchen sink, with a ceramic honing rod and a ripe tomato beside it"
 excerpt: "A dull knife slips, crushes tomatoes and makes cooking feel like work. Here is how to test your edge, hone it, and sharpen it on a whetstone, rod or sharpener at home."
 description: "How to sharpen a kitchen knife at home: test your edge, hone or sharpen, pick 15 or 20 degrees, and use a whetstone, rod, pull-through or guided sharpener."

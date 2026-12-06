@@ -8,6 +8,7 @@ slug: how-to-make-bulletproof-coffee-without-blender
 pubDate: 2020-09-03
 modDate: 2026-10-07
 image: ""
+coverAsin: B0BPT1FGP6
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

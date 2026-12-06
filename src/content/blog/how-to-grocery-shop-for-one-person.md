@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B07XFLT4TS
 coverAlt: "A single reusable grocery bag on a small kitchen counter with a few loose vegetables in mesh bags, a carton of eggs, a small pack of chicken and a short handwritten shopping list"
 excerpt: "Shopping for one is not shopping for a family, only smaller. Here is our weekly list template, a simple budget framework and the storage setup that keeps one person's groceries fresh in a small kitchen."
 description: "How to grocery shop for one person: plan three dinners, buy foods that keep, split and freeze on shopping day, and set a budget that suits a small kitchen."

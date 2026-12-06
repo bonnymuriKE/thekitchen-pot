@@ -8,6 +8,7 @@ slug: how-to-sharpen-ceramic-knives
 pubDate: 2020-09-03
 modDate: 2026-09-22
 image: ""
+coverAsin: B07GRWN1PV
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

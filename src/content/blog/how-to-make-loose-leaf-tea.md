@@ -6,6 +6,7 @@ pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
 image: ""
+coverAsin: B001JPA3Y8
 coverAlt: "A small glass teapot of amber tea on a wooden tray beside a mesh infuser basket, a pinch of dry loose tea leaves on a pocket scale and a white electric kettle"
 excerpt: "Two to three grams of leaf, the right water temperature and a timer. Here is how to make loose leaf tea in a mug, a teapot or a jar, with or without an infuser, plus cold brew and resteeping."
 description: "How to make loose leaf tea: how much tea per cup, the best water temperature and steep time for green, black, oolong and herbal tea, and no-infuser tricks."

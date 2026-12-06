@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B001PNEVK6
 coverAlt: "Stainless steel under-cabinet range hood above a gas cooktop with its metal grease filter pulled down, a roll of silver foil tape and a screwdriver on the counter"
 excerpt: "Why range hoods get loud and how to quiet one down: what sones mean, the filter, screw, duct and damper fixes that cost little, and what to look for if a quieter hood is the real answer."
 description: "How to make a range hood quieter: what sones mean, why a hood rattles, whines or hums, and the filter, duct and damper fixes that quiet it, cheapest first."

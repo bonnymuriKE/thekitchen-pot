@@ -8,6 +8,7 @@ slug: how-to-organize-pots-and-pans
 pubDate: 2021-05-11
 modDate: 2026-09-22
 image: ""
+coverAsin: B0CDPTB6F5
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

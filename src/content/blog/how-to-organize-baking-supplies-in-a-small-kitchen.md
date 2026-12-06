@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B07856RRDW
 coverAlt: "Clear airtight canisters of flour and sugar with dated labels beside a lift-out baking bin of chocolate chips, extracts and sprinkles inside a small kitchen cabinet"
 excerpt: "Half-open flour bags, rock-hard brown sugar and sprinkles everywhere. Here is how to organize baking supplies in a small kitchen: what to decant, how to label it, how long it lasts and where each item should live."
 description: "How to organize baking supplies in a small kitchen: decant flour and sugar into airtight bins, add dated labels, build a baking bin, use doors and freezer."

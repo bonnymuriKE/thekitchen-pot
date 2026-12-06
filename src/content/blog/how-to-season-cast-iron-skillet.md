@@ -6,6 +6,7 @@ pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
 image: ""
+coverAsin: B00006JSUA
 coverAlt: "A black cast iron skillet sitting upside down on an oven rack, with a sheet pan on the rack below and a folded white cotton towel on the counter beside it"
 excerpt: "Too much oil is why most home seasoning turns sticky. Here is how to season a cast iron skillet the right way in the oven, which oils to use, and how to fix sticky, flaking or rusty pans."
 description: "How to season a cast iron skillet in the oven using thin coats of oil at 450 to 500°F, which oils to use, and easy fixes for sticky, flaking or rusty pans."

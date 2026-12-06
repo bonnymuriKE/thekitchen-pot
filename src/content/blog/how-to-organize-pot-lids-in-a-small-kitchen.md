@@ -6,6 +6,7 @@ pubDate: 2026-09-27
 modDate: 2026-09-27
 author: Boniface Muriuki
 image: /images/blog/default-cover.jpg
+coverAsin: B07NMTHPXK
 excerpt: Pots and pans stack just fine. Lids are what actually wreck a small
   kitchen cabinet. Here's how to store pot lids so they stop sliding, stacking
   crooked, and taking up more room than the pots they belong to.

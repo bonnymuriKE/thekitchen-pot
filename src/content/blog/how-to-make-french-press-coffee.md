@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B0G8D55GS6
 coverAlt: "A glass French press of dark coffee on a wooden counter beside a burr grinder, a small digital scale with coarse coffee grounds and a white electric kettle"
 excerpt: "One gram of coffee for every 15 grams of water, a coarse grind, water just off the boil and four minutes. Here is how to make French press coffee that tastes rich and clean, plus fixes, cold brew and cleaning."
 description: "How to make French press coffee that's rich, not bitter: the ratio for each press size, the right grind, water temperature, steep time and how to clean it."
