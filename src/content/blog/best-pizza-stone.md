@@ -8,6 +8,7 @@ slug: best-pizza-stone
 pubDate: 2020-08-03
 modDate: 2026-09-30
 image: ""
+coverAsin: B00N205G22
 category: Bakeware
 author: Boniface Muriuki
 authorImage: ""

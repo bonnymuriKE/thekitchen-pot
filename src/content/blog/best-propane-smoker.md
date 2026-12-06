@@ -8,6 +8,7 @@ slug: best-propane-smoker
 pubDate: 2020-07-24
 modDate: 2026-09-30
 image: ""
+coverAsin: B07NQPLB1Q
 category: Gas And Charcoal Grills
 author: Boniface Muriuki
 authorImage: ""

@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B0CQT1JGQQ
 coverAlt: "A small white chest freezer with its lid open beside a pantry shelf, showing a wire basket of frozen vegetables above stacked flat bags of soup"
 excerpt: "A 3.5 to 5 cubic foot chest freezer fits in a closet corner, under a window or in a garage, and holds more food per dollar than any other freezer. These six picks cover convertible, garage-ready and flat-back models."
 description: "The best small chest freezer fits a closet, pantry corner or garage. Compare six 3.5 to 5 cu ft picks with garage-ready, convertible and flat-back designs."

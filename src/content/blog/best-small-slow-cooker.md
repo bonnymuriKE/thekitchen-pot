@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B003UCG8II
 coverAlt: "A 2-quart black slow cooker with a glass lid holding beef chili for two on a narrow apartment counter beside a cutting board and two bowls"
 excerpt: "A big slow cooker half empty cooks badly. Here are the best small slow cookers from 1.5 to 3 quarts for one or two people, plus the right size, shape and safety rules for a small kitchen."
 description: "Best small slow cooker picks for one or two people, from 1.5 to 3 quarts: round, oval and searable models, plus the right size, footprint and safety rules."

@@ -6,6 +6,7 @@ pubDate: 2026-10-17
 modDate: 2026-10-17
 author: Boniface Muriuki
 image: ""
+coverAsin: B071186RHH
 coverAlt: "A narrow brushed stainless steel step trash can tucked into the gap between a refrigerator and a base cabinet in a small apartment kitchen"
 excerpt: "Seven slim kitchen trash cans that fit the awkward gaps in a small kitchen: a quiet step can, two sensor cans, a stacked recycling bin, a hidden pull-out and a tough budget pick, with sizes for each."
 description: "The best slim kitchen trash can for narrow gaps: seven picks from simplehuman, iTouchless, Joseph Joseph and more, compared by width, depth and lid height."

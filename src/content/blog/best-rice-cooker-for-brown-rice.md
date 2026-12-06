@@ -10,6 +10,7 @@ slug: best-rice-cooker-for-brown-rice
 pubDate: 2020-03-22
 modDate: 2026-09-22
 image: /images/Best-Rice-Cooker-for-Brown-Rice.jpg
+coverAsin: B00AB857C2
 description: The best rice cooker for brown rice, compared on capacity, heating
   type and soak cycles, with compact picks for one or two people, and a full
   buying guide.

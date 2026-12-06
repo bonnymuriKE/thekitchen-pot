@@ -6,6 +6,7 @@ pubDate: 2026-10-17
 modDate: 2026-10-17
 author: Boniface Muriuki
 image: ""
+coverAsin: B0DWJMQV3V
 coverAlt: "A compact countertop microwave tucked into the corner of a small apartment kitchen counter"
 excerpt: "Seven compact countertop microwaves from 0.7 to 1.2 cubic feet, including an inverter model, a quiet soft-close door, an air fryer combo and a dorm-friendly pick, plus how to size one to your counter and your plates."
 description: "The best small microwave picks for tiny kitchens, dorms and rentals, from a 0.7 cu ft budget model to an inverter and an air fryer combo, with sizing tips."

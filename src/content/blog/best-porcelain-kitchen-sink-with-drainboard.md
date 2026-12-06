@@ -8,6 +8,7 @@ slug: best-porcelain-kitchen-sink-with-drainboard
 pubDate: 2023-01-18
 modDate: 2026-09-30
 image: ""
+coverAsin: B073BSCCCZ
 category: Kitchenware
 author: Boniface Muriuki
 authorImage: ""

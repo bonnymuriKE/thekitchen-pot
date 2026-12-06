@@ -6,6 +6,7 @@ pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
 image: ""
+coverAsin: B002S01CKW
 coverAlt: "A ceramic pour over coffee dripper on a glass carafe with a gooseneck kettle pouring hot water over fresh coffee grounds"
 excerpt: "Seven pour over coffee makers that each suit a different morning, from a Hario V60 and a Chemex to Kinto's porcelain and walnut stand sets and a metal filter carafe. Plus the ratio, grind, water temperature and step-by-step method."
 description: "Find the best pour over coffee maker for your kitchen, from Hario V60 and Chemex to Kinto stand sets, with the right ratio, grind size, heat and each step."

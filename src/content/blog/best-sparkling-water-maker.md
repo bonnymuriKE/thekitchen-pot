@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 modDate: 2026-10-14
 author: Boniface Muriuki
 image: ""
+coverAsin: B0B2X132WK
 coverAlt: "A sparkling water maker on a kitchen counter next to a bottle of fizzy water and a glass with lemon"
 excerpt: "Seven sparkling water makers that fit real kitchens, from a cheap SodaStream to a stainless steel Aarke and two machines that fizz juice and wine. Plus plain answers on CO2 cylinders, bottles and running costs."
 description: "The best sparkling water maker depends on what you fizz. Compare seven soda makers by CO2 cylinder type, bottle rules, fizz control and the cost per liter."

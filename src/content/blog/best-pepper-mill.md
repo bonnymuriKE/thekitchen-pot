@@ -10,6 +10,7 @@ slug: best-pepper-mill
 pubDate: 2020-08-07
 modDate: 2026-09-22
 image: /images/Best-pepper-mills.jpg
+coverAsin: B003OICYZO
 description: Find the best pepper mill for your kitchen, compared by burr type,
   grind range and output, with six current picks, verified specs and honest pros
   and cons.

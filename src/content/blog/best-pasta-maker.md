@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 modDate: 2026-10-14
 author: Boniface Muriuki
 image: ""
+coverAsin: B0FFTN3YQ9
 coverAlt: "A hand-cranked pasta machine clamped to a wooden table with fresh fettuccine hanging from a drying rack beside it"
 excerpt: "Eight pasta makers and pasta tools from Marcato, KitchenAid, Philips and Verve Culture, sorted by the kind of pasta they make, how much work they need and how much counter they take."
 description: "The best pasta maker depends on the shape you want. Compare hand-crank rollers, KitchenAid attachments and automatic extruders, with dough and drying tips."

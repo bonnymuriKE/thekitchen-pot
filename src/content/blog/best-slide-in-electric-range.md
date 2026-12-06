@@ -10,6 +10,7 @@ slug: best-slide-in-electric-range
 pubDate: 2020-06-07
 modDate: 2026-09-22
 image: /images/2Best-Slide-In-Electric-Range.jpg
+coverAsin: B0CNL9GW9G
 description: Compare the best slide-in electric range picks, from a $929
   steam-clean model up to induction, with real element wattages, oven sizes and
   fit measurements.

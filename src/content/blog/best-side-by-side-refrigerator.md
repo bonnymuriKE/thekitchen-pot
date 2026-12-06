@@ -8,6 +8,7 @@ slug: best-side-by-side-refrigerator
 pubDate: 2020-07-05
 modDate: 2026-09-30
 image: ""
+coverAsin: B08QR7K2YF
 category: Small Appliances
 author: Boniface Muriuki
 authorImage: ""

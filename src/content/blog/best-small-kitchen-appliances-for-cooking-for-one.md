@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-10-07
 author: Boniface Muriuki
 image: ""
+coverAsin: B0BDFRZX3F
 coverAlt: "A small air fryer, a compact toaster oven and a 3-cup rice cooker on a narrow apartment kitchen counter"
 excerpt: "Full-size appliances are built for families. If you cook for one in a small kitchen, these nine compact appliances are sized for single portions and small counters, and we explain which two or three you actually need."
 description: "Best small kitchen appliances for cooking for one: nine compact picks, from a 2-quart air fryer and mini toaster oven to a 3-quart Instant Pot and kettles."

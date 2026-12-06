@@ -10,6 +10,7 @@ slug: best-salt-and-pepper-grinders
 pubDate: 2020-06-02
 modDate: 2026-09-22
 image: /images/salt.jpg
+coverAsin: B0099V31D4
 description: Compare the best salt and pepper grinders, from matched manual sets
   to rechargeable electric mills, with verified specs, grind settings and six
   real picks.

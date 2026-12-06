@@ -6,6 +6,7 @@ pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
 image: ""
+coverAsin: B01EVHWNVG
 coverAlt: "A compact 3-cup rice cooker on a narrow apartment counter with a single bowl of steamed white rice beside it"
 excerpt: "The best small rice cookers for one or two people: six 3-cup and mini models from Zojirushi, Cuckoo and Aroma, plus what a rice cooker cup really holds, how much rice you get, and which heating type is worth paying for."
 description: "The best small rice cooker for one or two people: six 3-cup and mini picks from Zojirushi, Cuckoo and Aroma, plus cup size, cooked yield and heating types."

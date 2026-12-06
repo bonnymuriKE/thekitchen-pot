@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B000SP02RS
 coverAlt: "A chrome pull-out drawer extended from a white lower kitchen cabinet, holding stacked pots and pans, with a second sliding basket under the sink beside it"
 excerpt: "Deep base cabinets waste space until the back comes to you. These seven pull-out cabinet organizers cover screw-in, no-drill, expandable, two-tier, under-sink and narrow cabinets, plus how to measure."
 description: "Best pull-out cabinet organizers for small kitchens: screw-in, no-drill expandable, two-tier, under-sink and narrow picks, plus how to measure the cabinet."

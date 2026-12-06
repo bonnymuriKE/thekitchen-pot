@@ -10,6 +10,7 @@ slug: best-smoker-box-for-gas-grills
 pubDate: 2020-04-27
 modDate: 2025-01-20
 image: /images/Smoker-box-for-gas-grills.jpg
+coverAsin: B002WJIQGW
 description: Want smoky flavors on a gas grill? These best smoker boxes add
   authentic BBQ taste effortlessly. Durable, easy to use & transform your
   grill—get one today!
