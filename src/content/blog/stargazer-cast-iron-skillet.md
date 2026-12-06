@@ -8,6 +8,7 @@ slug: stargazer-cast-iron-skillet
 pubDate: 2021-05-15
 modDate: 2026-10-07
 image: ""
+coverAsin: B0CB75LML9
 category: Pans And Pots
 author: Boniface Muriuki
 authorImage: ""

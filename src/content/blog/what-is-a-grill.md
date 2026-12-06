@@ -6,6 +6,7 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-28
 modDate: 2026-09-28
 image: /images/13-grill-combo.jpg
+coverAsin: B07R2D4ZFL
 excerpt: A grill is any appliance that cooks food with direct, high heat from
   below or beside it. Past that simple definition, gas, charcoal, electric,
   pellet, kamado, and infrared grills all work differently. Here's what

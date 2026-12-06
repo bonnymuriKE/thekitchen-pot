@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B07SFK42L9
 coverAlt: "A shallow kitchen drawer pulled open with rows of matching labeled spice jars lying at an angle on a tiered insert, with a small counter and a window behind it"
 excerpt: "Spices crammed above the stove lose their flavor fast. Here is where to keep them in a small kitchen, from drawer inserts to door racks and magnetic tins, plus how many jars you actually need."
 description: "Spice storage ideas for a small kitchen: where to keep spices cool and dark, drawer inserts, door racks, magnetic tins, risers, labels and how many to own."

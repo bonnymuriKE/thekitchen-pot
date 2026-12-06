@@ -6,6 +6,7 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-03-05
 modDate: 2026-09-24
 image: /images/11-Instant.jpg
+coverAsin: B00FLYWNYQ
 excerpt: An Instant Pot is an electric pressure cooker with a microprocessor and
   a set of preset programs. Here is how the pressure works, what each button
   changes, how the model lines differ, and the jobs it does badly.

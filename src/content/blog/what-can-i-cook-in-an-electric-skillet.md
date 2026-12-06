@@ -8,6 +8,7 @@ slug: what-can-i-cook-in-an-electric-skillet
 pubDate: 2020-09-06
 modDate: 2026-10-07
 image: ""
+coverAsin: B0007XRTDG
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""

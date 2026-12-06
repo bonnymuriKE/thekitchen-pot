@@ -10,6 +10,7 @@ slug: what-is-the-difference-between-a-food-processor-and-a-blender
 pubDate: 2020-06-02
 modDate: 2026-09-22
 image: /images/blenders-vs-food-processors.jpg
+coverAsin: B01AXM4WV2
 description: What is the difference between a food processor and a blender? One
   needs liquid, one does not. See which machine wins each job, and which one to
   buy first.

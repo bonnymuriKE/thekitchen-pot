@@ -8,6 +8,7 @@ slug: what-gauge-stainless-steel-sink-is-best
 pubDate: 2020-05-12
 modDate: 2026-09-30
 image: ""
+coverAsin: B0032C5YGI
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

@@ -6,6 +6,7 @@ pubDate: 2026-08-22
 modDate: 2026-09-24
 author: Boniface Muriuki
 image: ""
+coverAsin: B009JXPS6U
 coverAlt: A tri-ply stainless steel frying pan with its layered edge visible next to a saucepan
 excerpt: "Stainless steel is a poor conductor of heat, and that one fact shapes every pan made from it. Here is what the alloy really is, why it comes in layers, and how to cook on it."
 description: "What is stainless steel cookware? The metallurgy in plain English, what 18/10 means, why pans are clad, how to stop food sticking, and the nickel question."

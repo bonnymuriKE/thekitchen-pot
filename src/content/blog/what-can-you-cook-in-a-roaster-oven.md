@@ -8,6 +8,7 @@ slug: what-can-you-cook-in-a-roaster-oven
 pubDate: 2020-05-25
 modDate: 2026-10-07
 image: ""
+coverAsin: B0BCPW5W9H
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""

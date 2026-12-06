@@ -6,6 +6,7 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-08-22
 modDate: 2026-09-24
 image: /images/12innonstick_2000x.png
+coverAsin: B009HBKQ16
 excerpt: Nonstick cookware is a metal pan with a slippery coating baked onto it.
   Here is the chemistry behind PTFE and ceramic, what the safety warnings really
   mean, and when to replace a pan.

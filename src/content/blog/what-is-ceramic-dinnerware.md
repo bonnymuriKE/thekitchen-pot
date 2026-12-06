@@ -6,6 +6,7 @@ pubDate: 2026-08-22
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B019EEUQ2O
 coverAlt: "A stack of white porcelain plates beside speckled stoneware bowls and a thin bone china cup on a wooden kitchen counter"
 excerpt: "Ceramic is not one material. Learn the real difference between earthenware, stoneware, porcelain and bone china, how to tell which one you own, and how to keep it safe, unchipped and free of gray marks."
 description: "Ceramic dinnerware explained: how earthenware, stoneware, porcelain and bone china differ, if each is safe, and how to use and care for the plates you own."

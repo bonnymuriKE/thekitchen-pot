@@ -10,6 +10,7 @@ slug: sous-vide-power-precision-cooker
 pubDate: 2020-04-12
 modDate: 2026-09-22
 image: /images/Sous-Vide-Machine-and-Gear-1.jpg
+coverAsin: B0BQ9F56WV
 description: "Six sous vide precision cookers compared: Anova, Breville,
   Inkbird, Instant and Monoprice, with verified specs, food safety basics and
   clear pros and cons."

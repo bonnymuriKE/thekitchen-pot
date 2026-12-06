@@ -6,6 +6,7 @@ pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B01N4DRZK1
 coverAlt: "A small kitchen counter cleared of clutter, with a wooden magnetic knife strip on the backsplash holding a chef's knife, a bread knife and a paring knife, and an open drawer below with a bamboo in-drawer knife tray"
 excerpt: "A knife block eats counter space a small kitchen cannot spare. Here is how to move your knives onto the wall, into a drawer or behind a cabinet door, while keeping the edges sharp and little hands safe."
 description: "How to store knives without a block: use a magnetic strip, an in-drawer tray or edge guards, and keep every blade sharp, dry and safely away from children."

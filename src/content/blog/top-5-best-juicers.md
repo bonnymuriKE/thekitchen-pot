@@ -8,6 +8,7 @@ slug: top-5-best-juicers
 pubDate: 2020-06-25
 modDate: 2026-09-22
 image: ""
+coverAsin: B016J1ICDU
 category: Beverages Equipment
 author: Boniface Muriuki
 authorImage: ""

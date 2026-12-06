@@ -8,6 +8,7 @@ slug: top-5-keurig-coffee-maker
 pubDate: 2020-06-20
 modDate: 2026-10-07
 image: ""
+coverAsin: B078NN17K3
 category: Beverages Equipment
 author: Boniface Muriuki
 authorImage: ""

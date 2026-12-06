@@ -6,6 +6,7 @@ pubDate: 2026-12-03
 modDate: 2026-12-03
 author: Boniface Muriuki
 image: ""
+coverAsin: B00009MDBU
 coverAlt: "A compact tiny house galley kitchen with a two-burner induction cooktop, a small undermount sink, a cast iron skillet and a magnetic knife bar under a loft"
 excerpt: "A tiny house kitchen has to cook dinner, survive a 30-amp hookup and sometimes ride down the highway. Here are the layouts, appliances, power math, storage tricks and safety gear that make a few feet of counter work."
 description: "Tiny house kitchen ideas that work: trailer layouts, propane vs induction, amp and inverter limits, 12V or apartment fridges, small sinks and storage tips."

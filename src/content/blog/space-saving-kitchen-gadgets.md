@@ -6,6 +6,7 @@ pubDate: 2026-12-04
 modDate: 2026-12-04
 author: Boniface Muriuki
 image: ""
+coverAsin: B00EZQQJS2
 coverAlt: "A collapsed silicone colander, a stack of pans with the handles removed and a roll-up drying rack laid across a small kitchen sink"
 excerpt: "The gadgets that save the most room are the ones built to shrink, stack, hang or cover three jobs at once. Here is how each design works, which ones earn a spot in a small kitchen, and which to skip."
 description: "Space-saving kitchen gadgets that fold flat, nest, hang or sit over the sink, plus which designs free real room in a small kitchen and which tools to skip."

@@ -8,6 +8,7 @@ slug: top-10-best-electric-can-opener
 pubDate: 2020-07-14
 modDate: 2026-10-07
 image: ""
+coverAsin: B00T4RH8E6
 category: Small Appliances
 author: Boniface Muriuki
 authorImage: ""

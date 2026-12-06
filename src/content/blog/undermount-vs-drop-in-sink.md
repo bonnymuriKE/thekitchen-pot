@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B0002YXQV4
 coverAlt: "Two kitchen counters side by side: a stainless undermount sink set below a gray quartz counter, and a stainless drop-in sink with its rim resting on a white laminate counter"
 excerpt: "One sink lets you wipe crumbs straight into the bowl. The other sits on top of any counter and swaps out in an afternoon. Here is how undermount and drop-in sinks differ in install, cleaning, cost, leaks and resale, and which one fits your counter."
 description: "Undermount vs drop-in sink compared: which countertops each needs, cleaning, costs, DIY install, leaks and clip failures, and which one suits your kitchen."

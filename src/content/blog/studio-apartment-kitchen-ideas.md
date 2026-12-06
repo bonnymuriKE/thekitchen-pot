@@ -6,6 +6,7 @@ pubDate: 2026-10-07
 modDate: 2026-10-08
 author: Boniface Muriuki
 image: ""
+coverAsin: B01FLR0ET8
 coverAlt: "A studio apartment kitchenette along one wall with pale cabinets, a clear counter, a small rolling cart used as a room divider and a sofa in the foreground"
 excerpt: "A studio kitchen sits in your living room, so it has to cook well, store a lot and look calm from the sofa. These ideas cover zoning, hiding, storage, appliances and smells."
 description: "Studio apartment kitchen ideas that zone, hide and organize a kitchenette open to your living room, plus the appliances you need and how to stop the smell."

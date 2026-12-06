@@ -6,6 +6,7 @@ pubDate: 2026-10-20
 modDate: 2026-10-20
 author: Boniface Muriuki
 image: ""
+coverAsin: B00006JSUA
 coverAlt: "A clad stainless steel skillet with a pan sauce next to a black cast iron skillet holding a seared steak on a small apartment stove"
 excerpt: "Stainless steel and cast iron both last a lifetime, but they cook very differently. Here is which skillet wins for searing, eggs, tomato sauce, induction and glass tops, and which one you should buy first."
 description: "Stainless steel vs cast iron skillet: which heats faster, sears better, handles eggs, tomato sauce and induction, and which one to buy first for your home."
