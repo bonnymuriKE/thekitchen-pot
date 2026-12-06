@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/space-saving-baking-tools-cover.webp
+coverAsin: B006BSBRWK
 coverAlt: "A compact baking kit laid out on a small counter: nesting mixing bowls, a hand mixer, a slim digital scale, a bench scraper, a French rolling pin and a rolled silicone mat"
 excerpt: "A baker's working kit fits in one drawer and one shelf. These are the space-saving baking tools that cover almost every recipe, the gadgets you can skip, and how to store it all in a small kitchen."
 description: "The space-saving baking tools worth owning in a small kitchen: nesting bowls, a hand mixer, a slim scale and multiuse tools, plus the gadgets you can skip."
@@ -45,10 +46,18 @@ The good news is that a baker's working kit is small. Seven or eight well-chosen
 
 Here is the whole kit, what each tool replaces, and how much room it takes.
 
-![A space-saving baking kit: what each tool replaces and how it stores](/images/blog/space-saving-baking-tools-chart.webp)
+| Tool | Replaces | How It Stores |
+| --- | --- | --- |
+| Nesting bowl set | Separate bowls, colander, sieve, measuring cups | Nests |
+| Hand mixer | A stand mixer, for most bakers | Drawer or bin |
+| Digital scale | Most measuring cups and extra bowls | Slides in flat |
+| Bench scraper | Dough cutter, pastry and counter scraper | Stands up |
+| French rolling pin | Handled rolling pin | Stands up |
+| Silicone baking mats | Parchment rolls, greasing pans | Rolls up |
+| 3-tier cooling rack | Three flat cooling racks | Folds flat |
+| Spatula and whisk | A drawer of spoons and beaters | Stands up |
 
 You do not need everything on day one. A bowl, a spatula, a whisk and measuring cups will bake your first batch of cookies. The rest earns its place as you bake more. If you are still setting up a kitchen from scratch, our [first apartment kitchen essentials list](/blog/first-apartment-kitchen-essentials-list/) covers the non-baking basics.
-
 
 ## Start With Bowls That Do More Than Hold Batter
 

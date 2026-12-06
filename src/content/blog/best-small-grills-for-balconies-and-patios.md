@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/best-small-grills-for-balconies-cover.webp
+coverAsin: B00FGEIRU0
 coverAlt: "A compact electric grill on a small stand on a narrow apartment balcony, with a potted herb and a string of lights on the railing"
 excerpt: "A balcony grill stays outside, plugs into the wall and has to pass your building's rules. These five small grills cover electric searing, wood smoke, budget cookouts and a gas option for patios."
 description: "The best small grills for balconies and patios, electric first: plug-in grills that sear, smoke and fit a narrow balcony, plus a gas grill for open patios."
@@ -63,8 +64,6 @@ Before you pick one, read our [balcony grilling safety tips and rules](/blog/bal
 | Napoleon TravelQ PRO285X | Propane | 285 sq in | About 50 lb boxed | 12,000 BTU, 2 burners | $479 |
 
 Prices are the makers' list prices or typical prices. Retailers change them often, so use the buttons below for today's price.
-
-![Balcony grill fit guide: footprint, power and building rules for each pick](/images/blog/balcony-grill-fit-guide.webp)
 
 ## 1. [Weber Q1400 Electric Grill](https://www.amazon.com/Weber-52020001-Q1400-Electric-Grill/dp/B00FGEIRU0/?tag=kitchenpot-20): Best Overall
 

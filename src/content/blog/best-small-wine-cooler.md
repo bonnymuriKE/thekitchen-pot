@@ -6,6 +6,7 @@ pubDate: 2026-12-05
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/best-small-wine-cooler-cover.webp
+coverAsin: B08BJF2WP6
 coverAlt: "A slim glass-door wine cooler with a dozen bottles tucked into the gap between a counter and a wall in a small kitchen"
 excerpt: "Wine does not belong in the kitchen fridge for long, and most small kitchens have no room for a big cellar. These six small wine coolers fit a counter, a narrow gap, a shallow wall or the space under a counter."
 description: "The best small wine cooler for a small kitchen: six slim, countertop and under-counter picks that fit tight spaces, plus how to pick cooling type and size."
@@ -69,8 +70,6 @@ Each one solves a different space problem. Measure your gap first, then read the
 | Koolatron 18-Bottle Slim | 18 | 22.5 x 10 x 38 in | Thermoelectric | 54 to 66°F top, 46 to 66°F bottom | 2 |
 
 Bottle counts assume standard 750 ml Bordeaux-shape bottles. Wider bottles, like Burgundy, Champagne and Pinot Noir, take more room, so plan on a few less.
-
-![Small wine cooler fit guide: which cooler fits which space in a small kitchen](/images/blog/small-wine-cooler-fit-guide.webp)
 
 ## 1. [Ivation 12-Bottle Compressor Wine Cooler](https://www.amazon.com/Ivation-Compressor-Refrigerator-Freestanding-Temperature/dp/B08BJF2WP6/?tag=kitchenpot-20): Best Overall
 

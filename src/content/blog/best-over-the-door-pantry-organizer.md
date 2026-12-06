@@ -6,6 +6,7 @@ pubDate: 2026-12-05
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/best-over-the-door-pantry-organizer-cover.webp
+coverAsin: B00CC2JPXW
 coverAlt: "A white wire over-the-door rack with eight baskets of cans, spices and snacks hanging on the back of a narrow pantry door"
 excerpt: "The back of a pantry door can hold as much as a full shelf. These six over-the-door pantry organizers fit narrow doors, wide doors, short doors and tight budgets."
 description: "The best over-the-door pantry organizer for small kitchens: six racks for narrow, wide and short doors, plus how to measure clearance and load them safely."
@@ -61,8 +62,6 @@ Measure your door's width and height before you choose. Then match the rack to t
 | CLEASO 6-Tier Narrow | 13.1 in | 52.3 in | 6 adjustable baskets | Shallow | Door |
 | VyGrow Wood and Metal | 16.7 in | About 64 in | 8 adjustable baskets | About 5.1 in | Door |
 | Simple Houseware 24-Pocket | 19 in | 64 in | 24 clear pockets | Pocket | Door |
-
-![Over-the-door pantry organizer size guide by door width and height](/images/blog/over-the-door-pantry-organizer-size-guide.webp)
 
 ## 1. [ClosetMaid Adjustable 8-Tier Organizer Rack, 12-Inch](https://www.amazon.com/ClosetMaid-1231-Adjustable-77-Inch-12-Inch/dp/B00CC2JPXW/?tag=kitchenpot-20): Best Overall
 

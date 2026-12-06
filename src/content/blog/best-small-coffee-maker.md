@@ -6,6 +6,7 @@ pubDate: 2026-12-05
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/best-small-coffee-maker-cover.webp
+coverAsin: B000EPLK6O
 coverAlt: "A compact 5-cup drip coffee maker tucked under a wall cabinet on a narrow apartment counter, with two mugs beside it"
 excerpt: "A 12-cup machine is wasted counter space when you drink two mugs a day. These six small coffee makers brew 1 to 5 cups of real drip coffee from grounds, with no pods, and fit under low cabinets."
 description: "The best small coffee maker for one or two people: six compact drip brewers that make 1 to 5 cups from grounds, no pods and fit under low kitchen cabinets."
@@ -67,8 +68,6 @@ Every pick fits under a standard wall cabinet. Choose by how many mugs you drink
 | Mr. Coffee Programmable 5-Cup | 5 cups, 25 oz | 9.7 x 7.1 x 10.6 in | Glass | Yes | Paper |
 | Mr. Coffee Mini Brew Switch | 5 cups, 25 oz | 9.8 x 10.7 x 7.2 in | Glass | No | Paper |
 | Hamilton Beach The Scoop 47620 | 8 to 14 oz | About 11 x 7 x 14 in | Your mug | No | Built-in mesh scoop |
-
-![Small coffee maker size guide: how many mugs each machine makes](/images/blog/small-coffee-maker-size-guide.webp)
 
 ## 1. [Zojirushi Zutto 5-Cup Drip Coffeemaker EC-DAC50](https://www.amazon.com/Zojirushi-EC-DAC50-Zutto-5-Cup-Coffeemaker/dp/B000EPLK6O/?tag=kitchenpot-20): Best Overall
 

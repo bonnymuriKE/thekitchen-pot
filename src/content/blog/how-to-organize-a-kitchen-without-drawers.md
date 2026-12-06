@@ -6,6 +6,7 @@ pubDate: 2026-12-05
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/kitchen-without-drawers-cover.webp
+coverAsin: B003M8GMYA
 coverAlt: "A small kitchen with no drawers, using a rotating utensil crock, a magnetic knife strip, a flatware caddy and a pull-out shelf inside a base cabinet"
 excerpt: "No drawers at all? Silverware, utensils, knives, towels and the junk-drawer clutter all need a new home. Here is where each one goes, and how to build drawers into cabinets you already have."
 description: "How to organize a kitchen without drawers: where silverware, utensils, knives and towels go instead, plus pull-out shelves and carts that add drawers fast."
@@ -65,8 +66,6 @@ Start with a list of what a normal kitchen keeps in drawers. Then give each grou
 | Dish towels and oven mitts | Hooks and a basket | Hooks on a cabinet side, folded stack in a basket |
 | Junk drawer items | One lidded bin | A single labeled box |
 | Batteries, takeout menus, tape | Out of the kitchen | A hall closet or entry shelf |
-
-![Where things go in a kitchen without drawers](/images/blog/kitchen-without-drawers-map.webp)
 
 ## Silverware: Stand It Up
 

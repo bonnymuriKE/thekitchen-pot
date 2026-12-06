@@ -7,6 +7,7 @@ pubDate: 2026-09-21
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/best-bakeware-for-small-kitchens-cover.webp
+coverAsin: B09W9YZCCG
 coverAlt: "A quarter sheet pan, a square cake pan, a six-cup muffin pan and a cast iron skillet stacked neatly on a narrow kitchen shelf"
 excerpt: "Small kitchens bake best with a few compact pans that fit small ovens, stack flat and do more than one job. These six pieces cover cookies, brownies, muffins, casseroles, bread and pie."
 description: "The best bakeware for small kitchens: a quarter sheet with rack, toaster oven pans, an 8-inch square, a 6-cup muffin pan, glass dish and cast iron skillet."
@@ -240,7 +241,14 @@ Most cast iron is heavy, which puts many people off. The Lancaster weighs about 
 
 Here is how these pieces map onto everyday baking. If a recipe asks for a pan you do not own, there is almost always a swap.
 
-![Small-kitchen pan swaps: which compact pan to use when a recipe calls for a 9x13, half sheet, 12-cup muffin tin, pie plate, round cake pan or loaf pan](/images/blog/small-kitchen-bakeware-pan-swaps.webp)
+| Recipe Calls For | Use Instead | Adjust |
+| --- | --- | --- |
+| 9x13 pan | 8-inch square | Halve the recipe, check early |
+| Half sheet pan | Quarter sheet | Bake in two rounds or halve the recipe |
+| 12-cup muffin tin | 6-cup muffin pan | Halve the batter, same time |
+| 9-inch pie plate | Cast iron skillet | Bake on a lower rack |
+| 8-inch round cake pan | 8-inch square | Slightly shorter bake |
+| Loaf pan (quick bread) | Cast iron skillet | Check 10 minutes early |
 
 The pattern is simple: halve the recipe or bake in rounds, and start checking early because smaller amounts cook faster. Our guide to [compact baking sheet and pan sizes](/blog/compact-baking-sheet-and-pan-sizes-for-small-kitchens/) has the full size chart.
 

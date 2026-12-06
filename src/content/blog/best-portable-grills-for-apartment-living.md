@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/best-portable-grills-for-apartments-cover.webp
+coverAsin: B00FGEHG6Q
 coverAlt: "A small tabletop gas grill with its lid latched, resting on a closet shelf beside a folded chair and a propane cylinder"
 excerpt: "No yard, no garage, maybe no balcony. These five portable grills carry in one trip, pack into a closet between cookouts, and still cook a proper meal for two to four people."
 description: "The best portable grills for apartment living: five gas, griddle and charcoal grills you carry in one trip and keep in a closet, plus fuel and lease rules."
@@ -61,8 +62,6 @@ Before you buy any of them, read your lease and our [balcony grilling safety rul
 | Cuisinart CCG-190RB | Charcoal | 196 sq in | About 4 lb | 14-inch round | $29.99 to $39.99 |
 
 Prices are the makers' list prices. Retailers often sell for less, so use the buttons below for today's price.
-
-![Portable grills compared by weight and cooking area](/images/blog/portable-grills-weight-vs-cooking-area.webp)
 
 ## 1. [Weber Q1200](https://www.amazon.com/Weber-51060001-Q1200-Liquid-Propane/dp/B00FGEHG6Q/?tag=kitchenpot-20): Best Overall
 

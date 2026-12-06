@@ -6,6 +6,7 @@ pubDate: 2026-09-21
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/best-small-ovens-for-baking-cover.webp
+coverAsin: B001L5TVGW
 coverAlt: "A green countertop toaster oven baking a tray of cookies, with a loaf pan and rolling pin on the counter beside it"
 excerpt: "A countertop oven can bake cookies, cakes and small loaves, as long as your pans fit inside it. These five small ovens cover 9x13 pans, flip-up storage, tiny counters and no-preheat baking."
 description: "The best small ovens and toaster ovens for baking: picks that fit a 9x13 pan, flip up for storage or suit tiny counters, plus pan sizes and tips that work."
@@ -220,8 +221,6 @@ It is also the best-looking oven here, with a rounded retro body in Cozy Greenis
 ## Will Your Pans Fit? Check This Before You Buy
 
 The oven's pizza size is the most useful number on the box, because makers test it with a real pan. Use it to guess what else will fit.
-
-![Which baking pans fit small ovens rated for 9-inch, 11-inch, 12 to 13-inch pizzas or a 9x13 pan](/images/blog/small-oven-pan-size-guide.webp)
 
 | Oven Fits | Pans That Usually Fit | Pans That Usually Will Not |
 | --- | --- | --- |

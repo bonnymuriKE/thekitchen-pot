@@ -6,6 +6,7 @@ pubDate: 2026-12-05
 modDate: 2026-12-05
 author: Boniface Muriuki
 image: /images/blog/above-refrigerator-storage-ideas-cover.webp
+coverAsin: B0BZXTF3TC
 coverAlt: "Lidded woven baskets and clear handled bins neatly lined up on top of a refrigerator, with baking sheets stored upright in the cabinet above"
 excerpt: "The top of the fridge and the cabinet above it are some of the most wasted space in a small kitchen. Here is what belongs up there, what never does, and the bins and racks that make it easy to reach."
 description: "Above refrigerator storage ideas for small kitchens: what belongs on the fridge top, what never does, and the bins, racks and risers that keep it in reach."
@@ -65,8 +66,6 @@ ENERGY STAR advises keeping a fridge [away from heat sources and leaving a few i
 | Backstock of sealed, heat-tolerant dry goods | Cleaning chemicals or anything flammable |
 
 Heat is the main reason for the right-hand column. Wine ages badly in warm air. If you keep wine at home, a [small wine cooler](/blog/best-small-wine-cooler/) is a better home than the top of a fridge. Oils go rancid faster when warm. Medicines and vitamins should be kept cool and dry, usually not in the kitchen at all.
-
-![What to store above the refrigerator and what to keep elsewhere](/images/blog/above-refrigerator-storage-guide.webp)
 
 ## Three Kinds of Above-Fridge Space
 
