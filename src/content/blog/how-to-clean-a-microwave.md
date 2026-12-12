@@ -66,7 +66,7 @@ Fill a microwave-safe bowl with about one cup of water. Add one of these:
 - **Vinegar:** add one or two tablespoons of white vinegar.
 - **Plain water:** works for light messes if you have nothing else.
 
-![Two lemon halves ready to add to a bowl of water for steam cleaning a microwave](/images/blog/how-to-clean-a-microwave-lemon.webp)
+![Two lemon halves ready to add to a bowl of water for steam cleaning a microwave](/images/blog/how-to-clean-a-microwave-lemon-halves.webp)
 
 Put a wooden spoon or chopstick in the bowl. It gives the boiling water something to bubble against and helps prevent it from boiling over suddenly.
 
@@ -124,7 +124,7 @@ The door gets fingerprints outside and splatter inside.
 
 ## How to Clean the Outside and Control Panel
 
-![A white countertop microwave with a black glass door next to a coffee machine](/images/blog/how-to-clean-a-microwave-countertop.webp)
+![A white countertop microwave with a black glass door next to a coffee machine](/images/blog/how-to-clean-a-microwave-countertop-model.webp)
 
 Never spray cleaner straight onto a microwave. Liquid can seep into the control panel and vents.
 
@@ -174,7 +174,7 @@ Keep the vents and the area behind the microwave clean too, since spilled grease
 
 ## Habits That Keep a Microwave Clean
 
-![A cream retro microwave on a dark countertop in a small tiled kitchen](/images/blog/how-to-clean-a-microwave-small-kitchen.webp)
+![A cream retro microwave on a dark countertop in a small tiled kitchen](/images/blog/how-to-clean-a-microwave-retro-model.webp)
 
 Most of the mess inside a microwave comes from a few foods: sauces, soups, oatmeal, pasta and anything reheated uncovered. A few habits stop splatter before it starts.
 
