@@ -88,6 +88,8 @@ It's one of the most reviewed burr grinders on Amazon, and owners keep praising 
 
 [Check Price on Amazon](https://www.amazon.com/Breville-BCG820BSS-Smart-Grinder-Pro/dp/B00OXGXW8O/?tag=kitchenpot-20)
 
+![Whole coffee beans sitting over the burr of a grinder](/images/blog/best-burr-coffee-grinder-beans.webp)
+
 ## 2. [Baratza Encore ESP](https://www.amazon.com/Baratza-Encore-ESP-Coffee-Grinder/dp/B0BW272XCV/?tag=kitchenpot-20): Best for Espresso and Filter
 
 - **Type:** Electric conical burr grinder
@@ -200,6 +202,8 @@ Use this as a starting point, then adjust a step or two finer or coarser to tast
 | Cold brew | Extra coarse | Cracked peppercorns | [Best cold brew coffee makers](/blog/best-cold-brew-coffee-maker/) |
 
 If your French press coffee tastes muddy, the grind is probably too fine or uneven. Our guide on [why French press coffee is gritty](/blog/why-is-your-french-press-coffee-always-gritty/) walks through the fixes.
+
+![Hands turning the crank of a manual coffee grinder](/images/blog/best-burr-coffee-grinder-manual.webp)
 
 ## How to Choose a Burr Grinder
 

@@ -122,6 +122,8 @@ The construction is fully clad tri-ply with a 1050 aluminum core, a grade of alu
 
 [Check Price at Goldilocks](https://www.awin1.com/cread.php?awinmid=90353&awinaffid=1956629&clickref=best-tri-ply-stainless-steel-cookware&ued=https%3A%2F%2Fcookgoldilocks.com%2Fproducts%2Fcookware-set)
 
+![Cream sauce stirred in a stainless steel pan on the stove](/images/blog/best-tri-ply-stainless-steel-cookware-sauce.webp)
+
 ## 3. [Cuisinart MultiClad Pro 12-Piece Set](https://www.amazon.com/Cuisinart-MultiClad-Pro-12-Piece-Stainless-Steel-Set/dp/B009JXPS6U/?tag=kitchenpot-20): Best Value With a Steamer
 
 - **Type:** Fully clad tri-ply stainless steel set
@@ -211,6 +213,8 @@ The steamer insert is a nice bonus at this price. It fits the saucepan and stock
 **Who should buy it:** students, renters and anyone setting up a first kitchen. Our [first apartment kitchen essentials list](/blog/first-apartment-kitchen-essentials-list/) shows what else to buy alongside it.
 
 [Check Price on Amazon](https://www.amazon.com/Cooks-Standard-10-Piece-Multi-Ply-Stainless/dp/B00421AYJK/?tag=kitchenpot-20)
+
+![Stainless steel stockpots simmering on a stove](/images/blog/best-tri-ply-stainless-steel-cookware-pots.webp)
 
 ## How Tri-Ply Cookware Works
 

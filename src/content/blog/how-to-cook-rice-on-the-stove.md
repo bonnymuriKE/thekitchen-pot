@@ -5,9 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-12-12
 modDate: 2026-12-12
 author: Boniface Muriuki
-image: ""
-coverAsin: B007TUQF9O
-coverAlt: "Rinsed white rice draining in a fine mesh stainless steel strainer over a bowl"
+image: "/images/blog/how-to-cook-rice-on-the-stove-cover.webp"
+coverAlt: "Rice simmering in a saucepan on a gas stove"
 excerpt: "No rice cooker? A saucepan with a tight lid makes rice that's just as good. Here are the water ratios and cook times for white, jasmine, basmati, brown and sushi rice, plus fixes for mushy, crunchy and burnt rice."
 description: "How to cook rice on the stove: easy water ratios and cook times for white, jasmine, basmati, brown and sushi rice, plus fast fixes for mushy or burnt rice."
 seo: "How to cook rice on the stove: water ratios and times for white, jasmine, basmati, brown and sushi rice, plus fixes for mushy, sticky or burnt rice."
@@ -104,6 +103,8 @@ When the timer goes, take the pot off the burner with the lid still on. Leave it
 
 Remove the lid and fluff the rice gently with a fork or paddle, lifting from the bottom. Serve right away, or keep the lid on for up to 20 minutes to hold it warm.
 
+![Rice stirred with a wooden spoon in a pan on the stove](/images/blog/how-to-cook-rice-on-the-stove-pan.webp)
+
 ## How to Cook Brown Rice on the Stove
 
 Brown rice still has its bran layer, which makes it chewier and nuttier. It also means water takes longer to get in.
@@ -184,6 +185,8 @@ The stove is the classic method, but it isn't the only one.
 A thin layer of rice stuck to the bottom is normal, especially in stainless steel. Don't scrub it dry. Fill the pot with warm water and let it soak for 15 to 20 minutes, and the rice will lift right off.
 
 For a scorched layer, add a little water and a spoonful of baking soda, simmer for a few minutes, then scrape gently with a wooden spoon. Our guide on [how to clean stainless steel pans](/blog/how-to-clean-stainless-steel-pans/) has more methods for stubborn spots.
+
+![Bowl of fluffy cooked white rice](/images/blog/how-to-cook-rice-on-the-stove-bowl.webp)
 
 ## Storing and Reheating Leftover Rice
 

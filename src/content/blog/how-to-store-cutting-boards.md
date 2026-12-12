@@ -5,9 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-12-12
 modDate: 2026-12-12
 author: Boniface Muriuki
-image: ""
-coverAsin: B0C37KLP23
-coverAlt: "An adjustable multi-tier rack holding cutting boards and pans upright inside a kitchen cabinet"
+image: "/images/blog/how-to-store-cutting-boards-cover.webp"
+coverAlt: "Wooden cutting boards standing upright against a wall"
 excerpt: "Cutting boards are awkward to store: big, flat and easy to warp if they're put away wet. Store them upright with air around them and they'll stay flat, dry and easy to grab. Here are nine places to keep them, even in a tiny kitchen."
 description: "How to store cutting boards in a small kitchen on upright racks, cabinet doors, wall rails and counter stands, plus how to keep wooden boards from warping."
 seo: "How to store cutting boards in a small kitchen: upright racks, cabinet doors, wall rails and counter displays, plus how to stop wooden boards warping."
@@ -61,6 +60,8 @@ Even the best storage spot fails if the board goes in wet.
 4. Only put it away once both sides feel completely dry.
 
 A dish rack with a wide slot works well for this. Our guide to [dish drying rack ideas for small kitchens](/blog/dish-drying-rack-ideas-for-small-kitchens/) includes racks with board slots.
+
+![Wooden cutting boards hanging from a wall rail with hooks](/images/blog/how-to-store-cutting-boards-rail.webp)
 
 ## 9 Ways to Store Cutting Boards
 
@@ -188,6 +189,8 @@ Storage gets much easier when you own the right number of boards. Most home cook
 | Serving board (optional) | Any | Cheese, bread and snacks at the table |
 
 If you have more than four, sort them. Keep the ones you reach for every week and pass on boards that are cracked, deeply scored or warped. A board with deep knife grooves is harder to clean, and our guide on [how to clean a wooden cutting board](/blog/how-to-clean-a-wooden-cutting-board/) explains when sanding can save it.
+
+![Three wooden boards hanging on a kitchen wall](/images/blog/how-to-store-cutting-boards-hooks.webp)
 
 ## Store Your Boards Near Your Knives
 

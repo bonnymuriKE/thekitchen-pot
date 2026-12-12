@@ -114,6 +114,8 @@ The die-cast metal body feels solid and wipes clean. Each pair of slots has its 
 
 [Check Price on Amazon](https://www.amazon.com/Breville-BTA840XL-Die-Cast-4-Slice-Toaster/dp/B001415B12/?tag=kitchenpot-20)
 
+![Slices of whole grain bread going into a toaster](/images/blog/best-4-slice-toaster-bread.webp)
+
 ## 3. [Breville BTA730XL A Bit More 4-Slice Toaster](https://www.amazon.com/Breville-BTA730XL-More-4-Slice-Toaster/dp/B00COMHBT0/?tag=kitchenpot-20): Best Long-Slot Toaster
 
 - **Type:** 4-slice long-slot toaster
@@ -204,6 +206,8 @@ Nearly every 4-slice toaster has two control panels, each for a pair of slots. T
 ### Size and Counter Space
 
 Measure before you buy. Square 4-slice toasters are usually 11 to 12 inches wide. Long-slot models are 15 to 16 inches wide but narrower front to back. If counter space is very tight, our [best 2-slice toaster guide](/blog/best-2-slice-toaster/) has smaller options. Our ideas for [where to put a microwave in a small kitchen](/blog/where-to-put-microwave-in-small-kitchen/) work for toasters too.
+
+![Two slices of golden toast on a plate with butter](/images/blog/best-4-slice-toaster-toast.webp)
 
 ## Toaster vs Toaster Oven
 

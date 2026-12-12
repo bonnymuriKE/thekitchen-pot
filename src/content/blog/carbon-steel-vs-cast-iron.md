@@ -5,9 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-12-12
 modDate: 2026-12-12
 author: Boniface Muriuki
-image: ""
-coverAsin: B01D0468Q2
-coverAlt: "A black seasoned carbon steel skillet with sloped sides next to a heavier cast iron skillet"
+image: "/images/blog/carbon-steel-vs-cast-iron-cover.webp"
+coverAlt: "Steak with tomatoes and peppers in a cast iron grill pan"
 excerpt: "Carbon steel and cast iron are close cousins. Both are mostly iron, both need seasoning and both last for decades. The real differences are weight, how fast each pan reacts to the burner and which jobs each one does best."
 description: "Carbon steel vs cast iron: carbon steel is light and heats fast for eggs and stir-fries, while cast iron holds more heat for steaks, burgers and cornbread."
 seo: "Carbon steel vs cast iron: weight, heat-up speed, heat retention, seasoning, induction use, warping and which pan to buy first for eggs, steak and stir-fries."
@@ -83,6 +82,8 @@ That matters more than it sounds. A full 12-inch cast iron skillet can top 10 po
 
 It also matters for storage. Heavy pans on a wall rack or a [pot rack](/blog/pots-and-pans-rack-reviews/) need solid anchors. A light carbon steel pan hangs from almost any hook. If space is tight, our guide on [storing pots and pans in a small kitchen](/blog/store-pots-and-pans-in-a-small-kitchen/) shows where each type fits best.
 
+![Steak searing in a dark steel pan on an induction burner](/images/blog/carbon-steel-vs-cast-iron-sear.webp)
+
 ## How Each Pan Handles Heat
 
 Here's the part that decides most cooking results.
@@ -156,6 +157,8 @@ Each pan has one weakness that the other doesn't.
 **Cast iron can crack.** It almost never warps, but it is brittle. A drop onto a tile floor or cold water on a red-hot pan can split it. Treat it as heavy glassware, not as a hammer.
 
 You can often hear trouble before you see it. A pan that pings, ticks or rocks on the burner is telling you something, as we explain in [what your cookware sounds mean](/blog/what-your-cookware-sounds-are-telling-you/).
+
+![Food browning in a skillet on a gas burner](/images/blog/carbon-steel-vs-cast-iron-stove.webp)
 
 ## Induction, Glass Tops, Gas and Grills
 

@@ -5,9 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-12-12
 modDate: 2026-12-12
 author: Boniface Muriuki
-image: ""
-coverAsin: B00004S9HE
-coverAlt: "A black cast iron Dutch oven with its lid on, set up on a stovetop burner for baking a cake"
+image: "/images/blog/how-to-bake-without-an-oven-cover.webp"
+coverAlt: "Freshly baked chocolate ring cake in its pan"
 excerpt: "No oven? You can still bake cakes, bread, brownies and even pizza. A lidded pot on the stove, a covered skillet, a steamer, a microwave or a pressure cooker can each do part of an oven's job if you set them up right."
 description: "How to bake without an oven using a lidded pot with a rack on the stove, a covered skillet, a steamer, a microwave or pressure cooker for cakes and breads."
 seo: "How to bake without an oven using a pot on the stove, a covered skillet, steaming, a microwave, pressure cooker, slow cooker, rice cooker, air fryer or grill."
@@ -59,6 +58,8 @@ Start here, then jump to the method that fits.
 | Cheesecake | Electric pressure cooker | Steaming |
 | Pizza | Covered skillet | Grill |
 | Single dessert | Microwave mug cake | Air fryer |
+
+![Saucepan and kettle on a gas stovetop](/images/blog/how-to-bake-without-an-oven-stovetop.webp)
 
 ## Method 1: The Pot-on-the-Stove "Oven"
 
@@ -167,6 +168,8 @@ If you're furnishing a kitchen with no oven, our list of the [best small ovens a
 A gas or charcoal grill with the lid down is a large, hot box. Set it up for indirect heat by lighting one side only. Put the pan on the cool side, close the lid and watch the lid thermometer.
 
 Grills run hotter than you think, so start low and use a heavy pan or a pizza stone underneath to protect the bottom. Pizza, cornbread, cobblers and skillet cookies all do well. Our beginner's guide to [using a charcoal grill](/blog/how-to-use-a-charcoal-grill/) explains two-zone setups.
+
+![Measuring cup of flour in a mixing bowl](/images/blog/how-to-bake-without-an-oven-flour.webp)
 
 ## Three Easy Bakes to Start With
 

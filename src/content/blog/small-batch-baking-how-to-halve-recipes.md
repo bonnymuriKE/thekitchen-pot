@@ -5,9 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-12-12
 modDate: 2026-12-12
 author: Boniface Muriuki
-image: ""
-coverAsin: B01HDKCFAC
-coverAlt: "Two small 6-inch round aluminum cake pans, a size made for half-batch layer cakes"
+image: "/images/blog/small-batch-baking-how-to-halve-recipes-cover.webp"
+coverAlt: "Measuring cup scooping flour from a bowl beside eggs"
 excerpt: "Six cookies, four muffins, a 6-inch cake or two mini loaves. Here is how small-batch baking works for each type of bake, which pans to use, and the small changes that keep half recipes from coming out dry or flat."
 description: "Small-batch baking guide: how to halve cookies, brownies, muffins, cakes and bread, which small pans to use, how to split an egg and how bake times change."
 seo: "Small-batch baking guide: how to halve cookies, brownies, muffins, cakes and bread, which small pans to use, how to split eggs and how bake times change."
@@ -102,6 +101,8 @@ Use this table to find the pan that holds half a standard recipe.
 
 For a full guide to fitting small bakeware into a small kitchen, see our breakdown of [compact baking sheet and pan sizes](/blog/compact-baking-sheet-and-pan-sizes-for-small-kitchens/). Our [pan size substitution guide](/blog/how-to-substitute-baking-pan-sizes/) covers the math for less common pans.
 
+![Measuring cups and spoons laid out for baking](/images/blog/small-batch-baking-how-to-halve-recipes-cups.webp)
+
 ## How to Halve Cookies
 
 Cookies are the easiest bake to cut down. Each cookie bakes on its own, so the bake time never changes.
@@ -167,6 +168,8 @@ Yeast bread is the one bake where small batches need extra care.
 **Rising time:** follow the dough, not the clock. Look for the dough to double in size, the same as with a full batch.
 
 If you bake bread often, a compact [bread machine](/blog/best-bread-machine/) with a 1-pound loaf setting is the easiest way to bake a small loaf with almost no work.
+
+![Flour weighed on a kitchen scale](/images/blog/small-batch-baking-how-to-halve-recipes-scale.webp)
 
 ## Small Tools That Make Small Batches Easier
 

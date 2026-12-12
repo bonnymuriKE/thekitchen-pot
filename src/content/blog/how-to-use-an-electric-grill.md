@@ -5,9 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-12-12
 modDate: 2026-12-12
 author: Boniface Muriuki
-image: ""
-coverAsin: B0BNNYJGZV
-coverAlt: "A compact outdoor electric grill with its lid open on a small balcony table"
+image: "/images/blog/how-to-use-an-electric-grill-cover.webp"
+coverAlt: "Marinated meat and mushrooms cooking on an electric grill plate"
 excerpt: "Electric grills are the easiest way to grill in an apartment or on a balcony with gas and charcoal bans. Here is how to set one up, preheat it properly, get real grill marks and keep it clean."
 description: "How to use an electric grill indoors or out: pick a safe outlet, preheat with the lid closed, oil the food, get grill marks, check cook times and clean it."
 seo: "How to use an electric grill indoors or outdoors: setup, safe outlets, preheating, getting grill marks, cooking times for common foods and cleaning tips."
@@ -86,6 +85,8 @@ Electric grills heat slowly compared with gas. Skipping the preheat is the most 
 - **Contact grills:** usually 5 minutes, until the ready light turns on.
 
 A clean grate heats faster. If yours still has old residue, burn it off during the preheat and brush it before the food goes on.
+
+![Sandwich with grill marks pressed on a contact grill](/images/blog/how-to-use-an-electric-grill-panini.webp)
 
 ## Step 4: Prep the Food Properly
 
@@ -171,6 +172,8 @@ An electric grill won't taste exactly like charcoal. There's no wood smoke and n
 Heat is the other difference. A good gas grill can pass 500°F within ten minutes. Most outdoor electric grills top out lower and take longer to get there. That's why the preheat, the closed lid and dry food matter so much.
 
 In return, you get things gas and charcoal can't offer. There's no fuel to run out of, almost no flare-ups, steady temperature control and permission to grill in places that ban flames. If you want both worlds on a larger patio, our guide to the [best gas and charcoal grill combos](/blog/best-gas-and-charcoal-grill-combo/) shows dual-fuel options.
+
+![Charred zucchini, peppers and onion on a grill](/images/blog/how-to-use-an-electric-grill-vegetables.webp)
 
 ## Grilling Vegetables and Sides
 
