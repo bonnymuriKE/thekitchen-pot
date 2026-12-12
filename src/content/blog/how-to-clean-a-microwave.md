@@ -5,9 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-12-12
 modDate: 2026-12-12
 author: Boniface Muriuki
-image: ""
-coverAsin: B07HRCDDL1
-coverAlt: "A stack of colorful microfiber cleaning cloths ready for wiping down a microwave"
+image: /images/blog/how-to-clean-a-microwave.jpg
+coverAlt: "A hand wiping the inside of a microwave with a soft cleaning cloth"
 excerpt: "Steam does most of the work. A bowl of water with lemon or vinegar loosens baked-on splatters in a few minutes, so you can wipe the inside clean without scrubbing. Here's how to clean every part of a microwave, from the turntable to the door seal and the vent filter."
 description: "How to clean a microwave fast with lemon or vinegar steam, plus how to clean the turntable, door, seal and vent filter and clear out burnt smells for good."
 seo: "How to clean a microwave fast with lemon or vinegar steam, plus how to clean the turntable, door, buttons and vent filter and get rid of burnt smells."
@@ -67,6 +66,8 @@ Fill a microwave-safe bowl with about one cup of water. Add one of these:
 - **Vinegar:** add one or two tablespoons of white vinegar.
 - **Plain water:** works for light messes if you have nothing else.
 
+![Two lemon halves ready to add to a bowl of water for steam cleaning a microwave](/images/blog/how-to-clean-a-microwave-lemon.jpg)
+
 Put a wooden spoon or chopstick in the bowl. It gives the boiling water something to bubble against and helps prevent it from boiling over suddenly.
 
 ### 2. Heat Until the Window Steams Up
@@ -123,6 +124,8 @@ The door gets fingerprints outside and splatter inside.
 
 ## How to Clean the Outside and Control Panel
 
+![A white countertop microwave with a black glass door next to a coffee machine](/images/blog/how-to-clean-a-microwave-countertop.jpg)
+
 Never spray cleaner straight onto a microwave. Liquid can seep into the control panel and vents.
 
 - **Control panel:** wipe with a cloth that's barely damp with soapy water, then dry right away. Some models have a "control lock" setting. Turn it on before cleaning so you don't start the microwave by accident.
@@ -170,6 +173,8 @@ Keep the vents and the area behind the microwave clean too, since spilled grease
 | Charcoal filter (over-the-range) | Every 6 months | Replace |
 
 ## Habits That Keep a Microwave Clean
+
+![A cream retro microwave on a dark countertop in a small tiled kitchen](/images/blog/how-to-clean-a-microwave-small-kitchen.jpg)
 
 Most of the mess inside a microwave comes from a few foods: sauces, soups, oatmeal, pasta and anything reheated uncovered. A few habits stop splatter before it starts.
 
