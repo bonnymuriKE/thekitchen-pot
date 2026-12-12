@@ -1,0 +1,21 @@
+# Rebuilds the site once a day so scheduled (future-dated) articles go live on their date.
+# Needs one repository secret: NETLIFY_BUILD_HOOK (the build hook URL from Netlify).
+name: Daily publish
+
+on:
+  schedule:
+    # 03:00 UTC = 6:00 AM Nairobi time. GitHub may start it a little late.
+    - cron: "0 3 * * *"
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Netlify build
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "NETLIFY_BUILD_HOOK secret is not set"; exit 1; fi
+          curl -fsS -X POST -d '{}' "$HOOK"
+          echo "Netlify build started."
