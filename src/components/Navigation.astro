@@ -2,6 +2,7 @@
 import Logo from '@/components/Logo.astro';
 import NavLinks from './navigation/NavLinks.astro';
 import MobileMenu from './navigation/MobileMenu.astro';
+import NavSearch from './navigation/NavSearch.astro';
 ---
 
 <nav class="fixed w-full bg-gradient-to-r from-teal-600 via-teal-700 to-emerald-600 text-white top-0 z-50 backdrop-blur-sm border-b border-white/10 shadow-lg">
@@ -11,7 +12,10 @@ import MobileMenu from './navigation/MobileMenu.astro';
     <div class="flex items-center justify-between h-16 mx-auto">
       <Logo />
       <NavLinks />
-      <MobileMenu />
+      <div class="flex items-center gap-1">
+        <NavSearch />
+        <MobileMenu />
+      </div>
     </div>
   </div>
 </nav>

@@ -1,0 +1,135 @@
+---
+// Site-wide article search in the top menu. Uses /search-index.json (live articles only).
+---
+<div class="nav-search">
+  <button
+    type="button"
+    id="nav-search-toggle"
+    class="flex items-center justify-center w-10 h-10 rounded-lg text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/30 transition-colors"
+    aria-label="Search articles"
+    aria-expanded="false"
+    aria-controls="nav-search-panel"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.2-5.2M10.5 18a7.5 7.5 0 100-15 7.5 7.5 0 000 15z" />
+    </svg>
+  </button>
+
+  <div
+    id="nav-search-panel"
+    class="hidden fixed left-0 right-0 top-16 z-50 bg-white shadow-xl border-b border-gray-200"
+    role="dialog"
+    aria-label="Search articles"
+  >
+    <div class="max-w-3xl mx-auto px-4 py-4">
+      <div class="relative">
+        <input
+          type="text"
+          enterkeyhint="search"
+          id="nav-search-input"
+          placeholder="Search articles, e.g. cast iron, air fryer, fridge..."
+          class="w-full pl-4 pr-10 py-3 text-base text-gray-900 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+          autocomplete="off"
+        />
+        <button
+          type="button"
+          id="nav-search-close"
+          class="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-gray-400 hover:text-gray-700"
+          aria-label="Close search"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="nav-search-results" class="mt-3 max-h-[60vh] overflow-y-auto"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  type Entry = { title: string; slug: string; description: string };
+  let index: Entry[] = [];
+  let loading: Promise<void> | null = null;
+
+  const toggle = document.getElementById('nav-search-toggle') as HTMLButtonElement | null;
+  const panel = document.getElementById('nav-search-panel') as HTMLDivElement | null;
+  const input = document.getElementById('nav-search-input') as HTMLInputElement | null;
+  const closeBtn = document.getElementById('nav-search-close') as HTMLButtonElement | null;
+  const results = document.getElementById('nav-search-results') as HTMLDivElement | null;
+
+  function load() {
+    if (!loading) {
+      loading = fetch('/search-index.json')
+        .then((r) => r.json())
+        .then((d) => { index = d; })
+        .catch(() => { loading = null; });
+    }
+    return loading;
+  }
+
+  function escapeHtml(s: string) {
+    return s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] as string));
+  }
+
+  function open() {
+    if (!panel || !toggle) return;
+    panel.classList.remove('hidden');
+    toggle.setAttribute('aria-expanded', 'true');
+    load();
+    setTimeout(() => input?.focus(), 30);
+  }
+
+  function close() {
+    if (!panel || !toggle) return;
+    panel.classList.add('hidden');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+
+  function render() {
+    if (!input || !results) return;
+    const words = input.value.toLowerCase().split(/\s+/).filter((w) => w.length > 1);
+    if (!words.length) { results.innerHTML = ''; return; }
+
+    // Every word must appear in the title or description; title matches rank first.
+    const scored = index
+      .map((p) => {
+        const t = (p.title || '').toLowerCase();
+        const d = (p.description || '').toLowerCase();
+        if (!words.every((w) => t.includes(w) || d.includes(w))) return null;
+        const phrase = words.join(' ');
+        const score = words.reduce((s, w) => s + (t.includes(w) ? 3 : 1), 0) + (t.includes(phrase) ? 5 : 0);
+        return { p, score };
+      })
+      .filter(Boolean) as { p: Entry; score: number }[];
+
+    scored.sort((a, b) => b.score - a.score || a.p.title.localeCompare(b.p.title));
+    const top = scored.slice(0, 15);
+
+    if (!top.length) {
+      results.innerHTML = '<p class="px-1 py-3 text-sm text-gray-500">No articles found. Try a shorter word.</p>';
+      return;
+    }
+    results.innerHTML =
+      `<p class="px-1 pb-2 text-xs text-gray-500">${scored.length} article${scored.length === 1 ? '' : 's'} found</p>` +
+      top.map(({ p }) =>
+        `<a href="/blog/${encodeURIComponent(p.slug)}/" class="block px-3 py-2.5 rounded-lg hover:bg-teal-50 border-b border-gray-100 last:border-0">
+          <span class="block text-sm font-semibold text-gray-900">${escapeHtml(p.title)}</span>
+          <span class="block text-xs text-gray-500 mt-0.5 line-clamp-1">${escapeHtml(p.description || '')}</span>
+        </a>`).join('');
+  }
+
+  toggle?.addEventListener('click', () => (panel?.classList.contains('hidden') ? open() : close()));
+  closeBtn?.addEventListener('click', close);
+  input?.addEventListener('input', () => { load()?.then(render); render(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') close();
+    if (e.key === '/' && document.activeElement?.tagName !== 'INPUT' && document.activeElement?.tagName !== 'TEXTAREA') {
+      e.preventDefault(); open();
+    }
+  });
+  document.addEventListener('click', (e) => {
+    const t = e.target as HTMLElement;
+    if (panel && !panel.classList.contains('hidden') && !t.closest('#nav-search-panel') && !t.closest('#nav-search-toggle')) close();
+  });
+</script>
