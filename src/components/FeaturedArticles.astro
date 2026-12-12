@@ -3,13 +3,14 @@ import { getCoverPhotos } from '@/lib/coverPhotos.mjs';
 import { Card } from "@/components/ui/card";
 import { ArrowRight } from 'lucide-react';
 import { getCollection } from 'astro:content';
+import { isPublished } from '@/lib/published';
 import { Icon } from 'astro-icon/components';
 import { Image } from 'astro:assets';
 import { getCoverImage } from '@/lib/utils/postImage';
 import featureImage from '../assets/images/feature-image.png';
 
 // Fetch all blog posts
-const allPosts = await getCollection('blog');
+const allPosts = await getCollection('blog', isPublished);
 
 // The Small-Space Kitchens pillars, in nav order, each paired with its
 // cornerstone/pillar article slug. These are the entry-point guides for

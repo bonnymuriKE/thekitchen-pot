@@ -3,6 +3,7 @@ import { getCoverPhotos } from '@/lib/coverPhotos.mjs';
 import Layout from '@/layouts/Layout.astro'
 
 import { getCollection } from 'astro:content';
+import { isPublished } from '@/lib/published';
 import { getCoverImage } from '@/lib/utils/postImage';
 //export const prerender = true;
 
@@ -17,7 +18,7 @@ import { getCoverImage } from '@/lib/utils/postImage';
 // Import or define your posts array here
 //import posts from '@/data/posts'; // Adjust the path as needed
 
-const allPosts = await getCollection('blog');
+const allPosts = await getCollection('blog', isPublished);
 
 // Sort posts by date descending (customize as needed)
 const sortedPosts = allPosts.sort((a, b) => {

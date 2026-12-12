@@ -1,13 +1,14 @@
 ---
 import { getCoverPhotos } from '@/lib/coverPhotos.mjs';
 import { getCollection } from 'astro:content';
+import { isPublished } from '@/lib/published';
 import Layout from '@/layouts/Layout.astro';
 import Sidebar from '@/components/blog/Sidebar.astro';
 import { Image } from 'astro:assets';
 import { getCoverImage } from '@/lib/utils/postImage';
 
 export async function getStaticPaths() {
-  const allPosts = await getCollection('blog');
+  const allPosts = await getCollection('blog', isPublished);
   const sortedPosts = allPosts.sort((a, b) => {
     return new Date(b.data.modDate).getTime() - new Date(a.data.pubDate).getTime();
   });

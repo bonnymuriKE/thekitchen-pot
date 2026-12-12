@@ -2,13 +2,14 @@
 import { getCoverPhotos } from '@/lib/coverPhotos.mjs';
 import Layout from '@/layouts/Layout.astro';
 import { getCollection } from 'astro:content';
+import { isPublished } from '@/lib/published';
 import { Image } from 'astro:assets';
 import { Icon } from 'astro-icon/components';
 import { generateSlug } from '@/lib/utils/slugify';
 import { getCoverImage } from '@/lib/utils/postImage';
 
 export async function getStaticPaths() {
-  const posts = await getCollection('blog');
+  const posts = await getCollection('blog', isPublished);
   const allTagValues = posts.flatMap(post => {
     const tags = post.data.tags || [];
     return post.data.smallSpacePillar ? [...tags, post.data.smallSpacePillar] : tags;

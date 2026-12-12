@@ -1,8 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
+import { isPublished } from '@/lib/published';
 import type { BlogPost } from '@/types/blog';
 // In a real implementation, fetch from content collection:
-const bakewarePosts: BlogPost[] = (await getCollection('blog'))
+const bakewarePosts: BlogPost[] = (await getCollection('blog', isPublished))
   .filter(post => post.data.category === 'Bakeware')
   .slice(0, 5);
 ---

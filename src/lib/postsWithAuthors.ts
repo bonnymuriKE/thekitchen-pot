@@ -1,7 +1,8 @@
 import authors from "../data/author.json";
 import { getCollection } from "astro:content";
 
-const posts = await getCollection("blog");
+import { isPublished } from '@/lib/published';
+const posts = await getCollection("blog", isPublished);
 
 const postsWithAuthors = posts.map((post) => {
   const author = authors.find((a) => a.authorId === post.data.author);

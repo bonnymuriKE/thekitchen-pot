@@ -2,8 +2,9 @@ import rss from '@astrojs/rss';
 import { siteConfig } from '@/data/site';
 import { getCollection } from 'astro:content';
 
+import { isPublished } from '@/lib/published';
 export async function GET(context: any) {
-    const blog = await getCollection('blog');
+    const blog = await getCollection('blog', isPublished);
   return rss({
     // `<title>` field in output xml
     title: siteConfig.name,
