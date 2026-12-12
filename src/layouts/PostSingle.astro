@@ -196,11 +196,14 @@ const { tags } = frontmatter; // Assuming you're using frontmatter to get articl
 ) : frontmatter.image && (
   <img
     src={frontmatter.image}
-    alt={frontmatter.title}
-    height="400"
-    width="800"
+    alt={frontmatter.coverAlt || frontmatter.title}
+    width="1200"
+    height="630"
     loading="eager"
-    class=" object-cover w-full rounded-lg mb-8 shadow-lg"
+    fetchpriority="high"
+    decoding="async"
+    style="aspect-ratio:1200/630;"
+    class="object-cover w-full rounded-lg mb-8 shadow-lg"
   />
 )}
 
