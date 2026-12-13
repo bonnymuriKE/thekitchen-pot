@@ -88,6 +88,8 @@ It's one of the most reviewed burr grinders on Amazon, and owners keep praising 
 
 [Check Price on Amazon](https://www.amazon.com/Breville-BCG820BSS-Smart-Grinder-Pro/dp/B00OXGXW8O/?tag=kitchenpot-20)
 
+![Whole coffee beans sitting over the burr of a grinder](/images/blog/best-burr-coffee-grinder-beans.webp)
+
 ## 2. [Baratza Encore ESP](https://www.amazon.com/Baratza-Encore-ESP-Coffee-Grinder/dp/B0BW272XCV/?tag=kitchenpot-20): Best for Espresso and Filter
 
 - **Type:** Electric conical burr grinder
@@ -182,8 +184,6 @@ Hand grinding takes a bit of effort, especially for espresso. For one or two cup
 
 A blade grinder is basically a tiny blender. A spinning blade smashes beans into random sizes. The longer you run it, the finer the average gets, but you always end up with fine dust and big chunks in the same batch.
 
-![Whole coffee beans sitting over the burr of a grinder](/images/blog/best-burr-coffee-grinder-beans.webp)
-
 A burr grinder works differently. Beans fall between two hard steel burrs set a precise distance apart. They can only leave once they're small enough to fit through the gap, so the grounds come out far more even.
 
 Even grounds extract evenly. That means less bitterness from over-extracted dust and less sourness from under-extracted chunks. It's why baristas say the grinder matters more than the coffee maker.
@@ -202,6 +202,8 @@ Use this as a starting point, then adjust a step or two finer or coarser to tast
 | Cold brew | Extra coarse | Cracked peppercorns | [Best cold brew coffee makers](/blog/best-cold-brew-coffee-maker/) |
 
 If your French press coffee tastes muddy, the grind is probably too fine or uneven. Our guide on [why French press coffee is gritty](/blog/why-is-your-french-press-coffee-always-gritty/) walks through the fixes.
+
+![Hands turning the crank of a manual coffee grinder](/images/blog/best-burr-coffee-grinder-manual.webp)
 
 ## How to Choose a Burr Grinder
 
@@ -228,8 +230,6 @@ Electric grinders are loud for 15 to 30 seconds. If you share a small apartment 
 ## Getting the Most From Fresh-Ground Coffee
 
 A great grinder deserves good beans. Buy whole beans roasted within the last few weeks and use them within a month of opening. Freshly roasted specialty beans, like the [Equator Coffees blends](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=best-burr-coffee-grinder&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fcollections%2Fcoffees), show off what an even grind can do.
-
-![Hands turning the crank of a manual coffee grinder](/images/blog/best-burr-coffee-grinder-manual.webp)
 
 Store beans in an airtight, opaque container at room temperature, away from the stove. Grind only what you need for each brew.
 
