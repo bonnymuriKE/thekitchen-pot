@@ -170,7 +170,7 @@ Electric stoves don't burn anything, but cooking itself still makes smoke and gr
 
 Induction is a type of electric cooktop that heats the pan directly with a magnetic field. It's faster than gas at boiling water, very precise and efficient, and the cooktop surface stays cooler than a radiant electric top.
 
-The trade-offs: induction ranges cost more, and you need magnetic pans. If you like the control of gas but want the cleaner air and easy cleaning of electric, induction is worth a look. Empava's [30-inch built-in induction cooktop](https://www.awin1.com/cread.php?awinmid=114924&awinaffid=1956629&clickref=gas-vs-electric-stove&ued=https%3A%2F%2Fempava.com%2Fproducts%2F30-inch-built-in-induction-cooktop-30ec04) is one option for a full-size kitchen. If you have non-magnetic pans, our guide on [how to use non-induction cookware on an induction cooktop](/blog/how-to-use-non-induction-cookware-on-induction-cooktop/) explains the workarounds.
+The trade-offs: induction ranges cost more, and you need magnetic pans. If you like the control of gas but want the cleaner air and easy cleaning of electric, induction is worth a look. Empava's [30-inch induction cooktop](https://www.awin1.com/cread.php?awinmid=114924&awinaffid=1956629&clickref=gas-vs-electric-stove&ued=https%3A%2F%2Fempava.com%2Fproducts%2F30-inch-electric-stove-induction-cooktop-idc30) is one option for a full-size kitchen. If you have non-magnetic pans, our guide on [how to use non-induction cookware on an induction cooktop](/blog/how-to-use-non-induction-cookware-on-induction-cooktop/) explains the workarounds.
 
 ## Power Outages
 
