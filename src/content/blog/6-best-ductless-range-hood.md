@@ -68,8 +68,6 @@ seo: "The best ductless range hoods for kitchens with no duct: six current
   picks, charcoal filter costs, CFM, sones, sizing, and when a ducted hood is
   the better buy."
 ---
-![Ductless Range Hood](/images/ductless-range-hood.jpg)
-
 A ductless range hood cleans grease and smell out of the air. It does not take away heat or steam.
 
 That one fact decides whether the best ductless range hood is right for you. If you rent, live in a condo with no outside wall, or simply cannot cut a duct, recirculating is a real improvement over nothing. If a duct is possible, a ducted hood is better every time.
@@ -337,6 +335,8 @@ So a 350 to 400 CFM hood like the ones above is plenty for a 30-inch cooktop in 
 ## Under-Cabinet, Wall-Mount or Insert?
 
 Your kitchen usually makes this choice for you.
+
+![Ductless Range Hood](/images/ductless-range-hood.jpg)
 
 | Mount Type | Where It Goes | Good For | Watch Out For |
 | --- | --- | --- | --- |

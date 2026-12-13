@@ -87,8 +87,6 @@ Every pick was listed as in stock on its maker's own store when we checked. Pric
 | RAPICCA Leather Forge       | Cowhide, Kevlar padding       | 932°F               | No       | 16 inches      | $29.99        |
 | Ekogrips Max Heat           | Silicone                      | 425°F               | Yes      | Long cuff      | $15.67        |
 
-![What type of gloves are best for handling hot meat?](/images/Rappica-Gloves.jpg)
-
 ## 1. [Grill Armor Gloves, Extra Long Cuff](https://www.amazon.com/Grill-Armor-Gloves-Extra-Long-Cuff-932F/dp/B00RKBGRBI/?tag=kitchenpot-20): Best Overall
 
 * **Material:** M-aramid and P-aramid knit, with a silicone grip and 100% cotton lining
@@ -253,6 +251,8 @@ Where they shine is in the kitchen as much as at the grill. They grip a hot cass
 
 It means a short grab, not a long hold.
 
+![What type of gloves are best for handling hot meat?](/images/Rappica-Gloves.jpg)
+
 Most glove ratings come from a European standard called EN 407. It runs six tests, including flame spread, contact heat and radiant heat. The contact heat test is the one that matters for cooking.
 
 In that test, a heated plate presses against the glove. The glove passes a level if the inside stays within 10°C of its starting temperature for at least 15 seconds. The top level uses a 500°C plate, which is 932°F. That is where the number on the box comes from.
@@ -267,8 +267,6 @@ In that test, a heated plate presses against the glove. The glove passes a level
 So a 932°F glove buys you about 15 seconds on something very hot. After that, heat creeps through. The safe habit is to grab, move and let go.
 
 A [cast iron skillet](/blog/lodge-cast-iron-skillet-review/) straight off a fire is a good test of this. Lift it, set it down on a trivet, then take your hand away. Do not carry it across the yard.
-
-![Best Heat Resistant Gloves](/images/BBQ-Heat-Resistant-Gloves.jpg)
 
 ## Why Wet Gloves Burn You
 
@@ -290,6 +288,8 @@ If you only buy one pair, match it to the job you do most. If you smoke meat oft
 
 Start with the job, then check four things.
 
+![Best Heat Resistant Gloves](/images/BBQ-Heat-Resistant-Gloves.jpg)
+
 | What You Do Most                    | Best Material | Why                                         |
 | ----------------------------------- | ------------- | ------------------------------------------- |
 | Grilling, lifting grates, oven work | Aramid knit   | Flexible and highly heat resistant when dry |
@@ -308,8 +308,6 @@ Start with the job, then check four things.
 
 For grilling in a tight space, gloves are one of the few accessories worth buying first. Our guide to [setting up a small patio for grilling](/blog/how-to-set-up-a-small-patio-for-grilling/) and our picks for [small grills for balconies and patios](/blog/best-small-grills-for-balconies-and-patios/) cover the rest of the setup.
 
-![What are heat resistant gloves?](/images/Acmind-BBQ-Fire-and-Heat-Resistant-Gloves.jpg)
-
 ## Gloves vs Oven Mitts for Baking
 
 For most baking, either works.
@@ -323,6 +321,8 @@ If you bake often, a silicone or knit glove is worth keeping in the drawer. Our 
 ## How to Make Your Gloves Last
 
 Good gloves can last years with a little care.
+
+![What are heat resistant gloves?](/images/Acmind-BBQ-Fire-and-Heat-Resistant-Gloves.jpg)
 
 1. **Keep knit gloves dry during use.** Wet knit is unsafe and also stains faster.
 2. **Wash knit gloves often.** Built-up grease can char and weaken the fibers over time.
