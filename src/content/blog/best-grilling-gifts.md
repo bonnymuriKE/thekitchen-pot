@@ -167,8 +167,6 @@ It slips into an apron pocket, so it's always within reach. It's a small gift th
 
 [Check Price on Amazon](https://www.amazon.com/ThermoWorks-ThermoPop-2-Instant-Read-Thermometer/dp/B0DC8FD41B/?tag=kitchenpot-20)
 
-![Burgers and sausages cooking on a backyard grill with a pot of BBQ sauce](/images/blog/best-grilling-gifts-cookout.webp)
-
 ## 5. [Lodge Reversible Cast Iron Grill/Griddle](https://www.amazon.com/Lodge-LPGI3-Cast-Iron-Reversible/dp/B00008GKDQ/?tag=kitchenpot-20): Best for Cast Iron Fans
 
 - **Type:** Reversible cast iron grill and griddle
@@ -279,6 +277,8 @@ They're inexpensive, fun to use and fit in a stocking. Kids love helping with th
 | Under $50 | ThermoPop 2, a single BBQ box, a Lodge reversible griddle |
 | Under $100 | MEATER Plus, a griddle and press bundle |
 | $150 and up | A year-long BBQ box subscription |
+
+![Burgers and sausages cooking on a backyard grill with a pot of BBQ sauce](/images/blog/best-grilling-gifts-cookout.webp)
 
 Not sure what they'd like? A [Grill Masters Club digital gift card](https://www.awin1.com/cread.php?awinmid=81261&awinaffid=1956629&clickref=best-grilling-gifts&ued=https%3A%2F%2Fgrillmastersclub.com%2Fproducts%2Fdigital-gift-card) lets them choose, and it arrives by email, which helps with last-minute shopping.
 

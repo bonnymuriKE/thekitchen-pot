@@ -172,11 +172,11 @@ It's a great pair to keep in a camping kit or near a grill. Our guide to [portab
 
 [Check Price on Amazon](https://www.amazon.com/Kershaw-Taskmaster-Multi-Purpose-Multifunctional-Scissors/dp/B086RNF44R/?tag=kitchenpot-20)
 
-![Kitchen scissors snipping fresh rosemary from a herb box](/images/blog/best-kitchen-shears-herbs.webp)
-
 ## What Can You Do With Kitchen Shears?
 
 More than most people think. Shears are often faster and safer than a knife, especially for small or slippery jobs.
+
+![Kitchen scissors snipping fresh rosemary from a herb box](/images/blog/best-kitchen-shears-herbs.webp)
 
 | Task | Why Shears Work Better |
 | --- | --- |

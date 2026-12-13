@@ -111,8 +111,6 @@ Equator lists French press as a good match for this blend, with a 1:15 ratio and
 
 [Shop Equator French Roast Blend](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=best-whole-bean-coffee-for-french-press&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fproducts%2Ffrench-roast-blend)
 
-![Coffee poured from a small glass press into a mug beside whole coffee beans](/images/blog/best-whole-bean-coffee-for-french-press-pour.webp)
-
 ## 3. [Equator Mocha Java Blend](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=best-whole-bean-coffee-for-french-press&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fproducts%2Fmocha-java-blend): Best Chocolatey and Fruity
 
 - **Type:** Specialty blend, USDA Organic and Fair Trade
@@ -195,6 +193,8 @@ Fresh beans give the best French press. Coffee is at its peak from about 5 to 30
 ## Why Whole Beans Matter for French Press
 
 Whole beans are better for any brewer, but they matter even more for French press.
+
+![Coffee poured from a small glass press into a mug beside whole coffee beans](/images/blog/best-whole-bean-coffee-for-french-press-pour.webp)
 
 - **Grind size.** French press needs a coarse grind, like breadcrumbs or sea salt. Most pre-ground coffee is ground medium for drip machines.
 - **Less grit.** Fine grounds slip through the mesh and leave sludge. Our guide on [why French press coffee is gritty](/blog/why-is-your-french-press-coffee-always-gritty/) explains the fix.

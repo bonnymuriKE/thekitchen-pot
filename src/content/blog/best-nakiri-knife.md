@@ -199,8 +199,6 @@ The handle is a blend of plastic and bamboo powder, so it's light and easy to cl
 
 [Check Price on Amazon](https://www.amazon.com/Shun-6716N-Wasabi-2-Inch-Nakiri/dp/B000YL4NYO/?tag=kitchenpot-20)
 
-![Hands dicing a cucumber with a Japanese knife on a wooden board](/images/blog/best-nakiri-knife-chopping.webp)
-
 ## What Is a Nakiri Knife?
 
 Nakiri means "leaf cutter" in Japanese. It's a traditional knife for vegetables, with a rectangular blade, a flat edge and a square tip.
@@ -220,6 +218,8 @@ Most nakiris are double-beveled, sharpened on both sides, so they work for right
 If you only buy one knife, a chef's knife is the most versatile. Our [best chef knife](/blog/best-chef-knife/) guide covers top picks. A nakiri is the perfect second knife for anyone who chops a lot of vegetables.
 
 ## How to Use a Nakiri Knife
+
+![Hands dicing a cucumber with a Japanese knife on a wooden board](/images/blog/best-nakiri-knife-chopping.webp)
 
 ### The Push Cut
 

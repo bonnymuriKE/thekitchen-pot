@@ -109,8 +109,6 @@ This pin is heavier than the French pin, so its weight does more of the work. Th
 
 [Check Price on Amazon](https://www.amazon.com/J-K-Adams-19-Inch-2-Inch-Rolling/dp/B000IYYG26/?tag=kitchenpot-20)
 
-![Rolling cookie dough with cutters ready nearby](/images/blog/best-rolling-pin-dough.webp)
-
 ## 3. [Joseph Joseph Adjustable Rolling Pin](https://www.amazon.com/Joseph-20085-Adjustable-Removable-Multicolored/dp/B0091QO3RK/?tag=kitchenpot-20): Best Adjustable
 
 - **Style:** Straight pin with removable thickness rings
@@ -194,9 +192,9 @@ The heavy barrel presses dough out with very little effort. It's built for baker
 
 [Shop the Ateco Rolling Pin at BakeDeco](https://www.awin1.com/cread.php?awinmid=88997&awinaffid=1956629&clickref=best-rolling-pin&ued=https%3A%2F%2Fwww.bakedeco.com%2Fproduct%2Fateco-wood-rolling-pin-15-x-3-55303)
 
-![Wooden rolling pin beside a ball of dough on a floured board](/images/blog/best-rolling-pin-flour.webp)
-
 ## Types of Rolling Pins Explained
+
+![Wooden rolling pin beside a ball of dough on a floured board](/images/blog/best-rolling-pin-flour.webp)
 
 ### French Rolling Pins
 
@@ -249,6 +247,8 @@ Long pins need a long drawer, a hook or a spot on a [kitchen pegboard](/blog/kit
 4. **Turn the dough** a quarter turn every few rolls to keep it round and check it isn't sticking.
 5. **Use even pressure.** Let the pin's weight do most of the work.
 6. **Check thickness** with rings, a ruler or by feel.
+
+![Rolling cookie dough with cutters ready nearby](/images/blog/best-rolling-pin-dough.webp)
 
 A [silicone baking mat](/blog/best-silicone-baking-mats/) makes a great nonstick surface for rolling. Many have measurement circles printed on them, which help you roll pie crust to the right size.
 

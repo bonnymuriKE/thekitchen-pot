@@ -134,8 +134,6 @@ You'll need to adjust your grinder a little with each new bag, but that's part o
 
 [Shop Equator Espresso Subscription](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=best-coffee-subscription&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fproducts%2Fcurated-espresso-subscription)
 
-![An open bag of freshly roasted whole coffee beans](/images/blog/best-coffee-subscription-bag.webp)
-
 ## 4. [Equator Swiss Water Decaf Subscription](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=best-coffee-subscription&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fproducts%2Fswiss-water-decaf-coffee-subscription): Best Decaf
 
 - **Type:** Decaf coffee subscription
@@ -213,6 +211,8 @@ Peet's Major Dickason's Blend is a great choice. It's a bold, rich dark roast wi
 [Check Price on Amazon](https://www.amazon.com/Peets-Coffee-Major-Dickasons-Blend/dp/B087K8DC6X/?tag=kitchenpot-20)
 
 ## How to Choose a Coffee Subscription
+
+![An open bag of freshly roasted whole coffee beans](/images/blog/best-coffee-subscription-bag.webp)
 
 ### Think About How You Brew
 

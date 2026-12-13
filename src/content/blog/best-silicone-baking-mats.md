@@ -110,8 +110,6 @@ With tens of thousands of Amazon ratings and a high average, they're one of the 
 
 [Check Price on Amazon](https://www.amazon.com/AmazonBasics-Silicone-Baking-Mat-Sheet/dp/B0725GYNG6/?tag=kitchenpot-20)
 
-![Pastel macarons baked with smooth, even bottoms](/images/blog/best-silicone-baking-mats-macarons.webp)
-
 ## 3. [Amazon Basics Silicone Macaron Baking Mat, 2-Pack](https://www.amazon.com/AmazonBasics-Silicone-Macaron-Baking-Mat/dp/B077XR38W3/?tag=kitchenpot-20): Best for Macarons
 
 - **Type:** Food-safe silicone mats with piping template
@@ -238,6 +236,8 @@ If you see exposed fiberglass, stop using the mat for food.
 4. **Let the food cool slightly** before lifting it off.
 5. **Move food to a board for cutting.** Never cut on the mat.
 
+![Fresh cookies cooling on a lined baking sheet](/images/blog/best-silicone-baking-mats-tray.webp)
+
 For even cookies, pair your mat with a [cookie scoop](/blog/best-cookie-scoop/). Our guide on [how to bake cookies in a convection oven](/blog/how-to-bake-cookies-in-a-convection-oven/) helps with timing.
 
 ## How to Clean and Care for Silicone Mats
@@ -250,8 +250,6 @@ For even cookies, pair your mat with a [cookie scoop](/blog/best-cookie-scoop/).
 
 Store your mats with your sheet pans or rolled in a drawer. Our guide on [how to organize baking supplies in a small kitchen](/blog/how-to-organize-baking-supplies-in-a-small-kitchen/) has space-saving ideas.
 
-![Fresh cookies cooling on a lined baking sheet](/images/blog/best-silicone-baking-mats-tray.webp)
-
 ## What You Can Make on a Silicone Mat
 
 - **Cookies** that spread less and brown evenly
@@ -261,6 +259,8 @@ Store your mats with your sheet pans or rolled in a drawer. Our guide on [how to
 - **Pastry and bread dough**, as a nonstick kneading surface
 - **Chicken wings and fish** without sticking
 - **Granola and nuts**, easy to slide into a jar
+
+![Pastel macarons baked with smooth, even bottoms](/images/blog/best-silicone-baking-mats-macarons.webp)
 
 ## When Not to Use a Silicone Mat
 

@@ -172,8 +172,6 @@ It's a premium choice and works best for small loads, since dishes sit flat on t
 
 [Shop Dorai Dish Pad](https://www.awin1.com/cread.php?awinmid=91745&awinaffid=1956629&clickref=best-dish-drying-mat&ued=https%3A%2F%2Fdoraihome.com%2Fproducts%2Fdish-pad-sandstone)
 
-![Clean glasses drying upside down beside a kitchen sink](/images/blog/best-dish-drying-mat-glasses.webp)
-
 ## Silicone vs Microfiber vs Stone
 
 | Feature | Silicone | Microfiber | Stone |
@@ -240,6 +238,8 @@ Microfiber and silicone are safe on any counter. Stone is heavy, so place it gen
 | Two people | 16 x 18 inches | OXO silicone, S&T INC. standard size |
 | Family of three or more | 18 x 24 inches | S&T INC. XL, Umbra UDry |
 | Mostly dishwasher, some hand washing | 12 x 16 inches | OXO silicone |
+
+![Clean glasses drying upside down beside a kitchen sink](/images/blog/best-dish-drying-mat-glasses.webp)
 
 A good rule is to picture your biggest hand-wash load, like a pot, a frying pan, a cutting board and a few glasses. Your mat should hold all of it without stacking.
 

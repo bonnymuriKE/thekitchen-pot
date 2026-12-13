@@ -171,11 +171,11 @@ The brushed stainless steel body resists rust, and the mesh filters lift out for
 
 [Check Price on Amazon](https://www.amazon.com/Gasland-Stainless-Professional-Premium-Aluminum/dp/B07SDCL32X/?tag=kitchenpot-20)
 
-![A custom plaster-style range hood with a built-in insert and lights above a gas cooktop](/images/blog/best-range-hood-insert-custom-hood.webp)
-
 ## What Is a Range Hood Insert?
 
 A range hood insert is everything that makes a hood work: the blower, filters, lights and controls, packed into a metal box. It has no decorative outside. Instead, it sits inside a custom shell made of wood, plaster, tile or sheet metal.
+
+![A custom plaster-style range hood with a built-in insert and lights above a gas cooktop](/images/blog/best-range-hood-insert-custom-hood.webp)
 
 That lets you design the hood to match your kitchen. You might build a wood hood that matches the cabinets, a smooth plaster hood for a modern look or a tiled canopy.
 

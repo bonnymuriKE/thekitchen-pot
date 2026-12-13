@@ -112,8 +112,6 @@ It has an enormous number of Amazon ratings with a strong average.
 
 [Check Price on Amazon](https://www.amazon.com/Waste-King-L-8000-Garbage-Disposal/dp/B000DZGN7Q/?tag=kitchenpot-20)
 
-![A double-bowl stainless steel sink set into a granite countertop](/images/blog/best-garbage-disposal-sink.webp)
-
 ## 3. [InSinkErator Evolution 1HP](https://www.amazon.com/InSinkErator-EVOLUTION-1HP-Advanced-Continuous/dp/B0CDMGLWY1/?tag=kitchenpot-20): Best Quiet Premium
 
 - **Type:** Continuous feed, Advanced Series
@@ -279,6 +277,8 @@ Leaks at the top usually mean the sink flange needs new putty. Leaks at the side
 ## Garbage Disposals and Sink Choice
 
 The sink you have affects how the disposal works. Deep single-bowl sinks give more room for scraps, while double bowls let you rinse in one side and grind in the other. If you're replacing your sink at the same time, see our guides to [undermount vs drop-in sinks](/blog/undermount-vs-drop-in-sink/) and [granite composite vs stainless steel sinks](/blog/granite-composite-vs-stainless-steel-sink/).
+
+![A double-bowl stainless steel sink set into a granite countertop](/images/blog/best-garbage-disposal-sink.webp)
 
 ## How Much Does a Garbage Disposal Cost?
 

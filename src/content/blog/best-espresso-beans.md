@@ -141,8 +141,6 @@ Equator recommends a slightly longer ratio of about 1:2.2, around 18 grams in an
 
 [Shop Equator Tigerwalk Espresso](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=best-espresso-beans&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fproducts%2Ftigerwalk-espresso)
 
-![A freshly pulled espresso shot in a glass on a coffee scale](/images/blog/best-espresso-beans-shot.webp)
-
 ## 4. [Stumptown Hair Bender](https://www.amazon.com/Stumptown-Coffee-Roasters-Medium-Bender/dp/B008J4WEBM/?tag=kitchenpot-20): Best for Lattes
 
 - **Type:** Specialty blend, 100% arabica
@@ -201,6 +199,8 @@ The flavor is silky and fruity, with a berry sweetness and a smooth cocoa finish
 ## What Makes a Good Espresso Bean?
 
 Any coffee can be brewed as espresso, but some beans taste much better under pressure than others. Here's what matters.
+
+![A freshly pulled espresso shot in a glass on a coffee scale](/images/blog/best-espresso-beans-shot.webp)
 
 ### Freshness
 

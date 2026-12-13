@@ -114,8 +114,6 @@ The die-cast metal body feels solid and wipes clean. Each pair of slots has its 
 
 [Check Price on Amazon](https://www.amazon.com/Breville-BTA840XL-Die-Cast-4-Slice-Toaster/dp/B001415B12/?tag=kitchenpot-20)
 
-![Slices of whole grain bread going into a toaster](/images/blog/best-4-slice-toaster-bread.webp)
-
 ## 3. [Breville BTA730XL A Bit More 4-Slice Toaster](https://www.amazon.com/Breville-BTA730XL-More-4-Slice-Toaster/dp/B00COMHBT0/?tag=kitchenpot-20): Best Long-Slot Toaster
 
 - **Type:** 4-slice long-slot toaster
@@ -178,6 +176,8 @@ The housing is plastic with stainless accents, which keeps the price low and the
 [Check Price on Amazon](https://www.amazon.com/Cuisinart-CPT-142-Compact-4-Slice-Toaster/dp/B009GQ032E/?tag=kitchenpot-20)
 
 ## How to Choose a 4-Slice Toaster
+
+![Slices of whole grain bread going into a toaster](/images/blog/best-4-slice-toaster-bread.webp)
 
 ### Square Slots or Long Slots
 
