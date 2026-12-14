@@ -161,7 +161,12 @@ function ctaLinks(p) {
   const links = [];
   for (const k of kids) {
     if (isElement(k, 'a')) {
-      if (!CTA_TEXT_RE.test(textOf(k).trim())) return null;
+      const label = textOf(k).trim();
+      const href = String(k.properties?.href || '');
+      // A link counts as a buy button if its text reads like one ("Check Price on ...",
+      // "Shop ... at ...") or if it starts with Shop/Buy and points to an affiliate link.
+      const isAffiliate = /awin1\.com|amazon\.|amzn\.to/i.test(href);
+      if (!CTA_TEXT_RE.test(label) && !(isAffiliate && /^(shop|buy)\b/i.test(label))) return null;
       links.push(k);
     } else if (k.type === 'text' && /^[\s|·•\-–—]*$/.test(k.value)) {
       continue;
