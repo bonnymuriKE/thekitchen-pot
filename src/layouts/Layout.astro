@@ -68,7 +68,6 @@ const websiteSchema = {
 <!doctype html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
     <meta charset="UTF-8" />
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -80,6 +79,10 @@ const websiteSchema = {
     <link rel="canonical" href={canonicalURL} />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/atom+xml" title={title} href="/rss.xml" />
+    <link rel="preload" href="/fonts/inter-v19-latin-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-v19-latin-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/merriweather-v32-latin-regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/merriweather-v32-latin-700.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/fonts/fonts.css" />
 
     <!-- SEO and Social Media Meta Tags -->
