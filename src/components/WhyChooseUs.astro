@@ -13,6 +13,7 @@ const reasons = [
         image: FitImg,
         icon: "mdi:ruler-square",
         link: "/blog/tag/storage-organization/",
+        linkText: "Browse storage and organization guides",
         ringClass: "border-purple-100",
         glowClass: "from-purple-600/20 to-purple-400/5",
         overlayClass: "from-purple-900/20 to-purple-600/40",
@@ -27,6 +28,7 @@ const reasons = [
         image: SilentImg,
         icon: "mdi:volume-low",
         link: "/blog/tag/eco-friendly-appliances/",
+        linkText: "See quiet, energy-saving appliances",
         ringClass: "border-cyan-100",
         glowClass: "from-cyan-600/20 to-cyan-400/5",
         overlayClass: "from-cyan-900/20 to-cyan-600/40",
@@ -41,6 +43,7 @@ const reasons = [
         image: MultipurposeImg,
         icon: "mdi:tools",
         link: "/blog/tag/cooking-for-one/",
+        linkText: "Explore cooking-for-one guides",
         ringClass: "border-teal-100",
         glowClass: "from-teal-600/20 to-teal-400/5",
         overlayClass: "from-teal-900/20 to-teal-600/40",
@@ -120,7 +123,7 @@ const reasons = [
 
               <div class="mt-6 flex justify-end">
                 <a href={reason.link} class={`inline-flex items-center gap-1 ${reason.linkClass} font-medium text-sm transition-colors duration-300 group-hover:translate-x-1`}>
-                  <span>Learn more</span>
+                  <span>{reason.linkText}</span>
                   <Icon name="mdi:arrow-right" class="w-4 h-4" />
                 </a>
               </div>
