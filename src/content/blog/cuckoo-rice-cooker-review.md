@@ -5,8 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-18
 modDate: 2026-10-18
 author: Boniface Muriuki
-image: ""
-coverAlt: "A white Cuckoo twin pressure rice cooker on a small kitchen counter with its lid open and a bowl of white rice beside it"
+image: "/images/blog/cuckoo-rice-cooker-review-cover.webp"
+coverAlt: "Steaming white rice served from a red rice cooker"
 excerpt: "A plain-English Cuckoo rice cooker review: the basic, Micom, induction and twin pressure families explained, seven current models compared, plus GABA brown rice, voice guides, gasket cleaning and Cuckoo vs Zojirushi."
 description: "Cuckoo rice cooker review: basic, Micom, induction and twin pressure models explained, seven current picks compared, and how Cuckoo stacks up to Zojirushi."
 seo: "Cuckoo rice cooker review covering the CRP-ST0609F and CRP-LHTR0609F twin pressure models, the 3-cup CRP-MHTR0309F, the quiet Prestige Silence, the CR-HA0810F induction cooker, the CR-0655F Micom and the CR-0301C one-touch, with what pressure and IH change, GABA rice, cleaning and Cuckoo vs Zojirushi."

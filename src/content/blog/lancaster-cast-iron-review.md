@@ -5,8 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-18
 modDate: 2026-10-18
 author: Boniface Muriuki
-image: ""
-coverAlt: "A smooth black Lancaster cast iron skillet next to a Lancaster Dutch oven and round griddle on a wooden counter"
+image: "/images/blog/lancaster-cast-iron-review-cover.webp"
+coverAlt: "Seared steak in a cast iron skillet"
 excerpt: "A full Lancaster Cast Iron review: the No. 6, No. 8, No. 10 and No. 12 skillets, the 5-quart Dutch oven, the No. 8 griddle and set, with weights, sizes and care."
 description: "Lancaster cast iron review covering each skillet size, the 5-quart Dutch oven and griddle, real weights, how it compares with Lodge, and who it suits most."
 seo: "Lancaster cast iron review covering every skillet size, the Dutch oven and griddle, real weights, how it compares with Lodge, glass-top use and who it suits."

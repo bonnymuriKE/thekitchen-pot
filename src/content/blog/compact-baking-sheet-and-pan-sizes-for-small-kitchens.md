@@ -5,7 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-21
 modDate: 2026-09-21
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/compact-baking-sheet-and-pan-sizes-for-small-kitchens-cover.webp"
+coverAlt: "Cookies on a baking sheet coming out of the oven"
 excerpt: Not sure why your baking sheet doesn't fit your oven, or your cabinet?
   You're probably using standard restaurant-size bakeware in a kitchen built
   for something smaller. Here's a full breakdown of compact pan sizes, so you

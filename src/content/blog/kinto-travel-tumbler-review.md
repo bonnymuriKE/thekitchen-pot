@@ -5,8 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-18
 modDate: 2026-10-18
 author: Boniface Muriuki
-image: ""
-coverAlt: "A slim matte Kinto Travel Tumbler with its cap off next to a glass of pour-over coffee on a small kitchen counter"
+image: "/images/blog/kinto-travel-tumbler-review-cover.webp"
+coverAlt: "Stainless steel insulated travel bottle and cup on a balcony railing"
 excerpt: "The Kinto Travel Tumbler is slim, light and easy to drink from, but it is hand wash only and happiest carried upright. Here is how it compares with the Day Off, Trail, To Go and Active tumblers, and which size suits your day."
 description: "Kinto Travel Tumbler review: how the 350ml and 500ml keep coffee hot, how leakproof the lid is, the dishwasher rules, and six more Kinto tumblers compared."
 seo: "Kinto Travel Tumbler review: how the 350ml and 500ml sizes keep coffee hot, how leak proof the lid is, dishwasher rules, and six other Kinto tumblers compared."

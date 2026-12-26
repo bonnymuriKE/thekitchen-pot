@@ -5,7 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-21
 modDate: 2026-09-21
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/how-to-organize-kitchen-drawers-in-a-small-kitchen-cover.webp"
+coverAlt: "Organized kitchen drawer with utensils in bamboo dividers and folded towels"
 excerpt: Kitchen drawers have a way of turning into a junk drawer no matter
   how small your kitchen is. Utensils tangle, gadgets pile up, and the drawer
   that should hold your everyday tools becomes the one you dread opening.
