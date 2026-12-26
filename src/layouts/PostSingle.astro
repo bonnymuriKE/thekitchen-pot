@@ -1,5 +1,6 @@
 ---
 import Layout from './Layout.astro';
+import { getCoverImage } from '@/lib/utils/postImage';
 import { siteConfig } from '@/data/site';
 import { Icon } from 'astro-icon/components';
 import { Picture } from 'astro:assets';
@@ -39,6 +40,10 @@ interface Author {
 // End of Author Import
 
 const { frontmatter, entry, headings = [], coverProduct = null } = Astro.props;
+
+// Share image for Facebook, Pinterest and other link previews: the article's own
+// cover photo, then the product photo, then the category cover.
+const socialImage = frontmatter.image || coverProduct?.url || getCoverImage(null, frontmatter.category);
 const showToc = frontmatter.showTableOfContents !== false;
 const hasFaq = !!(frontmatter.faq && frontmatter.faq.length > 0);
 
@@ -129,7 +134,7 @@ const faqSchema = frontmatter.faq && frontmatter.faq.length > 0 ? {
 const { tags } = frontmatter; // Assuming you're using frontmatter to get article data
 ---
 
-<Layout title={frontmatter.title} article={article} description={frontmatter.description}>
+<Layout title={frontmatter.title} article={article} description={frontmatter.description} image={socialImage}>
   <script
         type="application/ld+json"
         set:html={JSON.stringify(articleSchema)}
