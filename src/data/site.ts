@@ -6,5 +6,5 @@ export const siteConfig = {
     // Google AdSense publisher ID, e.g. "ca-pub-1234567890123456".
     // Leave empty to turn ads off everywhere. Ads only run on informational
     // articles (see src/pages/blog/[slug].astro).
-    adsenseClient: ""
+    adsenseClient: "ca-pub-3769057756936661"
 }
