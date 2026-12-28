@@ -5,9 +5,9 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-15
 modDate: 2026-10-15
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/best-electric-kitchen-composter-cover.webp"
 coverAsin: B0HLNJ9D9S
-coverAlt: "A compact electric kitchen composter beside a small bowl of vegetable peels and coffee grounds on a kitchen counter"
+coverAlt: "Food scraps being scraped from a plate into a stainless steel kitchen compost bucket"
 excerpt: "Seven electric kitchen composters and food recyclers compared, from fast dryers like the Lomi 3 and FoodCycler Eco 5 to microbe-powered Reencle and GEME machines, plus a simple no-power pail. What goes in, cycle times, noise, filters, power use and counter space in plain English."
 description: "The best electric kitchen composter depends on your goal: less trash or real compost. Compare 7 countertop food recyclers by filter, power, noise and size."
 seo: "The best electric kitchen composters and countertop food recyclers compared: Lomi 3, FoodCycler Eco 3 and Eco 5, Reencle Prime, GEME Terra 2, Airthereal Revive R500 and the OXO compost bin. Dryer vs microbial, what goes in, filters, electricity and size."

@@ -5,9 +5,9 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-12-06
 modDate: 2026-12-06
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/best-smart-food-scale-cover.webp"
 coverAsin: B0CXQ5DVS1
-coverAlt: "Etekcity smart nutrition food scale with a stainless steel platform"
+coverAlt: "A digital kitchen food scale weighing berries, surrounded by avocado, strawberries, almonds and seeds"
 excerpt: "A smart food scale weighs your food and works out the calories, protein, carbs and fat for you. Here are the best nutrition scales, from app-connected models to one that needs no phone at all."
 description: "Best smart food scales for tracking calories and macros: five nutrition scales with apps or built-in food codes, plus a no-phone pick and rechargeable one."
 seo: "Best smart food scale with nutrition calculator: Etekcity Smart Nutrition Scale, RENPHO Smart Food Scale, Greater Goods Perfect Portions, Cosori Smart Food Scale and Etekcity 22lb."
