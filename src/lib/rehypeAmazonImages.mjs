@@ -76,7 +76,11 @@ function firstLink(node) {
   return null;
 }
 
-/** Link for a numbered heading: the section's Amazon button, else its first retailer button. */
+/**
+ * Link for a numbered heading: the section's first buy button. If that row also
+ * has an Amazon button, its ASIN supplies the photo, while the title and photo
+ * still point to the first button (so an AWIN partner listed first stays first).
+ */
 function sectionButtonLink(blocks, i) {
   let fallback = null;
   for (let k = i + 1; k < blocks.length; k++) {
@@ -84,7 +88,10 @@ function sectionButtonLink(blocks, i) {
     if (isEl(n, 'h2')) break;
     if (isEl(n) && classesOf(n).includes('cta-row')) {
       const l = amazonLinks(n)[0];
-      if (l) return l;
+      if (l) {
+        const first = firstLink(n);
+        return first ? { ...l, href: first.href } : l;
+      }
       fallback ||= firstLink(n); // retailer (AWIN) button: link the title, no photo
     }
   }
