@@ -42,7 +42,7 @@ A Dutch oven is a heavy pot with thick walls, a tight-fitting lid and two handle
 
 That combination makes it ideal for long, slow cooking, but also for frying and baking, where steady heat matters. If you're choosing one, [the best Dutch ovens](/blog/best-dutch-oven/) covers top enameled and bare cast iron options, and [enameled vs bare cast iron](/blog/enameled-cast-iron-vs-cast-iron/) explains the differences.
 
-For everyday cooking, a 6-quart enameled pot is a great starting point. The [Amazon Basics Enameled Cast Iron Dutch Oven, 6-Quart](https://www.amazon.com/Amazon-Basics-Enameled-Covered-6-Quart/dp/B073Q9K2H3/?tag=kitchenpot-20) has a tight lid, wide loop handles and an oven rating of 500°F. It's one of the most popular Dutch ovens on Amazon, with tens of thousands of ratings at 4.7 stars and an Amazon's Choice badge.
+For everyday cooking, a 6-quart enameled pot is a great starting point. The [Amazon Basics Enameled Cast Iron Dutch Oven, 6-Quart](https://www.amazon.com/Amazon-Basics-Enameled-Covered-6-Quart/dp/B073Q9K2H3/?tag=kitchenpot-20) has a tight lid, wide loop handles and an oven rating of 500°F. It's one of the best-value Dutch ovens you can buy.
 
 ## Step 1: Preheat Gently
 

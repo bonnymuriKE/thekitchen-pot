@@ -56,7 +56,7 @@ Don't forget the cabinet boxes, hinges and the tops of upper cabinets, where gre
 
 Wood cabinets often look tired because the finish is faded, scratched or covered in water marks, not because the wood itself is bad. A finish restorer brings back the color without stripping or painting.
 
-[Howard Restor-A-Finish (Neutral)](https://www.amazon.com/Howard-RF1016-Restor-A-Finish-16-Ounce-Neutral/dp/B000C02BIC/?tag=kitchenpot-20) is the one we'd use on rental cabinets. You wipe it on with a soft cloth or fine steel wool, and it blends out scratches, white rings and faded patches while leaving the existing finish in place. The neutral shade doesn't change the color, which is what you want in a rental. Restor-A-Finish holds a 4.4-star rating from more than 8,000 buyers across its shades. Test it on the inside of a door first, work in a ventilated room, and buff off the excess.
+[Howard Restor-A-Finish (Neutral)](https://www.amazon.com/Howard-RF1016-Restor-A-Finish-16-Ounce-Neutral/dp/B000C02BIC/?tag=kitchenpot-20) is the one we'd use on rental cabinets. You wipe it on with a soft cloth or fine steel wool, and it blends out scratches, white rings and faded patches while leaving the existing finish in place. The neutral shade doesn't change the color, which is what you want in a rental. Restor-A-Finish comes in several shades. Test it on the inside of a door first, work in a ventilated room, and buff off the excess.
 
 Follow it with a wood polish or wax for a soft sheen. This step alone can turn dull, blotchy oak into warm, even wood.
 

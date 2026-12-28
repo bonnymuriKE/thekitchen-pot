@@ -196,7 +196,7 @@ Renters get stuck with whatever wiring exists, so planning around it beats fight
 
 Every number above is arithmetic on a rated figure. If you want the real one for your kitchen, measure it. It takes one cheap gadget and one meal.
 
-A plug-in energy meter sits between the outlet and the appliance and totals kilowatt-hours as they are used. The [P3 Kill A Watt](https://www.amazon.com/P3-Kill-A-Watt/dp/B00009MDBU/?tag=kitchenpot-20) is the one most people buy, and [owner reviews](https://www.amazon.com/P3-Kill-A-Watt/product-reviews/B00009MDBU/?tag=kitchenpot-20) show it is popular for precisely this kind of question.
+A plug-in energy meter sits between the outlet and the appliance and totals kilowatt-hours as they are used. The [P3 Kill A Watt](https://www.amazon.com/P3-Kill-A-Watt/dp/B00009MDBU/?tag=kitchenpot-20) is the one most people buy for precisely this kind of question.
 
 How to use it:
 

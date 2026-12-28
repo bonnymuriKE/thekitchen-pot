@@ -117,7 +117,7 @@ Three rules make decanting pay off:
 2. **Buy for your shelf height, not for a matching set.** Two 10-inch containers are useless on a 9-inch shelf.
 3. **Label the lid with the food and the date you opened the bag.** Flour, powdered sugar and cornstarch are identical once the bag is gone.
 
-Airtight matters for more than freshness. A sealed container also keeps out the insects covered further down, so it is doing two jobs. The [OXO Good Grips 10-Piece POP Container Set](https://www.amazon.com/OXO-Good-Grips-POP-10-Piece-Container-Set/dp/B07TBBL1C2/?tag=kitchenpot-20) is the common pick here because the lids push flat and the containers stack square. Owner reviews for airtight sets like this one raise the same two themes again and again: people like the clear sides, and they wish they had measured their shelves first. You can read the [owner reviews](https://www.amazon.com/OXO-Good-Grips-POP-10-Piece-Container-Set/product-reviews/B07TBBL1C2/?tag=kitchenpot-20) and judge the sizing for yourself.
+Airtight matters for more than freshness. A sealed container also keeps out the insects covered further down, so it is doing two jobs. The [OXO Good Grips 10-Piece POP Container Set](https://www.amazon.com/OXO-Good-Grips-POP-10-Piece-Container-Set/dp/B07TBBL1C2/?tag=kitchenpot-20) is the common pick here because the lids push flat and the containers stack square. Airtight sets like this one have two lessons: the clear sides make life easier, and you should measure your shelves first.
 
 If you would rather compare glass, plastic and clip-lid designs before committing, our roundup of [airtight food storage containers](/blog/best-airtight-food-storage-containers/) breaks down which seal types hold up.
 

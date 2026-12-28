@@ -109,7 +109,7 @@ A riser doubles the surface without widening it. The [Simple Houseware 2-Tier Co
 
 ### 4. Use a Mat as Your Drip Tray
 
-A coffee mat marks the station and protects the counter at the same time. The [Drymate Coffee Maker Mat](https://www.amazon.com/Drymate-Accessory-Protects-Countertops-Scratches/dp/B0B21X3GTQ/?tag=kitchenpot-20) measures 12 x 20 inches. It soaks up drips on top and has a waterproof backing underneath, and it goes in the washing machine. Owners often mention that it stops the ring stains that build up under a carafe. On a laminate or butcher block counter, that protection matters.
+A coffee mat marks the station and protects the counter at the same time. The [Drymate Coffee Maker Mat](https://www.amazon.com/Drymate-Accessory-Protects-Countertops-Scratches/dp/B0B21X3GTQ/?tag=kitchenpot-20) measures 12 x 20 inches. It soaks up drips on top and has a waterproof backing underneath, and it goes in the washing machine. It stops the ring stains that build up under a carafe. On a laminate or butcher block counter, that protection matters.
 
 ### 5. Keep It a Little Way From the Sink
 

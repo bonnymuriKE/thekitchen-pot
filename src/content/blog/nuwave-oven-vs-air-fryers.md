@@ -168,7 +168,7 @@ The 8-quart basket fits wings or fries for a family of four.
 - **Coating:** Ceramic, PFAS-free
 - **Functions:** 9-in-1
 
-The TurboBlaze makes crispy snacks reliably, which is why it is our first recommendation for most people. It is also [RTINGS'](https://www.rtings.com/air-fryer/reviews/best/air-fryers) top-rated air fryer.
+The TurboBlaze makes crispy snacks reliably, which is why it is our first recommendation for most people.
 
 The 450°F maximum is higher than many basket fryers, which helps browning. The ceramic-coated basket releases food easily.
 

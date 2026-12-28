@@ -74,7 +74,7 @@ Work top to bottom:
 
 Wood and wood-look cabinets pick up scratches around the handles and the lower doors. Light scratches can be hidden in minutes.
 
-A furniture touch-up kit with markers and wax sticks is the easiest tool. The [Katzco Wood Furniture Repair Kit](https://www.amazon.com/Katzco-Furniture-Repair-Kit-Markers/dp/B073WJTNH5/?tag=kitchenpot-20) is the one we'd use. It has six markers and six wax filler sticks in common wood tones, plus a sharpener. Use the markers for surface scratches and the wax sticks to fill deeper nicks, then buff with a soft cloth. It's a popular kit with thousands of reviews, and it's inexpensive enough to justify for a single move-out.
+A furniture touch-up kit with markers and wax sticks is the easiest tool. The [Katzco Wood Furniture Repair Kit](https://www.amazon.com/Katzco-Furniture-Repair-Kit-Markers/dp/B073WJTNH5/?tag=kitchenpot-20) is the one we'd use. It has six markers and six wax filler sticks in common wood tones, plus a sharpener. Use the markers for surface scratches and the wax sticks to fill deeper nicks, then buff with a soft cloth. It's inexpensive enough to justify for a single move-out.
 
 Tips for a good result:
 

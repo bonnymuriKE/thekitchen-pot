@@ -61,7 +61,7 @@ Keeping zones separate stops queues. People waiting for the microwave shouldn't 
 
 Coffee is the heart of most office kitchens, and it's where clutter starts. Packets of sugar, stirrers, pods and tea bags spread across the counter unless they have a home.
 
-The [Mind Reader 2-Tier Office Breakroom Supply Caddy](https://www.amazon.com/Mind-Reader-Breakroom-Condiment-Compartment/dp/B0711CBGX2/?tag=kitchenpot-20) gives every small item a compartment in one compact unit. It's black metal mesh with two tiers of open compartments for sugar packets, sweeteners, creamers, stirrers, tea bags and napkins. Everything is visible, so people can see when something's running low. It needs no assembly and sits on the counter beside the coffee maker. It's rated 4.7 stars by more than 3,500 buyers. Because it's open mesh, crumbs and sugar can fall through, so wipe the counter underneath every few days.
+The [Mind Reader 2-Tier Office Breakroom Supply Caddy](https://www.amazon.com/Mind-Reader-Breakroom-Condiment-Compartment/dp/B0711CBGX2/?tag=kitchenpot-20) gives every small item a compartment in one compact unit. It's black metal mesh with two tiers of open compartments for sugar packets, sweeteners, creamers, stirrers, tea bags and napkins. Everything is visible, so people can see when something's running low. It needs no assembly and sits on the counter beside the coffee maker. Because it's open mesh, crumbs and sugar can fall through, so wipe the counter underneath every few days.
 
 A few more coffee station tips:
 

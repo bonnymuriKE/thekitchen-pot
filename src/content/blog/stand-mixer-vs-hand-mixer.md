@@ -185,7 +185,7 @@ If a mixer starts to smell hot or slows down under a load, stop and let it cool.
 
 ## Mixer Recommendations
 
-Here are reliable choices for each type, based on owner reviews, build quality and long-term reliability.
+Here are reliable choices for each type, based on build quality and long-term reliability.
 
 ### Best Stand Mixer for Most Bakers
 

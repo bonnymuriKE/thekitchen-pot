@@ -129,7 +129,7 @@ This is the largest single flat surface most small kitchens have, and it is almo
 
 **What does not belong here:** flour sacks, big liquid bottles, and anything that stops the door from latching. Check two clearances before you buy. Measure the door thickness against the hook span, and check that the loaded rack still clears the door frame and the shelf edges inside.
 
-Over-door hooks sit on the top edge of the door, which can mark the paint and keep the door from closing flush. Felt pads under the hooks fix the marking. If the door will not shut, the rack is too deep and no amount of adjusting saves it. Skim [owner reviews](https://www.amazon.com/six-shelf-over-door-pantry-rack/product-reviews/B00683MM9K/?tag=kitchenpot-20) for your door type before ordering, since fit complaints are almost always door-specific.
+Over-door hooks sit on the top edge of the door, which can mark the paint and keep the door from closing flush. Felt pads under the hooks fix the marking. If the door will not shut, the rack is too deep and no amount of adjusting saves it. Check your door type before ordering, since fit problems are almost always door-specific.
 
 No pantry at all? This surface becomes even more important, and it works on a coat closet door near the kitchen too. Our guide to [organizing a small kitchen with no pantry](/blog/how-to-organize-a-small-kitchen-with-no-pantry/) builds a full food-storage plan around doors, carts and shallow shelving. Pair it with [airtight food storage containers](/blog/best-airtight-food-storage-containers/) so the boxed goods you move onto the door stay fresh.
 

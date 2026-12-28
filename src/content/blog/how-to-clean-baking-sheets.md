@@ -70,7 +70,7 @@ The hydrogen peroxide reacts with the baking soda and helps break down the harde
 
 ## Method 2: Cleaning Paste for Quick Spot Cleaning
 
-For brown streaks, edges and corners, a mild cleaning paste works fast. [The Pink Stuff Miracle Cleaning Paste](https://www.amazon.com/Stardrops-Pink-Stuff-Miracle-Purpose/dp/B00DU5SRIY/?tag=kitchenpot-20) is a gentle abrasive that lifts grease and stains with a damp sponge. Dab a little onto a wet non-scratch sponge, rub it in small circles over the stained area, then rinse well. It's one of the most-rated cleaners on Amazon, with over 200,000 ratings at 4.4 stars.
+For brown streaks, edges and corners, a mild cleaning paste works fast. [The Pink Stuff Miracle Cleaning Paste](https://www.amazon.com/Stardrops-Pink-Stuff-Miracle-Purpose/dp/B00DU5SRIY/?tag=kitchenpot-20) is a gentle abrasive that lifts grease and stains with a damp sponge. Dab a little onto a wet non-scratch sponge, rub it in small circles over the stained area, then rinse well. It's a proven cleaner that's been around for generations.
 
 Work in sections and rinse often so you can see your progress. On bare aluminum, use light pressure and test a corner first, since any abrasive can dull a shiny finish. Skip it on nonstick sheets.
 

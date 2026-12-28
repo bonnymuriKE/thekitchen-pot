@@ -143,7 +143,7 @@ Two changes over older Anovas matter in daily use. The clamp detaches, so the un
 
 The water-level sensor shuts the heater off if the bath falls below 65 mm. That is the safety net for an overnight brisket, though a lid is what keeps you from ever testing it.
 
-Dual-band Wi-Fi is the quiet upgrade. Older circulators only spoke 2.4 GHz, which caused a lot of setup grief on modern routers. The recurring theme in [owner reviews on Amazon](https://www.amazon.com/Anova-Precision-Cooker-3-0/product-reviews/B0BQ9F56WV/?tag=kitchenpot-20) and on Anova's own support forum is still the initial network pairing rather than the cooking. So if you hit a snag, it is a known one with published fixes.
+Dual-band Wi-Fi is the quiet upgrade. Older circulators only spoke 2.4 GHz, which caused a lot of setup grief on modern routers. Its one recurring issue is the initial network pairing rather than the cooking. So if you hit a snag, it is a known one with published fixes.
 
 **What we like:**
 
@@ -155,7 +155,7 @@ Dual-band Wi-Fi is the quiet upgrade. Older circulators only spoke 2.4 GHz, whic
 
 **What to know before you buy:**
 
-- Network setup is the most common complaint in owner feedback, not the cooking itself.
+- Wi-Fi setup can be fiddly, though the cooking itself is not.
 - At 12.8 inches tall it needs a pot with real depth, so a shallow [sauté pan](/blog/best-saute-pan/) won't work.
 - Anova does not publish a maximum water volume, so match it to your pot rather than a number.
 
@@ -278,7 +278,7 @@ The trade-off is accuracy. Monoprice rates stability at ±1.8°F. Anova and Inkb
 
 The upper end of the range is more useful than it looks. At 203°F it goes hot enough for tough root vegetables and for holding stock, which the 194°F and 197°F units cannot quite reach.
 
-Monoprice publishes less about support than the bigger brands do, so [the owner reviews](https://www.amazon.com/Monoprice-Strata-Home-1100W/product-reviews/B07LGFSBT4/?tag=kitchenpot-20) are your best read on long-term reliability before you commit. For a first circulator that costs less than a good [knife set under $100](/blog/best-knife-set-under-100/), it is a low-risk way to find out whether you like the method.
+Monoprice publishes less about support than the bigger brands do, so weigh that before you commit. For a first circulator that costs less than a good [knife set under $100](/blog/best-knife-set-under-100/), it is a low-risk way to find out whether you like the method.
 
 **What we like:**
 

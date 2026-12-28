@@ -103,7 +103,7 @@ Weights come from each manufacturer's published listing. Lodge lists the 10.25-i
 
 ## How These Skillets Were Judged
 
-No pan here was cooked on for this article. The comparison is built from four things instead: the specs each manufacturer publishes, the warranty language each company will actually stand behind, the complaints that repeat across thousands of verified owner reviews, and price against expected lifespan.
+No pan here was cooked on for this article. The comparison is built from four things instead: the specs each manufacturer publishes, the warranty language each company will actually stand behind, long-term failure patterns, and price against expected lifespan.
 
 For cast iron, that last one matters more than usual. A skillet is not a consumable the way a coated pan is, so the real question is what you give up at each price, not which pan survives longer. Our guide to [energy-efficient cookware for a small kitchen](/blog/how-to-choose-energy-efficient-cookware-for-a-small-kitchen/) covers the other side of that math, since heavy iron takes longer to heat but holds temperature with the burner turned down.
 
@@ -117,7 +117,7 @@ For cast iron, that last one matters more than usual. A skillet is not a consuma
 
 This is the pan that built Lodge's reputation, and it earns the spot for boring reasons. It is the size that fits the most kitchens. Ten and a quarter inches gives you roughly eight inches of flat cooking floor, which is enough for two large chicken thighs, a four-egg omelet, a pound of ground beef, or a skillet cornbread without crowding. It also slides into a standard 30-inch oven next to a half sheet pan, which the 12-inch version does not always do.
 
-The surface is where most first-time buyers are surprised. Lodge sand-casts its pans and does not machine the interior, so the cooking floor has a faint pebbled texture rather than the glass-smooth finish on vintage Griswold pans. That texture is cosmetic more than functional. It fills in as seasoning builds, and owners consistently report that once the seasoning builds, the pan releases eggs about as well as a mid-life nonstick. If a mirror finish matters to you, our [Griswold cast iron skillet review](/blog/griswold-cast-iron-skillet-review/) explains what the old foundries did differently and what a vintage pan costs now.
+The surface is where most first-time buyers are surprised. Lodge sand-casts its pans and does not machine the interior, so the cooking floor has a faint pebbled texture rather than the glass-smooth finish on vintage Griswold pans. That texture is cosmetic more than functional. It fills in as seasoning builds, and once the seasoning builds, the pan releases eggs about as well as a mid-life nonstick. If a mirror finish matters to you, our [Griswold cast iron skillet review](/blog/griswold-cast-iron-skillet-review/) explains what the old foundries did differently and what a vintage pan costs now.
 
 Heat behaviour is the other thing worth setting expectations on. Cast iron conducts heat poorly and stores it well, which is the opposite of aluminium. Put the pan on medium for five to seven minutes before food goes in and it will hold its temperature when a cold steak hits it. Rush it and you get a scorching ring over the burner and cool edges. Anyone moving over from clad pans should read our notes on [what stainless steel cookware does well](/blog/what-is-stainless-steel-cookware/) to see why the preheat rules are different.
 

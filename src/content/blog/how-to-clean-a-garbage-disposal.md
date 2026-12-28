@@ -57,7 +57,7 @@ Before you put your hand or any tool near a disposal:
 - Tongs
 - A foaming disposal cleaner (optional)
 
-A foaming cleaner is a handy shortcut for weekly cleaning. [Glisten Garbage Disposer Cleaner](https://www.amazon.com/Glisten-Disposer-Foaming-Cleaner-Lemon/dp/B002E37158/?tag=kitchenpot-20) comes in packets that you drop into the disposal with water running. It foams up to scrub the blades, chamber walls and the underside of the splash guard, then rinses away with a fresh lemon scent. It has tens of thousands of ratings at 4.5 stars and is one of the best-selling disposal cleaners on Amazon.
+A foaming cleaner is a handy shortcut for weekly cleaning. [Glisten Garbage Disposer Cleaner](https://www.amazon.com/Glisten-Disposer-Foaming-Cleaner-Lemon/dp/B002E37158/?tag=kitchenpot-20) comes in packets that you drop into the disposal with water running. It foams up to scrub the blades, chamber walls and the underside of the splash guard, then rinses away with a fresh lemon scent. It's a proven disposal cleaner.
 
 ## Step 1: Clean the Splash Guard
 

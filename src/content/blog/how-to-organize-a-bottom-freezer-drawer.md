@@ -72,7 +72,7 @@ This is the single biggest change you can make. Stand food on its edge like file
 
 Now you can see every item from above and pull one out without disturbing the rest.
 
-To keep things standing up, the [YouCopia FreezeUp Freezer Rack](https://www.amazon.com/YouCopia-BPA-Free-Organizer-Adjustable-Dividers/dp/B098GGH4CP/?tag=kitchenpot-20) is made for exactly this job. It's a clear 15-inch rack with six adjustable dividers that hold frozen food boxes upright, like books on a shelf. The handles let you lift the whole rack out to reach what's underneath, and it's rated 4.4 stars by nearly 2,000 buyers. Measure your drawer first; in a narrow drawer, it may fit lengthwise in only one direction. One rack can handle boxes on one side of the drawer while bags stand in a bin on the other.
+To keep things standing up, the [YouCopia FreezeUp Freezer Rack](https://www.amazon.com/YouCopia-BPA-Free-Organizer-Adjustable-Dividers/dp/B098GGH4CP/?tag=kitchenpot-20) is made for exactly this job. It's a clear 15-inch rack with six adjustable dividers that hold frozen food boxes upright, like books on a shelf. The handles let you lift the whole rack out to reach what's underneath. Measure your drawer first; in a narrow drawer, it may fit lengthwise in only one direction. One rack can handle boxes on one side of the drawer while bags stand in a bin on the other.
 
 ![Homemade chicken stew portioned into a glass container for freezing](/images/blog/how-to-organize-a-bottom-freezer-drawer-drawer.webp)
 

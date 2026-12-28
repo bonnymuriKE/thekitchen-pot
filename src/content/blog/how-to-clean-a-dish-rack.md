@@ -55,7 +55,7 @@ Mold on a dish rack isn't just ugly. Spores can transfer to clean dishes, and th
 - Rubber gloves
 - A clean towel
 
-A powered scrubber saves a lot of effort on the wire grid and tight corners. The [Rubbermaid Reveal Power Scrubber](https://www.amazon.com/Rubbermaid-2057486-Reveal-Power-Scrubber/dp/B081VQTG2Q/?tag=kitchenpot-20) comes with a multi-purpose head and a pointed grout head that reaches into joints and drain spouts. It's water-resistant, runs on AA batteries and has more than 37,000 ratings averaging 4.4 stars, with thousands bought every month.
+A powered scrubber saves a lot of effort on the wire grid and tight corners. The [Rubbermaid Reveal Power Scrubber](https://www.amazon.com/Rubbermaid-2057486-Reveal-Power-Scrubber/dp/B081VQTG2Q/?tag=kitchenpot-20) comes with a multi-purpose head and a pointed grout head that reaches into joints and drain spouts. It's water-resistant and runs on AA batteries.
 
 ## Step 1: Empty and Take It Apart
 

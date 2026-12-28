@@ -72,7 +72,7 @@ Since both are forms of convection cooking, the real differences come down to ch
 
 **Less heat in the kitchen.** A closed basket keeps heat in, so a small apartment stays cooler in summer.
 
-If an air fryer sounds right, the [COSORI 9-in-1 TurboBlaze 6-Quart Air Fryer](https://www.amazon.com/Cosori-TurboBlaze-Ceramic-Coating-Precise/dp/B0C33CHG99/?tag=kitchenpot-20) is the one we'd choose. It's rated about 4.8 stars by close to 20,000 buyers, and it's one of the best-selling air fryers on Amazon. Its fast DC fan crisps evenly, the 6-quart basket feeds three to four people, and the ceramic-coated basket is PFAS-free. It runs from 90 to 450°F, so it can also proof dough and dehydrate fruit. For a smaller household or a tiny counter, look at these [small air fryers](/blog/best-small-air-fryers/) and [air fryers under $100](/blog/best-air-fryers-under-100/).
+If an air fryer sounds right, the [COSORI 9-in-1 TurboBlaze 6-Quart Air Fryer](https://www.amazon.com/Cosori-TurboBlaze-Ceramic-Coating-Precise/dp/B0C33CHG99/?tag=kitchenpot-20) is the one we'd choose. It's a proven, popular air fryer. Its fast DC fan crisps evenly, the 6-quart basket feeds three to four people, and the ceramic-coated basket is PFAS-free. It runs from 90 to 450°F, so it can also proof dough and dehydrate fruit. For a smaller household or a tiny counter, look at these [small air fryers](/blog/best-small-air-fryers/) and [air fryers under $100](/blog/best-air-fryers-under-100/).
 
 ## Where a Toaster Oven Wins
 

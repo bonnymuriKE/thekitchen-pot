@@ -71,7 +71,7 @@ That table is the whole argument in miniature. What follows is the detail behind
 
 ## What the Judgement Is Based On
 
-These pans were not cooked on for this article. The comparison comes from each manufacturer's published specifications, the warranty terms each brand puts in writing, the failure patterns that repeat across verified owner reviews and return data, and price measured against expected lifespan rather than against a rival's list price.
+These pans were not cooked on for this article. The comparison comes from each manufacturer's published specifications, the warranty terms each brand puts in writing, long-term failure patterns, and price measured against expected lifespan rather than against a rival's list price.
 
 Enameled cookware is unusual in that the material barely varies. Every brand here is grey iron with a vitreous enamel layer. The differences are enamel formulation, casting thickness, handle design and where it is made, so those are the things the reviews below focus on.
 

@@ -59,7 +59,7 @@ Always wipe and polish in the same direction as the grain. Wiping across it push
 
 Microfiber matters more than any cleaner. Paper towels leave lint and can scratch, and cotton rags push dirt around. A good microfiber cloth traps grease and leaves no fibers behind.
 
-For a quick, reliable finish, a dedicated cleaner saves time. The [Therapy Stainless Steel Cleaner and Polish Kit](https://www.amazon.com/Therapy-Stainless-Steel-Cleaner-Kit/dp/B01JZX6K1U/?tag=kitchenpot-20) comes with a 16-ounce plant-based cleaner and a large microfiber cloth. It cleans and polishes in one step, removes fingerprints and leaves a light protective layer that slows down new smudges. The Therapy stainless steel cleaner has thousands of ratings averaging 4.6 stars.
+For a quick, reliable finish, a dedicated cleaner saves time. The [Therapy Stainless Steel Cleaner and Polish Kit](https://www.amazon.com/Therapy-Stainless-Steel-Cleaner-Kit/dp/B01JZX6K1U/?tag=kitchenpot-20) comes with a 16-ounce plant-based cleaner and a large microfiber cloth. It cleans and polishes in one step, removes fingerprints and leaves a light protective layer that slows down new smudges. The Therapy stainless steel cleaner is the one we'd use.
 
 ## Step 3: Daily Wipe-Down
 

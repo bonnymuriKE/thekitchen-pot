@@ -174,7 +174,7 @@ Meat keeps cooking for a few minutes after it leaves the heat. This is called ca
 
 Push it into the thickest part from the side, so the tip lands in the middle. Keep it off bone, which heats faster than meat and gives a false high reading. With a whole chicken breast, go in from the thick end. With thighs, pick the biggest one.
 
-Owners often mention that the probe can slip out if the food shifts during a shake. So skip the shake reminder for a single steak, or settle the probe deeper before you start. For handling hot probes and baskets, a pair of [heat-resistant cooking gloves](/blog/10-best-heat-resistant-gloves-for-cooking/) is cheap insurance.
+The probe can slip out if the food shifts during a shake. So skip the shake reminder for a single steak, or settle the probe deeper before you start. For handling hot probes and baskets, a pair of [heat-resistant cooking gloves](/blog/10-best-heat-resistant-gloves-for-cooking/) is cheap insurance.
 
 ### No Probe? Add One to Any Air Fryer
 

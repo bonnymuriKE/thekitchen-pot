@@ -45,7 +45,7 @@ Glass and ceramic cooktops look sleek when they're clean, but they show every dr
 - A cooktop razor scraper
 - A non-scratch scrub pad
 
-A good kit saves you hunting for the right tools. The [Weiman Cooktop and Stove Top Cleaner Kit](https://www.amazon.com/Weiman-Cooktop-Cleaner-Kit-Scrubbing/dp/B07LFKF7H6/?tag=kitchenpot-20) includes a bottle of glass cooktop cleaner and polish, a razor scraper and non-scratch scrubbing pads. The cream lifts burnt-on food and leaves a protective shine, and it's one of the most popular cooktop cleaners on Amazon, with tens of thousands of ratings.
+A good kit saves you hunting for the right tools. The [Weiman Cooktop and Stove Top Cleaner Kit](https://www.amazon.com/Weiman-Cooktop-Cleaner-Kit-Scrubbing/dp/B07LFKF7H6/?tag=kitchenpot-20) includes a bottle of glass cooktop cleaner and polish, a razor scraper and non-scratch scrubbing pads. The cream lifts burnt-on food and leaves a protective shine.
 
 ## Step 1: Let the Cooktop Cool
 

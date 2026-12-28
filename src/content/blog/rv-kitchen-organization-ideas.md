@@ -237,7 +237,7 @@ Run through this list before every drive. It takes about five minutes once it be
 
 ## RV Kitchen Organization Mistakes to Avoid
 
-These are the problems owners often mention after their first season.
+These are the problems that come up after the first season.
 
 - **Bringing the home kitchen along.** Duplicate gadgets add weight and clutter. Our [small kitchen gadgets worth buying](/blog/small-kitchen-gadgets-worth-buying-when-you-cook-for-one/) list helps you keep only the useful ones.
 - **Storing heavy things up high.** A falling cast iron pan or a jar of pickles can injure someone. Heavy goes low.

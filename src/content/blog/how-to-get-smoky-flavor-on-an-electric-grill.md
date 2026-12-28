@@ -54,7 +54,7 @@ Before adding wood smoke to a balcony grill, check your lease and local fire rul
 
 This is the most effective way to get real wood smoke on an outdoor electric grill. A smoke tube is a perforated stainless steel tube you fill with wood pellets. You light one end, let it flame for about ten minutes, blow it out, and it smolders on the grate for hours.
 
-The [LIZZQ Premium Pellet Smoker Tube (12-Inch)](https://www.amazon.com/Premium-Pellet-Smoker-Tube-Billowing/dp/B06ZZRR7XD/?tag=kitchenpot-20) is the one we'd use. Its hexagon shape sits flat on the grate without rolling, it's made of 304 stainless steel, and a full load smokes for up to about five hours. It holds a 4.7-star rating from roughly 15,000 buyers. For a balcony grill, fill it only halfway; a short burn gives plenty of flavor for burgers, chicken or fish without a big cloud of smoke.
+The [LIZZQ Premium Pellet Smoker Tube (12-Inch)](https://www.amazon.com/Premium-Pellet-Smoker-Tube-Billowing/dp/B06ZZRR7XD/?tag=kitchenpot-20) is the one we'd use. Its hexagon shape sits flat on the grate without rolling, it's made of 304 stainless steel, and a full load smokes for up to about five hours. For a balcony grill, fill it only halfway; a short burn gives plenty of flavor for burgers, chicken or fish without a big cloud of smoke.
 
 **How to use it:**
 

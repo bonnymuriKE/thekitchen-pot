@@ -73,7 +73,7 @@ Give each zone its own bin or basket. Put the zones you use most near the top or
 
 Bins turn a deep, open box into organized layers. Look for straight-sided bins with sturdy handles that stack without crushing what's below.
 
-Stackable metal baskets are a smart choice. The [MSERCUOR Freezer Organizer Bins, 4-Pack](https://www.amazon.com/MSERCUOR-Organizer-Pack-Stackable-Container/dp/B0DSYZKYN5/?tag=kitchenpot-20) are sized for 5 to 7 cubic foot chest freezers. The rust-resistant coated metal holds up in the cold and damp, and the straight sides use space better than slanted bins. Fold-down handles let you lift a full basket out to reach the layer below, then stack it back. They're one of the most-bought freezer organizers on Amazon, with thousands sold every month.
+Stackable metal baskets are a smart choice. The [MSERCUOR Freezer Organizer Bins, 4-Pack](https://www.amazon.com/MSERCUOR-Organizer-Pack-Stackable-Container/dp/B0DSYZKYN5/?tag=kitchenpot-20) are sized for 5 to 7 cubic foot chest freezers. The rust-resistant coated metal holds up in the cold and damp, and the straight sides use space better than slanted bins. Fold-down handles let you lift a full basket out to reach the layer below, then stack it back. They're a proven freezer organizer.
 
 A few other tips for bins:
 

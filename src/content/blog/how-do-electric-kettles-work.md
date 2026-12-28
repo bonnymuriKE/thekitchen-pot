@@ -220,7 +220,7 @@ The tea figures follow the ranges KitchenAid [publishes in its brewing guide](ht
 
 You can fake it by boiling and waiting, but the wait is long and inconsistent. A kettle that holds 175°F for an hour removes the guesswork.
 
-The **COSORI Electric Gooseneck Kettle** is the easiest way into this. It runs 1,200 watts, holds 0.8 liters, and has five presets that map to the table above: 170, 180, 195, 205 and 212°F. It will also hold the temperature for up to 60 minutes. Owner reviews often mention the stainless interior, which matters if you dislike hot water sitting against plastic.
+The **COSORI Electric Gooseneck Kettle** is the easiest way into this. It runs 1,200 watts, holds 0.8 liters, and has five presets that map to the table above: 170, 180, 195, 205 and 212°F. It will also hold the temperature for up to 60 minutes. The stainless interior matters if you dislike hot water sitting against plastic.
 
 [Check Price on Amazon](https://www.amazon.com/Variable-Temperature-Kettles-and-Who-Needs-One/dp/B07T1CH2HH/?tag=kitchenpot-20)
 
@@ -236,7 +236,7 @@ The result is a thin stream you can aim and stop. For pour-over coffee that is t
 
 Gooseneck kettles also help with anything you pour into a narrow opening: a French press, a tea infuser, a cup of [bulletproof coffee](/blog/how-to-make-bulletproof-coffee-without-blender/). They are worse at one thing, which is filling a big pot quickly.
 
-The **Fellow Stagg EKG** is the reference model here. Fellow lists it at 1,000 to 1,200 watts with a 0.9-liter capacity and a temperature range of 104 to 212°F, adjustable to the degree. It also has a hold mode you can set for 15, 30, 45 or 60 minutes. The counterweighted handle and balanced body are what owners tend to praise, and pour control is a matter of balance as much as spout shape.
+The **Fellow Stagg EKG** is the reference model here. Fellow lists it at 1,000 to 1,200 watts with a 0.9-liter capacity and a temperature range of 104 to 212°F, adjustable to the degree. It also has a hold mode you can set for 15, 30, 45 or 60 minutes. The counterweighted handle and balanced body are its best features, and pour control is a matter of balance as much as spout shape.
 
 [Check Price on Amazon](https://www.amazon.com/Gooseneck-Spouts-and-Pour-Control/dp/B077JBQZPX/?tag=kitchenpot-20) [Check Price at BUYDEEM](https://www.awin1.com/cread.php?awinmid=101781&awinaffid=1956629&clickref=how-do-electric-kettles-work&ued=https%3A%2F%2Fus.buydeem.com%2Fproducts%2Fbuydeem-stainless-steel-electric-kettle-k640)
 

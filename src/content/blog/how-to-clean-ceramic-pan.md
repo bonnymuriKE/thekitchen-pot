@@ -110,7 +110,7 @@ GreenPan suggests this exact sequence for stuck food: part-fill with warm water,
 
 ### The Melamine Sponge
 
-A melamine sponge, sold as a "magic eraser" type pad, is the one mild abrasive most ceramic makers do allow. GreenPan names it for tough residue and sells its own version. [Melamine sponges](https://www.amazon.com/Melamine-sponges/dp/B07M6R4LPN/?tag=kitchenpot-20) cost a few dollars for a pack and work best on a warm, wet surface. Use them flat and gently. They are still an abrasive, so treat them as the step you take when the paste alone did not finish the job, not as your weekly sponge. Owner reviews for these pads consistently note that they crumble as you use them, which is normal and not a fault.
+A melamine sponge, sold as a "magic eraser" type pad, is the one mild abrasive most ceramic makers do allow. GreenPan names it for tough residue and sells its own version. [Melamine sponges](https://www.amazon.com/Melamine-sponges/dp/B07M6R4LPN/?tag=kitchenpot-20) cost a few dollars for a pack and work best on a warm, wet surface. Use them flat and gently. They are still an abrasive, so treat them as the step you take when the paste alone did not finish the job, not as your weekly sponge. These pads crumble as you use them, which is normal and not a fault.
 
 ## Should You Use Bar Keepers Friend on a Ceramic Pan?
 

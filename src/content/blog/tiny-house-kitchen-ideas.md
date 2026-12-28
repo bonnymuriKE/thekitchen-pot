@@ -247,7 +247,7 @@ Drying is the harder part on short counters. A stone dish pad soaks up water and
 
 ## Tiny House Kitchen Mistakes to Avoid
 
-These are the problems owners often mention after the first year.
+These are the problems that come up after the first year.
 
 1. **Buying appliances before checking the power supply.** An induction cooktop and a big kettle on a 30-amp hookup will trip the breaker. Do the watt math first.
 2. **No outside vent.** A recirculating fan leaves steam and fumes inside. Condensation and mold follow.

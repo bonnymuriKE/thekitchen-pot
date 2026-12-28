@@ -57,7 +57,7 @@ Fix those, and hand washing becomes a quick routine instead of a chore.
 - A dish basin or a plugged sink
 - A drying rack or mat
 
-A good drying setup matters more than people expect, especially in a small kitchen. The [MECHEER Roll Up Dish Drying Rack](https://www.amazon.com/MECHEER-Kitchen-Stainless-Foldable-17-8x11-8/dp/B097B9HGC2/?tag=kitchenpot-20) sits across the sink, so water drips straight down the drain, and it rolls up into a drawer when you're done. The stainless steel rods are heat-resistant, so it also works as a trivet or a spot to rinse produce. It's one of the best-selling dish racks on Amazon. For more layouts, see [dish drying rack ideas for small kitchens](/blog/dish-drying-rack-ideas-for-small-kitchens/).
+A good drying setup matters more than people expect, especially in a small kitchen. The [MECHEER Roll Up Dish Drying Rack](https://www.amazon.com/MECHEER-Kitchen-Stainless-Foldable-17-8x11-8/dp/B097B9HGC2/?tag=kitchenpot-20) sits across the sink, so water drips straight down the drain, and it rolls up into a drawer when you're done. The stainless steel rods are heat-resistant, so it also works as a trivet or a spot to rinse produce. It's a proven dish rack. For more layouts, see [dish drying rack ideas for small kitchens](/blog/dish-drying-rack-ideas-for-small-kitchens/).
 
 ## Step 1: Scrape and Sort
 

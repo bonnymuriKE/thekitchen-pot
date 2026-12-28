@@ -105,7 +105,7 @@ If the space under your cabinets is open, you can build drawers yourself. It's a
 5. **Attach the old kick plate** as the drawer front, lined up with the kick plates on either side.
 6. **Adjust** so the drawer closes flush and opens with a light tap.
 
-Push-to-open slides are what make toe-kick drawers practical, because there's no room for a handle. The [SHUHANG Push to Open Drawer Slides](https://www.amazon.com/SHUHANG-Extension-Capacity-Available-Lengths/dp/B08GPCVG44/?tag=kitchenpot-20) are a popular choice. They're full-extension, ball-bearing side-mount slides rated for 100 pounds, come in 18-inch and other lengths, and are rated 4.5 stars by more than 1,400 buyers. Measure your depth before choosing a length.
+Push-to-open slides are what make toe-kick drawers practical, because there's no room for a handle. The [SHUHANG Push to Open Drawer Slides](https://www.amazon.com/SHUHANG-Extension-Capacity-Available-Lengths/dp/B08GPCVG44/?tag=kitchenpot-20) are a popular choice. They're full-extension, ball-bearing side-mount slides rated for 100 pounds, and they come in 18-inch and other lengths. Measure your depth before choosing a length.
 
 If you're not comfortable building drawers, a local carpenter or handyman can usually fit several in a day.
 

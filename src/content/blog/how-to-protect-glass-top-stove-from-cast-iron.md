@@ -178,7 +178,7 @@ Bad cleaning creates more scratches than bad cooking does.
 
 The routine is short. Wait for the glass to cool. Squeeze a little cream cooktop cleaner on, spread it with a paper towel or the soft pad made for it, then buff off the residue with a dry cloth. Never heat the cooktop while cream cleaner is still on it.
 
-For baked-on rings, a cooktop razor scraper held at a shallow angle lifts residue the cleaner cannot. Keep the blade flat, keep it moving, and stop as soon as the residue is gone. A [Cerama Bryte cooktop cleaning kit](https://www.amazon.com/Cerama-Bryte-cooktop-cleaning-kit/dp/B000MIWRTM/?tag=kitchenpot-20) pairs the cream with a scraper and pads in one box, which is the combination cooktop manuals usually describe. Owner reviews for these kits consistently note that the scraper does more work than the cream on burnt rings, so do not skip it. You can browse [what buyers say](https://www.amazon.com/Cerama-Bryte-cooktop-cleaning-kit/product-reviews/B000MIWRTM/?tag=kitchenpot-20) before choosing a size.
+For baked-on rings, a cooktop razor scraper held at a shallow angle lifts residue the cleaner cannot. Keep the blade flat, keep it moving, and stop as soon as the residue is gone. A [Cerama Bryte cooktop cleaning kit](https://www.amazon.com/Cerama-Bryte-cooktop-cleaning-kit/dp/B000MIWRTM/?tag=kitchenpot-20) pairs the cream with a scraper and pads in one box, which is the combination cooktop manuals usually describe. With these kits, the scraper does more work than the cream on burnt rings, so do not skip it.
 
 Keep these away from the glass:
 

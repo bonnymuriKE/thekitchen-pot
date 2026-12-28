@@ -81,7 +81,7 @@ The stove is usually full on party day, and it's in the wrong room anyway. Inste
 
 **Slow cookers** hold chili, curry, meatballs, pulled pork and soup on the warm setting for hours. A small one fits a crowded table; see the [best small slow cookers](/blog/best-small-slow-cooker/) and [how to use a slow cooker](/blog/how-to-use-a-slow-cooker/).
 
-**An electric warming tray** keeps casserole dishes, roasted vegetables and baked pasta warm without drying them out. The [Chefman Electric Warming Tray](https://www.amazon.com/Chefman-Electric-Warming-Adjustable-Temperature/dp/B0DJ3HR489/?tag=kitchenpot-20) is the one we'd use for a small-space buffet. Its 21 x 16-inch glass top holds two or three dishes at once, the dial lets you set a gentle heat, and cool-touch handles make it easy to move. It's rated about 4.5 stars by thousands of buyers. It stores flat behind a cabinet or under a bed when the party's over, which matters in a small home.
+**An electric warming tray** keeps casserole dishes, roasted vegetables and baked pasta warm without drying them out. The [Chefman Electric Warming Tray](https://www.amazon.com/Chefman-Electric-Warming-Adjustable-Temperature/dp/B0DJ3HR489/?tag=kitchenpot-20) is the one we'd use for a small-space buffet. Its 21 x 16-inch glass top holds two or three dishes at once, the dial lets you set a gentle heat, and cool-touch handles make it easy to move. It stores flat behind a cabinet or under a bed when the party's over, which matters in a small home.
 
 **An insulated cooler** works as a hot box. Line it with towels, add foil-covered dishes straight from the oven and close it. Food stays hot for an hour or more.
 

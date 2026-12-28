@@ -56,7 +56,7 @@ Sets are sold for families. A 12-piece set leaves a solo cook with three pieces 
 
 Buy pieces instead, in these three sizes:
 
-**An 8-inch skillet.** This is the workhorse. It fits two eggs, one chicken thigh, a single portion of vegetables, or a grilled cheese. Anything bigger spreads a small amount of food too thin, so the food steams instead of browning. A nonstick 8-inch like the [Tramontina Professional 8-Inch Fry Pan](https://www.amazon.com/Tramontina-Professional-8-Inch-Fry-Pan/dp/B009HBKPD0/?tag=kitchenpot-20) is the cheap, sturdy default. Owner reviews of restaurant-style aluminum pans repeat one theme. The coating lasts well on low and medium heat, then fails fast on high, which matches how nonstick works. You can scan the [owner reviews](https://www.amazon.com/Tramontina-Professional-8-Inch-Fry-Pan/product-reviews/B009HBKPD0/?tag=kitchenpot-20) before deciding.
+**An 8-inch skillet.** This is the workhorse. It fits two eggs, one chicken thigh, a single portion of vegetables, or a grilled cheese. Anything bigger spreads a small amount of food too thin, so the food steams instead of browning. A nonstick 8-inch like the [Tramontina Professional 8-Inch Fry Pan](https://www.amazon.com/Tramontina-Professional-8-Inch-Fry-Pan/dp/B009HBKPD0/?tag=kitchenpot-20) is the cheap, sturdy default. Restaurant-style aluminum pans have one consistent trait. The coating lasts well on low and medium heat, then fails fast on high, which matches how nonstick works.
 
 **A 1.5 to 2-quart saucepan.** Rice, oatmeal, a single portion of sauce, reheating soup. Two quarts is the upper limit for one person. Anything larger and your food sits in a thin layer at the bottom and scorches.
 

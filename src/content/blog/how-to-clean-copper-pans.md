@@ -114,7 +114,7 @@ For a very dull small pan or lid, fill a large stockpot with water, add 1 cup wh
 
 ### Method 5: Copper Cream
 
-For the brightest shine and a protective finish, a copper cleaner is the easiest choice. [Wright's Copper and Brass Polish and Cleaner Cream](https://www.amazon.com/Wrights-Copper-Polish-Cleaner-Cream/dp/B019EGBVH6/?tag=kitchenpot-20) is one of the most popular copper polishes on Amazon. Thousands are bought each month, and it holds a 4.6-star rating from nearly 6,000 reviews. Rub it on with the included sponge, rinse, and buff dry. It removes tarnish without scratching and leaves a thin coating that slows new tarnish. Use it on the outside only, not on the cooking surface.
+For the brightest shine and a protective finish, a copper cleaner is the easiest choice. [Wright's Copper and Brass Polish and Cleaner Cream](https://www.amazon.com/Wrights-Copper-Polish-Cleaner-Cream/dp/B019EGBVH6/?tag=kitchenpot-20) is the copper polish we'd use. Rub it on with the included sponge, rinse, and buff dry. It removes tarnish without scratching and leaves a thin coating that slows new tarnish. Use it on the outside only, not on the cooking surface.
 
 ![Polished copper molds hanging on a rail against white tile](/images/blog/how-to-clean-copper-pans-rail.webp)
 

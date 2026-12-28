@@ -119,7 +119,7 @@ Some tools stay cleaner than a classic cellulose sponge:
 - **Polymer foam sponges** dry faster and resist odors better than cellulose.
 - **Washable cloths** can go in a hot laundry cycle and be reused for weeks.
 
-Polymer foam sponges are a good middle ground if you prefer a sponge. The [Scrub Daddy Original and Scrub Mommy Sponges 8-Pack](https://www.amazon.com/Scrub-Daddy-4ct-Mommy-Scratch-Free/dp/B0CJVRH2CK/?tag=kitchenpot-20) gives you two types. The Scrub Daddy firms up in cold water for scrubbing and softens in warm water, while the Scrub Mommy adds a soft side for wiping. They resist odors, rinse clean easily and are dishwasher-safe, and the pack is one of the most-bought sponge sets on Amazon.
+Polymer foam sponges are a good middle ground if you prefer a sponge. The [Scrub Daddy Original and Scrub Mommy Sponges 8-Pack](https://www.amazon.com/Scrub-Daddy-4ct-Mommy-Scratch-Free/dp/B0CJVRH2CK/?tag=kitchenpot-20) gives you two types. The Scrub Daddy firms up in cold water for scrubbing and softens in warm water, while the Scrub Mommy adds a soft side for wiping. They resist odors, rinse clean easily and are dishwasher-safe.
 
 ## How to Store Your Sponge
 

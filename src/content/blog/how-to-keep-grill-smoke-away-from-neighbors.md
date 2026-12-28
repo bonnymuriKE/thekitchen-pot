@@ -56,7 +56,7 @@ A dirty grill is a smoky grill. Old fat smokes every time it heats, even when yo
 
 **Grates:** brush them while the grill is hot, before and after cooking. A bristle-free scraper avoids loose wires in food.
 
-**Grease tray and drip pan:** this is the part most people forget. Empty it often, and line it so cleaning takes seconds. The [Weber Aluminum Drip Pans](https://www.amazon.com/Weber-6415-2-Inch-5-inch-Aluminum/dp/B000WEKLTE/?tag=kitchenpot-20) fit the grease catch pans of most Weber gas grills, including the compact Q models popular on balconies. They hold a 4.8-star rating from more than 36,000 buyers. Swap a pan out when it's half full, and the grease never gets the chance to burn.
+**Grease tray and drip pan:** this is the part most people forget. Empty it often, and line it so cleaning takes seconds. The [Weber Aluminum Drip Pans](https://www.amazon.com/Weber-6415-2-Inch-5-inch-Aluminum/dp/B000WEKLTE/?tag=kitchenpot-20) fit the grease catch pans of most Weber gas grills, including the compact Q models popular on balconies. Swap a pan out when it's half full, and the grease never gets the chance to burn.
 
 **Flavorizer bars and burner covers:** scrape these every few cooks. Built-up grease here smokes and causes flare-ups.
 

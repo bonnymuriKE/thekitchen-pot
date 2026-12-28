@@ -164,7 +164,7 @@ Induction cooktops usually cost more than gas cooktops of the same size, though 
 - The [Gasland 30-inch 5-burner gas cooktop with griddle](https://www.awin1.com/cread.php?awinmid=96677&awinaffid=1956629&clickref=induction-vs-gas-cooktop&ued=https%3A%2F%2Fgaslandchef.com%2Fproducts%2F30-inch-5-burner-stainless-gas-cooktop-with-griddle-gh3305sf) is a stainless steel cooktop with five burners and a cast iron griddle.
 - The [Gasland 30-inch 5-zone flex induction cooktop](https://www.awin1.com/cread.php?awinmid=96677&awinaffid=1956629&clickref=induction-vs-gas-cooktop&ued=https%3A%2F%2Fgaslandchef.com%2Fproducts%2F30inch-induction-stovetop-ih77bfh) has five boost zones, two flexible zones that join for large pans, nine power levels and a timer.
 
-Empava's [30-inch induction cooktop](https://www.awin1.com/cread.php?awinmid=114924&awinaffid=1956629&clickref=induction-vs-gas-cooktop&ued=https%3A%2F%2Fempava.com%2Fproducts%2F30-inch-electric-stove-induction-cooktop-idc30) is another well-reviewed four-zone option with touch controls.
+Empava's [30-inch induction cooktop](https://www.awin1.com/cread.php?awinmid=114924&awinaffid=1956629&clickref=induction-vs-gas-cooktop&ued=https%3A%2F%2Fempava.com%2Fproducts%2F30-inch-electric-stove-induction-cooktop-idc30) is another strong four-zone option with touch controls.
 
 For more choices, see our guides to the [best gas cooktop](/blog/best-gas-cooktop/) and the [best induction cooktop for the money](/blog/best-induction-cooktop-for-the-money/).
 

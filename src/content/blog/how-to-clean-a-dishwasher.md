@@ -184,7 +184,7 @@ Bleach has a second problem. Samsung's [dishwasher cleaning guidance](https://ww
 
 A purpose-made dishwasher cleaner is stronger than vinegar because it carries several active ingredients at once. Affresh tablets, for example, combine sodium carbonate to cut grease, plus citric acid and sodium bisulfate to attack limescale. That covers both jobs in one cycle.
 
-You drop one in the empty tub and run a hot cycle, so there is nothing to measure or balance. A six-tablet box works out to six months of monthly cleaning. [Affresh dishwasher cleaner tablets](https://www.amazon.com/Affresh-dishwasher-cleaner-tablets/dp/B002R0DXQE/?tag=kitchenpot-20) are the version appliance brands name most often. A pattern in owner reviews is that they help most with odor and hard water buildup. They do less for visible food debris, which is the filter's job. You can read [what buyers report](https://www.amazon.com/Affresh-dishwasher-cleaner-tablets/product-reviews/B002R0DXQE/?tag=kitchenpot-20) and decide for yourself.
+You drop one in the empty tub and run a hot cycle, so there is nothing to measure or balance. A six-tablet box works out to six months of monthly cleaning. [Affresh dishwasher cleaner tablets](https://www.amazon.com/Affresh-dishwasher-cleaner-tablets/dp/B002R0DXQE/?tag=kitchenpot-20) are the version appliance brands name most often. They help most with odor and hard water buildup. They do less for visible food debris, which is the filter's job.
 
 If your water is soft and your filter is clean, vinegar is enough. If you have hard water, a tablet does more per cycle.
 

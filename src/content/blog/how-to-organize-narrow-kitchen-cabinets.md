@@ -84,7 +84,7 @@ A 12-inch cabinet is wide enough for a proper pull-out shelf but still too narro
 
 Most 12-inch openings take a 9-inch-wide pull-out that screws into the cabinet floor. A chrome-plated steel basket with a raised rail is the sturdiest type. Use it for cans, jars, snacks or cleaning supplies. Match the depth to your cabinet: 17-inch pull-outs suit shallow units, while 21-inch versions use the full depth of a standard base cabinet.
 
-For baking sheets and cutting boards, the [LYNK Professional Slide Out Cookie Sheet and Cutting Board Organizer](https://www.amazon.com/Lynk-Professional-Bakeware-Organizer-9-6h-inch/dp/B017Y7BLLS/?tag=kitchenpot-20) is 10 inches wide and 21 inches deep. It slides out on rails with vertical dividers, so you lift a tray straight up instead of wrestling it from a pile. More than 3,000 buyers rate it 4.7 stars, and many say it fits a 12-inch cabinet.
+For baking sheets and cutting boards, the [LYNK Professional Slide Out Cookie Sheet and Cutting Board Organizer](https://www.amazon.com/Lynk-Professional-Bakeware-Organizer-9-6h-inch/dp/B017Y7BLLS/?tag=kitchenpot-20) is 10 inches wide and 21 inches deep. It slides out on rails with vertical dividers, so you lift a tray straight up instead of wrestling it from a pile. It fits a 12-inch cabinet.
 
 Other good uses for a 12-inch cabinet:
 

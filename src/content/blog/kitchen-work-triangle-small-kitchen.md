@@ -167,7 +167,7 @@ This cuts more steps than any layout change. [Store pots and pans in a small kit
 
 The sink is the busiest point of the triangle. Dish racks often swallow the counter beside it. An over-the-sink rack moves drying space above the sink and frees the counter for prep.
 
-The [Ohuhu Over-the-Sink Dish Drying Rack](https://www.amazon.com/Ohuhu-Kitchen-Organizer-Utensils-Stainless/dp/B0836VYDRB/?tag=kitchenpot-20) is a two-tier stainless steel rack that stands over the sink, with drying space for plates, bowls, cups and utensils. It's rated 4.7 stars by more than 6,000 buyers. Measure your sink width before ordering so the legs fit around it. [Dish drying rack ideas](/blog/dish-drying-rack-ideas-for-small-kitchens/) covers roll-up and in-sink options too.
+The [Ohuhu Over-the-Sink Dish Drying Rack](https://www.amazon.com/Ohuhu-Kitchen-Organizer-Utensils-Stainless/dp/B0836VYDRB/?tag=kitchenpot-20) is a two-tier stainless steel rack that stands over the sink, with drying space for plates, bowls, cups and utensils. Measure your sink width before ordering so the legs fit around it. [Dish drying rack ideas](/blog/dish-drying-rack-ideas-for-small-kitchens/) covers roll-up and in-sink options too.
 
 ### Clear the Path
 

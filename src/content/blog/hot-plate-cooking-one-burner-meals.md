@@ -49,7 +49,7 @@ There are three main types of single-burner hot plates.
 | Induction | Very fast, precise | Magnetic pans only | Speed and control |
 | Infrared/ceramic | Medium, glows red | All flat pans | Looks clean, easy to wipe |
 
-For most people, a 1,500-watt cast iron hot plate is a reliable, affordable start. The [CUSIMAX 1500W Single Burner Hot Plate](https://www.amazon.com/CUSIMAX-Electric-Adjustable-Temperature-Stainless/dp/B07D71TD67/?tag=kitchenpot-20) is a good example. It has a cast iron plate, an adjustable temperature knob and non-slip feet, and works with any flat cookware. It's an Amazon's Choice pick, rated 4.3 stars by more than 7,300 buyers.
+For most people, a 1,500-watt cast iron hot plate is a reliable, affordable start. The [CUSIMAX 1500W Single Burner Hot Plate](https://www.amazon.com/CUSIMAX-Electric-Adjustable-Temperature-Stainless/dp/B07D71TD67/?tag=kitchenpot-20) is a good example. It has a cast iron plate, an adjustable temperature knob and non-slip feet, and works with any flat cookware. It's a proven, practical burner.
 
 If you want faster heating and more control, look at induction. It boils water quicker than most electric stoves and turns down instantly, but your pans must be magnetic. Our [NuWave induction cooktop review](/blog/nuwave-induction-cooktop-review/) and guide to the [best induction cooktops for the money](/blog/best-induction-cooktop-for-the-money/) cover the options, and [how to use an induction cooktop](/blog/how-to-use-an-induction-cooktop/) explains the learning curve.
 

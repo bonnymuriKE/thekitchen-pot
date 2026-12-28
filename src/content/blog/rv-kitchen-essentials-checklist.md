@@ -148,7 +148,7 @@ Campground water varies a lot. Some tastes of chlorine, some of sulfur, and some
 - [ ] Inline drinking water filter
 - [ ] Refillable water jugs for dry camping
 
-The [Camco TastePURE RV Water Filter](https://www.amazon.com/Camco-TastePURE-Flexible-Protector-40043/dp/B0006IX87S/?tag=kitchenpot-20) is the one most RVers start with. It screws onto the hose, reduces chlorine taste, odor and sediment, and is made in the USA. It's rated 4.7 stars by more than 40,000 buyers and is one of the best-selling RV filters on Amazon. Replace it every three months or so during regular use, or sooner if the flow drops.
+The [Camco TastePURE RV Water Filter](https://www.amazon.com/Camco-TastePURE-Flexible-Protector-40043/dp/B0006IX87S/?tag=kitchenpot-20) is the one most RVers start with. It screws onto the hose, reduces chlorine taste, odor and sediment, and is made in the USA. It's a proven RV water filter. Replace it every three months or so during regular use, or sooner if the flow drops.
 
 If you also want filtered water at home, [the best water filter pitchers](/blog/best-water-filter-pitcher/) compare easy countertop options.
 

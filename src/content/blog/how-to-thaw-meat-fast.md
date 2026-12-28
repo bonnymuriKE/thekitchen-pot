@@ -99,7 +99,7 @@ Avoid cooking a large roast or whole chicken from frozen in a slow cooker. It ta
 
 A defrosting tray is a thick, flat plate made of highly conductive aluminum. It pulls heat from the room into frozen food faster than a regular plate or cutting board, so thin cuts thaw noticeably quicker.
 
-The [Cuisinart Defrosting Tray](https://www.amazon.com/Cuisinart-CDT-010-Defrosting-Tray-Black/dp/B08JNDW4DV/?tag=kitchenpot-20) is the most popular option. It uses no electricity or water, has a nonstick surface that's easy to wipe clean, and is large enough for two steaks or a few chicken breasts. Amazon marks it as an Overall Pick, with a 4.4-star rating from thousands of buyers and very strong monthly sales.
+The [Cuisinart Defrosting Tray](https://www.amazon.com/Cuisinart-CDT-010-Defrosting-Tray-Black/dp/B08JNDW4DV/?tag=kitchenpot-20) is the most popular option. It uses no electricity or water, has a nonstick surface that's easy to wipe clean, and is large enough for two steaks or a few chicken breasts. It's the one we'd buy.
 
 Use it the safe way: lay thin, individually frozen cuts like steaks, chops, chicken breasts, burger patties or fish fillets on the tray, and cook them within two hours. For extra safety, set the tray inside the fridge. It still speeds up thawing there, just more gently. Thicker cuts and roasts should go in cold water instead.
 

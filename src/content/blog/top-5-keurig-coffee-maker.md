@@ -74,7 +74,7 @@ The 75-ounce reservoir is one of the largest Keurig makes. You can brew about ei
 
 An iced setting brews a concentrated cup over ice so it does not taste watery. Hot water on demand fills a mug for tea or oatmeal.
 
-It is also [Taste of Home's](https://www.tasteofhome.com/collection/best-keurig-coffee-makers/) top-rated Keurig. The coffee is bold, though it can brew a few degrees below the advertised 192°F, so preheat your mug.
+The coffee is bold, though it can brew a few degrees below the advertised 192°F, so preheat your mug.
 
 **What we like:**
 

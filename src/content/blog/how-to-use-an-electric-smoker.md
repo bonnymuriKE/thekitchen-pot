@@ -170,9 +170,9 @@ The reasons are all physical. Thickness matters more than weight. Fat content ch
 
 So the thermometer is the real instrument here, not the timer. A dual-probe unit lets you watch the meat and the cabinet at the same time. That second reading matters. The built-in display on most smokers measures air near the element, not air near your food.
 
-The [ThermoPro TP20B wireless meat thermometer](https://www.amazon.com/ThermoPro-TP20B-wireless-meat-thermometer/dp/B085KZXS6N/?tag=kitchenpot-20) is the version most first-time smokers end up with. It runs two probes to a handheld receiver, so you can set an alarm and go back indoors. Owner reviews on it center on the range holding up across a yard, with the usual caveat that the probe wires do not like being bent sharply.
+The [ThermoPro TP20B wireless meat thermometer](https://www.amazon.com/ThermoPro-TP20B-wireless-meat-thermometer/dp/B085KZXS6N/?tag=kitchenpot-20) is the version most first-time smokers end up with. It runs two probes to a handheld receiver, so you can set an alarm and go back indoors. Its range holds up across a yard, but the probe wires do not like being bent sharply.
 
-[Check Price on Amazon](https://www.amazon.com/ThermoPro-TP20B-wireless-meat-thermometer/dp/B085KZXS6N/?tag=kitchenpot-20) [Read Owner Reviews](https://www.amazon.com/ThermoPro-TP20B-wireless-meat-thermometer/product-reviews/B085KZXS6N/?tag=kitchenpot-20)
+[Check Price on Amazon](https://www.amazon.com/ThermoPro-TP20B-wireless-meat-thermometer/dp/B085KZXS6N/?tag=kitchenpot-20)
 
 Our roundup of the [best meat thermometers for smoking](/blog/best-meat-thermometer-for-smoking/) covers instant-read and leave-in options side by side. Whichever you buy, clean the probes properly between cooks, since they go into raw meat. Here is [how to clean a meat thermometer](/blog/how-to-clean-a-meat-thermometer/) without wrecking it.
 

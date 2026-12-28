@@ -131,7 +131,7 @@ Cleaning removes most of the larvae, but some will be tucked into cracks you mis
 
 Pheromone traps use a scent that attracts male moths to a sticky surface. With fewer males, females can't lay fertile eggs, and the cycle breaks. The traps also act as an early warning system, so you know whether the problem is truly gone.
 
-The [Dr. Killigan's Pantry Moth Traps](https://www.amazon.com/Dr-Killigans-Pheromone-Attractant-Insecticides/dp/B00U1SMPBS/?tag=kitchenpot-20) are the ones most households reach for. Each pack has six folding sticky traps with a built-in pheromone lure that targets Indian meal moths, flour moths and other food moths. They're non-toxic, odorless and contain no insecticide, so they're fine to use in food cupboards. The traps fold into a small triangle that sits on a shelf or hangs from a hook. They hold a 4.5-star average from more than 37,000 ratings, with thousands bought every month.
+The [Dr. Killigan's Pantry Moth Traps](https://www.amazon.com/Dr-Killigans-Pheromone-Attractant-Insecticides/dp/B00U1SMPBS/?tag=kitchenpot-20) are the ones most households reach for. Each pack has six folding sticky traps with a built-in pheromone lure that targets Indian meal moths, flour moths and other food moths. They're non-toxic, odorless and contain no insecticide, so they're fine to use in food cupboards. The traps fold into a small triangle that sits on a shelf or hangs from a hook.
 
 Place one trap in each affected cupboard or every 10 to 15 feet in a larger pantry. Replace them every three months, or sooner if they fill up.
 

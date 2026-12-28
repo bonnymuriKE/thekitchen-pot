@@ -140,7 +140,7 @@ Whether pricier cookware pays off is covered in [is expensive cookware actually 
 
 ## A Stainless Steel Pan Worth Owning
 
-If you're adding one stainless steel pan to your kitchen, a 10-inch skillet is the most versatile size. The [All-Clad D3 Stainless Steel 10-Inch Fry Pan with Lid](https://www.amazon.com/All-Clad-Dishwasher-Stainless-Cookware-Silver/dp/B00FUF5OIS/?tag=kitchenpot-20) is a long-standing favorite with home cooks and chefs. It's made in the USA with three bonded layers, stainless steel around an aluminum core, so it heats evenly with no hot spots. It's oven and broiler safe to 600°F, works on induction, and comes with a lid for simmering and finishing dishes. It has a 4.6-star average from more than 8,000 ratings, and thousands are bought every month, so it's a pan people keep rather than send back.
+If you're adding one stainless steel pan to your kitchen, a 10-inch skillet is the most versatile size. The [All-Clad D3 Stainless Steel 10-Inch Fry Pan with Lid](https://www.amazon.com/All-Clad-Dishwasher-Stainless-Cookware-Silver/dp/B00FUF5OIS/?tag=kitchenpot-20) is a long-standing favorite with home cooks and chefs. It's made in the USA with three bonded layers, stainless steel around an aluminum core, so it heats evenly with no hot spots. It's oven and broiler safe to 600°F, works on induction, and comes with a lid for simmering and finishing dishes. It's a pan people keep rather than send back.
 
 It's the kind of pan you buy once. With basic care, it'll still be searing steaks in 20 years. The [All-Clad D3 cookware set review](/blog/all-clad-d3-cookware-set-review/) covers the full D3 line if you want more pieces.
 
@@ -148,7 +148,7 @@ It's the kind of pan you buy once. With basic care, it'll still be searing steak
 
 For the nonstick side of your kitchen, the [All-Clad HA1 Nonstick 2-Piece Fry Pan Set](https://www.amazon.com/All-Clad-E785S264-Anodized-Nonstick-Dishwasher/dp/B0170TFNXM/?tag=kitchenpot-20) is the easiest recommendation. You get an 8-inch pan for one or two eggs and a 10-inch pan for omelets, pancakes and fish. The bodies are heavy-gauge hard-anodized aluminum, which heats quickly and resists warping, and a stainless steel base plate lets them work on induction.
 
-The coating is a multi-layer PFOA-free PTFE that releases food easily, and the pans are oven safe to 500°F. Stainless steel handles are riveted on, so they won't loosen. It holds a 4.5-star average from more than 14,000 ratings, with several thousand bought each month, which makes it one of the most popular nonstick sets on Amazon.
+The coating is a multi-layer PFOA-free PTFE that releases food easily, and the pans are oven safe to 500°F. Stainless steel handles are riveted on, so they won't loosen. It's one of the most popular nonstick sets you can buy.
 
 Two pans in different sizes is a smart way to buy nonstick. Keep the small one for eggs only and it'll stay slick far longer. If you want to compare more options, the [best nonstick pans](/blog/best-nonstick-pans-with-buying-guide/) cover a range of budgets.
 

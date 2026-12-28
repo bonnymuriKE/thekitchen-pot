@@ -102,7 +102,7 @@ A few tools turn a microwave into a real cooking setup.
 - **A small cutting board, a sharp knife and a can opener.**
 - **An electric kettle, if allowed.** Boils water for tea, instant noodles and couscous faster than a microwave.
 
-The [Fasta Pasta Microwave Pasta Cooker](https://www.amazon.com/Microwave-Pasta-Cooker-Original-Sticking/dp/B000YT2XOI/?tag=kitchenpot-20) is a long rectangular container with a built-in strainer lid. You measure dry pasta through the holes in the lid, add water to the line, microwave and drain. It's rated 4.5 stars by more than 14,000 buyers, and Amazon notes that customers usually keep it. It also works for spaghetti, which doesn't fit in a round bowl.
+The [Fasta Pasta Microwave Pasta Cooker](https://www.amazon.com/Microwave-Pasta-Cooker-Original-Sticking/dp/B000YT2XOI/?tag=kitchenpot-20) is a long rectangular container with a built-in strainer lid. You measure dry pasta through the holes in the lid, add water to the line, microwave and drain. It also works for spaghetti, which doesn't fit in a round bowl.
 
 Before you use any container, check [what can't go in the microwave](/blog/what-cant-go-in-the-microwave/). Metal, some plastics and takeout containers with metal handles cause problems.
 

@@ -70,7 +70,7 @@ Notice what is missing. There is no cheap fix and no clever kitchen trick. Sandp
 
 A diamond bench stone is the most controllable method at home. It is also the slowest, which is a feature rather than a flaw. Slow means you can stop before you have taken off too much.
 
-A double-sided plate such as the [SHARPAL 162N diamond stone](https://www.amazon.com/SHARPAL-162N-diamond-stone/dp/B07GRWN1PV/?tag=kitchenpot-20) gives you a coarse 325-grit side and an extra-fine 1200-grit side. Owner reviews for this style of plate point to the same two strengths: it stays flat, and it cuts without needing to be soaked like a water stone. Coarse grit is for reshaping. Fine grit is for the edge you actually cut with.
+A double-sided plate such as the [SHARPAL 162N diamond stone](https://www.amazon.com/SHARPAL-162N-diamond-stone/dp/B07GRWN1PV/?tag=kitchenpot-20) gives you a coarse 325-grit side and an extra-fine 1200-grit side. This style of plate has two strengths: it stays flat, and it cuts without needing to be soaked like a water stone. Coarse grit is for reshaping. Fine grit is for the edge you actually cut with.
 
 Here is the sequence.
 

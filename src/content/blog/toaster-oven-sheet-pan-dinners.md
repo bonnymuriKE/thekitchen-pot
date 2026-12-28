@@ -58,7 +58,7 @@ The pan matters more in a toaster oven than in a big oven.
 
 ### Line the Pan
 
-Lining the pan makes cleanup almost instant. Pre-cut parchment sheets save cutting a roll every time. A pack of [Katbite 9x13-Inch Parchment Paper Sheets](https://www.amazon.com/Katbite-Unbleached-Parchment-Cookies-Grilling/dp/B0GDF59S9R/?tag=kitchenpot-20) fits a quarter sheet pan exactly. For a smaller toaster oven pan, trim a sheet to size. The sheets lie flat instead of curling, and they hold a 4.8-star rating from more than 14,000 buyers.
+Lining the pan makes cleanup almost instant. Pre-cut parchment sheets save cutting a roll every time. A pack of [Katbite 9x13-Inch Parchment Paper Sheets](https://www.amazon.com/Katbite-Unbleached-Parchment-Cookies-Grilling/dp/B0GDF59S9R/?tag=kitchenpot-20) fits a quarter sheet pan exactly. For a smaller toaster oven pan, trim a sheet to size. The sheets lie flat instead of curling.
 
 Make sure no parchment hangs over the edge of the pan. In a toaster oven, the heating elements are close, and loose paper can scorch.
 

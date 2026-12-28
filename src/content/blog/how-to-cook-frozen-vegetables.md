@@ -72,7 +72,7 @@ Roasting gives frozen vegetables the best flavor and texture, with crisp, browne
 4. **Roast for 10 minutes,** then season with salt, pepper and spices.
 5. **Flip and roast another 10 to 20 minutes,** until browned at the edges.
 
-A large, heavy baking sheet makes a big difference, since thin pans warp and crowding is the main cause of soggy results. The [Nordic Ware Naturals Half Sheet](https://www.amazon.com/Nordic-Ware-Naturals-half-sheet/dp/B0049C2S32/?tag=kitchenpot-20) is made from thick, uncoated aluminum that heats evenly and won't warp at high heat. It's big enough to spread a full bag of vegetables in one layer, and it's one of the best-selling baking sheets on Amazon. If you're cooking for a family, use two pans.
+A large, heavy baking sheet makes a big difference, since thin pans warp and crowding is the main cause of soggy results. The [Nordic Ware Naturals Half Sheet](https://www.amazon.com/Nordic-Ware-Naturals-half-sheet/dp/B0049C2S32/?tag=kitchenpot-20) is made from thick, uncoated aluminum that heats evenly and won't warp at high heat. It's big enough to spread a full bag of vegetables in one layer. If you're cooking for a family, use two pans.
 
 ### Roasting Times
 

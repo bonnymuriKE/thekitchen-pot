@@ -74,7 +74,7 @@ Most pans fall into the first two groups and take less than an hour of work, plu
 - A high-smoke-point oil for seasoning
 - Oven mitts
 
-For the seasoning step, a thin, even coat of oil matters more than the type. A spray makes that easy. The [Lodge Cast Iron Seasoning Spray](https://www.amazon.com/Lodge-SPRAY-Seasoning-8-Ounce-Yellow/dp/B00J9QVVG8/?tag=kitchenpot-20) is 100% canola oil with no propellants or additives. It mists a fine layer over the whole pan, handles and underside included, so you don't end up with sticky pools of oil. Lodge makes most of the cast iron sold in the US, and this spray is the one it uses at the factory to finish its own pans. It has a 4.7-star average from more than 9,500 ratings, and over a thousand are bought each month.
+For the seasoning step, a thin, even coat of oil matters more than the type. A spray makes that easy. The [Lodge Cast Iron Seasoning Spray](https://www.amazon.com/Lodge-SPRAY-Seasoning-8-Ounce-Yellow/dp/B00J9QVVG8/?tag=kitchenpot-20) is 100% canola oil with no propellants or additives. It mists a fine layer over the whole pan, handles and underside included, so you don't end up with sticky pools of oil. Lodge makes most of the cast iron sold in the US, and this spray is the one it uses at the factory to finish its own pans.
 
 ## How to Remove Light Rust
 

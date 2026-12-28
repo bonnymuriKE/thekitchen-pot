@@ -76,7 +76,7 @@ Keep an eye on it and keep smoke in mind; burning off a very dirty grill produce
 
 Turn the heat off. While the grates are still warm (not scorching), brush them firmly. Warm residue lifts far more easily than cold.
 
-The [Cuisinart CCB-5014 Stainless Steel Grill Cleaning Brush and Scraper](https://www.amazon.com/Cuisinart-CCB-5014-Stainless-Steel-Cleaning/dp/B00B58A3OO/?tag=kitchenpot-20) is the one we'd use on a balcony grill. Its stainless bristles are set at opposite angles, so it cleans in fewer strokes, and the built-in scraper handles stuck-on bits without a second tool. The 16.5-inch handle keeps your hands away from the heat, and it goes in the dishwasher afterward, so it's never sitting greasy on the balcony. It's rated 4.4 stars by more than 12,000 buyers. As with any wire brush, check the bristles before each use and replace the brush when they start to loosen, so no stray wire ends up on the grate.
+The [Cuisinart CCB-5014 Stainless Steel Grill Cleaning Brush and Scraper](https://www.amazon.com/Cuisinart-CCB-5014-Stainless-Steel-Cleaning/dp/B00B58A3OO/?tag=kitchenpot-20) is the one we'd use on a balcony grill. Its stainless bristles are set at opposite angles, so it cleans in fewer strokes, and the built-in scraper handles stuck-on bits without a second tool. The 16.5-inch handle keeps your hands away from the heat, and it goes in the dishwasher afterward, so it's never sitting greasy on the balcony. As with any wire brush, check the bristles before each use and replace the brush when they start to loosen, so no stray wire ends up on the grate.
 
 Brush in the direction of the bars, then wipe the grates with a folded, lightly oiled paper towel held in tongs to pick up loose bits.
 

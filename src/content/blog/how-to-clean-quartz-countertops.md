@@ -70,7 +70,7 @@ So while quartz needs less care than natural stone, it does need the right care.
 4. **Rinse** with a clean, damp cloth to remove soap residue.
 5. **Dry** with a microfiber cloth to prevent streaks.
 
-That's all most quartz needs. If you prefer a ready-to-use spray, pick one made for quartz. [Weiman Quartz Countertop Cleaner and Polish](https://www.amazon.com/Weiman-Quartz-Countertop-Cleaner-Polish/dp/B08GV3QL1P/?tag=kitchenpot-20) is pH-balanced for engineered stone, cleans and adds shine in one step, and is safe on food-prep surfaces. It comes as a two-pack with a 4.7-star rating from about 2,000 buyers, so one order lasts a long time.
+That's all most quartz needs. If you prefer a ready-to-use spray, pick one made for quartz. [Weiman Quartz Countertop Cleaner and Polish](https://www.amazon.com/Weiman-Quartz-Countertop-Cleaner-Polish/dp/B08GV3QL1P/?tag=kitchenpot-20) is pH-balanced for engineered stone, cleans and adds shine in one step, and is safe on food-prep surfaces. It comes as a two-pack, so one order lasts a long time.
 
 ## How to Disinfect Quartz
 

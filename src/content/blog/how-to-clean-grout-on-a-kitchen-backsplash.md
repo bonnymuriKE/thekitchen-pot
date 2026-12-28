@@ -57,7 +57,7 @@ That's why the first step in cleaning backsplash grout is always degreasing. Scr
 - Grout sealer (optional but recommended)
 - Rubber gloves
 
-The right brush makes the biggest difference. The [OXO Good Grips Grout Brush](https://www.amazon.com/OXO-Good-Grips-Grout-Brush/dp/B00004OCLR/?tag=kitchenpot-20) is the one we reach for. Its narrow head of stiff, angled bristles fits into grout lines, and the non-slip handle lets you push hard without your hand cramping. It holds a 4.6-star rating from more than 5,000 buyers, and it's useful for the edges of the sink and faucet base too.
+The right brush makes the biggest difference. The [OXO Good Grips Grout Brush](https://www.amazon.com/OXO-Good-Grips-Grout-Brush/dp/B00004OCLR/?tag=kitchenpot-20) is the one we reach for. Its narrow head of stiff, angled bristles fits into grout lines, and the non-slip handle lets you push hard without your hand cramping. It's useful for the edges of the sink and faucet base too.
 
 Don't use a wire brush. It scratches tile glaze and wears away grout.
 

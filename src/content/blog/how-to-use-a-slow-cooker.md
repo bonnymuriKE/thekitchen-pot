@@ -124,7 +124,7 @@ If the power goes out while you're away, throw the food out, since you can't kno
 
 ## Easy Cleanup
 
-Cleaning a crusted slow cooker insert can be a chore. Liners make it simple. [Reynolds Kitchens Slow Cooker Liners](https://www.amazon.com/Reynolds-Kitchens-Slow-Cooker-Liners/dp/B00IE76Q7M/?tag=kitchenpot-20) fit 3- to 8-quart round and oval cookers. You open one inside the pot, add the food and cook as normal. When you're done, lift the liner out and throw it away. They're BPA-free, heat-resistant and among the most-bought kitchen items on Amazon, with over 60,000 ratings at 4.8 stars.
+Cleaning a crusted slow cooker insert can be a chore. Liners make it simple. [Reynolds Kitchens Slow Cooker Liners](https://www.amazon.com/Reynolds-Kitchens-Slow-Cooker-Liners/dp/B00IE76Q7M/?tag=kitchenpot-20) fit 3- to 8-quart round and oval cookers. You open one inside the pot, add the food and cook as normal. When you're done, lift the liner out and throw it away. They're BPA-free and heat-resistant.
 
 Without a liner, let the insert cool completely before washing. Soak stuck-on food in warm, soapy water for an hour. For tough residue, fill the cooker with water, add a few tablespoons of baking soda and run it on low for a couple of hours. Never put a hot insert into cold water, as the stoneware can crack.
 

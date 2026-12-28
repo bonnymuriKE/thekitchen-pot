@@ -55,7 +55,7 @@ A few steps make every method work better:
 3. **Decide whether to slice.** Thick steaks reheat best whole. Thin steaks and strips do better sliced and warmed quickly.
 4. **Have a thermometer ready.** It's the only reliable way to avoid overcooking.
 
-An instant-read thermometer takes the guesswork out of reheating, just as it does when you first cook the steak. The [TempPro TP19H Instant Read Meat Thermometer](https://www.amazon.com/ThermoPro-Thermometer-Grilling-Waterproof-Ambidextrous/dp/B07XXSYLL8/?tag=kitchenpot-20), sold for years as the ThermoPro TP19H, reads in about a second. Its large backlit display rotates automatically, so it's easy to read from either hand. It wakes when you pick it up and sleeps when you set it down, it's waterproof for easy cleaning, and the probe folds away. It's the best-selling grill thermometer on Amazon, with a 4.7-star average from tens of thousands of ratings and tens of thousands bought every month.
+An instant-read thermometer takes the guesswork out of reheating, just as it does when you first cook the steak. The [TempPro TP19H Instant Read Meat Thermometer](https://www.amazon.com/ThermoPro-Thermometer-Grilling-Waterproof-Ambidextrous/dp/B07XXSYLL8/?tag=kitchenpot-20), sold for years as the ThermoPro TP19H, reads in about a second. Its large backlit display rotates automatically, so it's easy to read from either hand. It wakes when you pick it up and sleeps when you set it down, it's waterproof for easy cleaning, and the probe folds away. It's the grill thermometer we'd recommend to most cooks.
 
 ## Reheating Temperatures to Aim For
 

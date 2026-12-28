@@ -54,7 +54,7 @@ Cooking sprays are the worst offenders. Many contain lecithin and other additive
 - A sink or large bowl for soaking
 - An oven
 
-A powerful degreasing dish soap makes a real difference here. [Dawn Platinum Powerwash Dish Spray](https://www.amazon.com/Dawn-Platinum-Powerwash-Spray-Fresh/dp/B01HJM6AY6/?tag=kitchenpot-20) is made to break down grease on contact, which is exactly what sticky silicone needs. Spray it straight onto the pan, let it sit for a few minutes, then scrub and rinse. It's the best-selling dish soap on Amazon, with well over 100,000 ratings at 4.8 stars.
+A powerful degreasing dish soap makes a real difference here. [Dawn Platinum Powerwash Dish Spray](https://www.amazon.com/Dawn-Platinum-Powerwash-Spray-Fresh/dp/B01HJM6AY6/?tag=kitchenpot-20) is made to break down grease on contact, which is exactly what sticky silicone needs. Spray it straight onto the pan, let it sit for a few minutes, then scrub and rinse. It's a gentle, effective dish soap.
 
 ## Method 1: The Oven Trick (Best for Heavy Stickiness)
 

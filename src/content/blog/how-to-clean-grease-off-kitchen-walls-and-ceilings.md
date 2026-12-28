@@ -65,7 +65,7 @@ You'll know it's time to clean when:
 - Old towels or drop cloths to protect counters and floors
 - Rubber gloves
 
-A spray dish soap makes this job much faster, because you can spray it straight onto the wall and wipe. [Dawn Platinum Powerwash Dish Spray](https://www.amazon.com/Dawn-Platinum-Powerwash-Spray-Refills/dp/B07YD3KQ5S/?tag=kitchenpot-20) cuts through cooking grease quickly and rinses off easily. The bundle includes the sprayer and three refills, which is enough for a whole kitchen, and it's rated 4.8 stars by more than 27,000 buyers.
+A spray dish soap makes this job much faster, because you can spray it straight onto the wall and wipe. [Dawn Platinum Powerwash Dish Spray](https://www.amazon.com/Dawn-Platinum-Powerwash-Spray-Refills/dp/B07YD3KQ5S/?tag=kitchenpot-20) cuts through cooking grease quickly and rinses off easily. The bundle includes the sprayer and three refills, which is enough for a whole kitchen.
 
 ## Step 1: Check Your Paint Finish
 

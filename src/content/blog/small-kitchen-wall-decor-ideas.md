@@ -81,7 +81,7 @@ Glass jars of pasta, rice and beans look great and are practical. These [open sh
 
 Plants make a kitchen feel fresh, but counter space is precious. Wall planters solve that by putting greenery at eye level.
 
-The [Umbra Trigg Hanging Planter Set](https://www.amazon.com/Umbra-Hanging-Planter-Displaying-Accessories/dp/B07TM18PNS/?tag=kitchenpot-20) is a good choice for a small kitchen. Each geometric wire frame holds a small ceramic pot that fits succulents, air plants, small herbs or faux plants, and the set comes with mounting hardware. They look sculptural on their own, even before you add plants, and the Trigg range holds a 4.6-star rating from more than 20,000 buyers.
+The [Umbra Trigg Hanging Planter Set](https://www.amazon.com/Umbra-Hanging-Planter-Displaying-Accessories/dp/B07TM18PNS/?tag=kitchenpot-20) is a good choice for a small kitchen. Each geometric wire frame holds a small ceramic pot that fits succulents, air plants, small herbs or faux plants, and the set comes with mounting hardware. They look sculptural on their own, even before you add plants.
 
 **Easy kitchen plants for walls:**
 

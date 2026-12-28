@@ -69,7 +69,7 @@ Keep it all in a tote or a small crate so you can grab it and go every time. [Sm
 
 You don't know who used the grill before you, or what they cooked. Some people find that off-putting, especially vegetarians or anyone avoiding certain foods. A reusable grill mat gives you a clean, nonstick surface of your own.
 
-The [Grillaholics Grill Mats, Set of 2](https://www.amazon.com/Grillaholics-Grill-Mat-Set-Lifetime/dp/B00KUJCH66/?tag=kitchenpot-20) are the ones we'd pack. Each mat lies flat on the grates and stops food from touching them, while still letting heat and grill marks through. They're PTFE-coated, wash in the dishwasher and roll up into a tote. They're rated about 4.4 stars by more than 13,000 buyers. Keep them under 500°F and away from direct flames, which means cooking on medium heat rather than blasting the grill on high.
+The [Grillaholics Grill Mats, Set of 2](https://www.amazon.com/Grillaholics-Grill-Mat-Set-Lifetime/dp/B00KUJCH66/?tag=kitchenpot-20) are the ones we'd pack. Each mat lies flat on the grates and stops food from touching them, while still letting heat and grill marks through. They're PTFE-coated, wash in the dishwasher and roll up into a tote. Keep them under 500°F and away from direct flames, which means cooking on medium heat rather than blasting the grill on high.
 
 Mats are especially good for fish, vegetables, shrimp and anything that tends to stick or fall through the grates.
 

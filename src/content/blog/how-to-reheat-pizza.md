@@ -107,7 +107,7 @@ It is a texture choice, not an upgrade. Try it once on a slice you were going to
 
 > **Watch your stovetop.** A heavy cast iron pan dragged across glass will scratch it. Lift, never slide. Our guide on [protecting a glass-top stove from cast iron](/blog/how-to-protect-glass-top-stove-from-cast-iron/) covers the rest.
 
-**Get a skillet that earns its place:** the [Lodge 10.25-inch cast iron skillet](https://www.amazon.com/Lodge-Pre-Seasoned-Cast-Iron-Skillet-10-25-Inches/dp/B00006JSUA/?tag=kitchenpot-20) fits two slices and costs less than most weeknight takeout orders. Owner reviews most often praise the heat retention and flag the weight, which is the honest trade with cast iron.
+**Get a skillet that earns its place:** the [Lodge 10.25-inch cast iron skillet](https://www.amazon.com/Lodge-Pre-Seasoned-Cast-Iron-Skillet-10-25-Inches/dp/B00006JSUA/?tag=kitchenpot-20) fits two slices and costs less than most weeknight takeout orders. It holds heat beautifully, and it's heavy, which is the honest trade with cast iron.
 
 [Check Price on Amazon](https://www.amazon.com/Lodge-Pre-Seasoned-Cast-Iron-Skillet-10-25-Inches/dp/B00006JSUA/?tag=kitchenpot-20) [Check Price at Lancaster Cast Iron](https://www.awin1.com/cread.php?awinmid=95395&awinaffid=1956629&clickref=how-to-reheat-pizza&ued=https%3A%2F%2Flancastercastiron.com%2Fproducts%2Flancaster-cast-iron-skillet)
 

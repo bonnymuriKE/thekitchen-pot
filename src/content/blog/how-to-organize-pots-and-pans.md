@@ -75,7 +75,7 @@ A standard base cabinet is about two feet deep, and the back foot of it is effec
 
 The fix is a sliding tray that rides on drawer runners inside the existing cabinet. Pull it and the back comes to the front. Expandable models like this [pull-out cabinet organizer](https://www.amazon.com/pull-out-cabinet-organizer/dp/B0CDPTB6F5/?tag=kitchenpot-20) adjust to fit different cabinet widths, which matters because cabinet openings vary more than you would expect.
 
-Two things to check before you buy. Measure the opening, not the cabinet, because the frame and hinges eat an inch or more on each side. Then check the mounting method. Most screw into the cabinet floor, and a few use adhesive pads instead, which is the version renters want. Owner reviews for adhesive models tend to split on whether the pads hold heavy loads over time, so keep cast iron out of those.
+Two things to check before you buy. Measure the opening, not the cabinet, because the frame and hinges eat an inch or more on each side. Then check the mounting method. Most screw into the cabinet floor, and a few use adhesive pads instead, which is the version renters want. Adhesive models don't always hold heavy loads over time, so keep cast iron out of those.
 
 Pull-outs pay off most under the sink and in corner cabinets. For the rest of the room, the ideas in our [small kitchen cabinet organization](/blog/small-kitchen-cabinet-organization-ideas/) guide cover shelf risers, tiered shelves and the awkward cupboard above the fridge.
 
@@ -136,7 +136,7 @@ A turntable is the other good inside-cabinet tool, especially for a corner. Smal
 
 Sometimes the answer is the cookware itself. A nesting set is built so the pieces stack inside each other with handles that fold or come off. In a studio kitchen that can halve the space your cookware needs.
 
-The trade-off is real. Removable handles add a step to every meal, and some cooks find the locking mechanism annoying over time. Owner reviews of detachable-handle sets often mention the handle grip loosening with heavy pots. If that bothers you, our guide to [stackable pots and pans](/blog/7-best-stackable-pots-and-pans/) compares the styles, including sets that simply nest without any handle tricks.
+The trade-off is real. Removable handles add a step to every meal, and some cooks find the locking mechanism annoying over time. The handle grip on detachable-handle sets can loosen with heavy pots. If that bothers you, our guide to [stackable pots and pans](/blog/7-best-stackable-pots-and-pans/) compares the styles, including sets that simply nest without any handle tricks.
 
 If you keep the pans you already own, protect them while they stack. Slide a [felt pan protector](https://www.amazon.com/felt-pan-protector/dp/B0998B1R5B/?tag=kitchenpot-20) between each piece. A folded tea towel or a paper plate does the same job for free.
 

@@ -137,7 +137,7 @@ Aim to keep each leg of the triangle between about 4 and 9 feet, with no island 
 
 You can check the fit in an afternoon with tape and cardboard.
 
-1. **Measure the room** from counter edge to counter edge, not wall to wall. A [laser distance measure](https://www.amazon.com/Bosch-GLM-20-Compact-Measure/dp/B01CG97GR2/?tag=kitchenpot-20) makes this quick and accurate. The Bosch GLM20 reads up to 65 feet with 1/8-inch accuracy, and it's rated 4.7 stars by more than 14,000 buyers.
+1. **Measure the room** from counter edge to counter edge, not wall to wall. A [laser distance measure](https://www.amazon.com/Bosch-GLM-20-Compact-Measure/dp/B01CG97GR2/?tag=kitchenpot-20) makes this quick and accurate. The Bosch GLM20 reads up to 65 feet with 1/8-inch accuracy.
 2. **Mark the island outline** on the floor with painter's tape.
 3. **Add a cardboard top** or stack boxes to counter height if you can, so you feel the bulk.
 4. **Open every appliance door** and walk around the outline.

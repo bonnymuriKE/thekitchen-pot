@@ -117,7 +117,7 @@ Knowing the conversion is handy far beyond baking.
 
 ## Measuring With the Right Spoons
 
-Measuring spoons only work if they're accurate and easy to use. Narrow, round spoons won't fit in spice jars, and spoons on a ring are clumsy to level. A good set solves both problems. The [Spring Chef Stainless Steel Magnetic Measuring Spoons](https://www.amazon.com/Spring-Chef-Magnetic-Measuring-Stainless/dp/B07DJ53GZQ/?tag=kitchenpot-20) are double-ended, with a round end for liquids and a narrow oval end that fits into spice jars. They snap together with magnets so you don't lose the one you need, and they come with a leveler for flour and sugar. They're one of the best-selling measuring spoon sets on Amazon, with thousands bought every month.
+Measuring spoons only work if they're accurate and easy to use. Narrow, round spoons won't fit in spice jars, and spoons on a ring are clumsy to level. A good set solves both problems. The [Spring Chef Stainless Steel Magnetic Measuring Spoons](https://www.amazon.com/Spring-Chef-Magnetic-Measuring-Stainless/dp/B07DJ53GZQ/?tag=kitchenpot-20) are double-ended, with a round end for liquids and a narrow oval end that fits into spice jars. They snap together with magnets so you don't lose the one you need, and they come with a leveler for flour and sugar. They're a proven measuring spoon set.
 
 ## Dry vs Liquid Measuring
 

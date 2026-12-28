@@ -62,7 +62,7 @@ The air fryer is the best tool for this job. It works like a small, powerful con
 4. **Air fry for 3 to 5 minutes,** shaking the basket halfway.
 5. **Check and add a minute** if they need more crunch. Thick steak fries may take 6 to 8 minutes.
 
-If you don't own an air fryer yet, the [Ninja AF101 Air Fryer](https://www.amazon.com/Ninja-AF101-Fryer-Black-gray/dp/B07FDJMC9Q/?tag=kitchenpot-20) is a reliable 4-quart model with a dedicated reheat function, a ceramic-coated basket and dishwasher-safe parts. It holds about two pounds of fries, which is plenty for leftovers, and it has a 4.7-star rating from tens of thousands of buyers. Its compact size also suits a small counter. For more choices, see the [best air fryers under $100](/blog/best-air-fryers-under-100/).
+If you don't own an air fryer yet, the [Ninja AF101 Air Fryer](https://www.amazon.com/Ninja-AF101-Fryer-Black-gray/dp/B07FDJMC9Q/?tag=kitchenpot-20) is a reliable 4-quart model with a dedicated reheat function, a ceramic-coated basket and dishwasher-safe parts. It holds about two pounds of fries, which is plenty for leftovers. Its compact size also suits a small counter. For more choices, see the [best air fryers under $100](/blog/best-air-fryers-under-100/).
 
 The same method works for frozen fries. If you're starting from a bag, [cooking frozen french fries in an air fryer](/blog/how-to-cook-frozen-french-fries-in-an-air-fryer/) covers the times and settings.
 

@@ -92,7 +92,7 @@ Hard water leaves white or chalky crust where water drips and dries, especially 
 4. Remove and scrub the spout and nozzles with a soft toothbrush.
 5. Rinse well with water and dry.
 
-For thick, stubborn scale, a dedicated descaler works faster than vinegar. [CLR Calcium, Lime and Rust Remover](https://www.amazon.com/CLR-Calcium-Lime-Rust-Remover/dp/B0DF8ZKC5N/?tag=kitchenpot-20) is the one we reach for. It dissolves mineral deposits in a couple of minutes, and the spray bottle makes it easy to coat a spout without dripping everywhere. It's rated about 4.5 stars by thousands of buyers and is EPA Safer Choice certified. Spray it on a cloth rather than the faucet, wipe the scaled area, wait no longer than two minutes, then rinse thoroughly. Use it only on chrome and stainless steel, never on colored, coated, brass or natural stone surfaces, and wear gloves.
+For thick, stubborn scale, a dedicated descaler works faster than vinegar. [CLR Calcium, Lime and Rust Remover](https://www.amazon.com/CLR-Calcium-Lime-Rust-Remover/dp/B0DF8ZKC5N/?tag=kitchenpot-20) is the one we reach for. It dissolves mineral deposits in a couple of minutes, and the spray bottle makes it easy to coat a spout without dripping everywhere. It's EPA Safer Choice certified. Spray it on a cloth rather than the faucet, wipe the scaled area, wait no longer than two minutes, then rinse thoroughly. Use it only on chrome and stainless steel, never on colored, coated, brass or natural stone surfaces, and wear gloves.
 
 ## Step 4: Clean the Spray Head Nozzles
 

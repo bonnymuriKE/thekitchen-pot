@@ -117,9 +117,9 @@ Metal needs greasing, flour, parchment or paper liners unless it has a good nons
 
 Muffins are where most people compare silicone and metal, so it's worth looking closely.
 
-**A metal muffin pan** gives taller muffins with golden sides and domed tops. The [USA Pan 12-Well Muffin Pan](https://www.amazon.com/USA-Pan-1200MF-Bakeware-Aluminized/dp/B001IANICS/?tag=kitchenpot-20) is a professional-style aluminized steel pan with a ridged surface that helps air flow and a silicone-based nonstick coating that releases well. It's an Amazon's Choice pick with a 4.8-star rating from more than 5,700 buyers and sells over a thousand units a month.
+**A metal muffin pan** gives taller muffins with golden sides and domed tops. The [USA Pan 12-Well Muffin Pan](https://www.amazon.com/USA-Pan-1200MF-Bakeware-Aluminized/dp/B001IANICS/?tag=kitchenpot-20) is a professional-style aluminized steel pan with a ridged surface that helps air flow and a silicone-based nonstick coating that releases well.
 
-**A silicone muffin pan** gives softer sides and easier release, and it's great for egg bites, mini quiches and frozen treats too. The [CAKETIME 12-Cup Silicone Muffin Pan](https://www.amazon.com/12-Cups-Silicone-Muffin-Pan/dp/B07R9ZKW43/?tag=kitchenpot-20) is the number one best-selling muffin and cupcake pan on Amazon, with thousands sold every month. It's food-grade, dishwasher-safe and flexible enough to pop out each muffin cleanly.
+**A silicone muffin pan** gives softer sides and easier release, and it's great for egg bites, mini quiches and frozen treats too. The [CAKETIME 12-Cup Silicone Muffin Pan](https://www.amazon.com/12-Cups-Silicone-Muffin-Pan/dp/B07R9ZKW43/?tag=kitchenpot-20) is the silicone muffin pan we'd buy. It's food-grade, dishwasher-safe and flexible enough to pop out each muffin cleanly.
 
 | Muffin Result | Metal Pan | Silicone Pan |
 | --- | --- | --- |

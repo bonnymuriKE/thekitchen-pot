@@ -93,7 +93,7 @@ Bins are the cheapest and most flexible fix. Instead of reaching past the front 
 
 Choose clear bins so you can see what's inside, and long ones that run front to back. A bin that's as deep as half the cabinet is ideal: it fills the back zone, and pulling it brings everything into view.
 
-The [Vtopmart Clear Pantry Organizer Bins](https://www.amazon.com/Vtopmart-Organizer-Refrigerator-Countertops-Organization/dp/B0BZ88MWSS/?tag=kitchenpot-20) in the large size are a good match for deep shelves. They're clear plastic with a built-in front handle, they come in a pack of six, and they're rated 4.7 stars by more than 9,700 buyers. Line them up across the back of a pantry shelf or base cabinet, one per food group.
+The [Vtopmart Clear Pantry Organizer Bins](https://www.amazon.com/Vtopmart-Organizer-Refrigerator-Countertops-Organization/dp/B0BZ88MWSS/?tag=kitchenpot-20) in the large size are a good match for deep shelves. They're clear plastic with a built-in front handle, and they come in a pack of six. Line them up across the back of a pantry shelf or base cabinet, one per food group.
 
 Some bin ideas that work well:
 

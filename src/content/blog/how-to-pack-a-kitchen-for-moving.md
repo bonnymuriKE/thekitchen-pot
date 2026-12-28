@@ -59,7 +59,7 @@ Kitchen packing needs better supplies than the rest of the house.
 - **Dish towels and kitchen linens** to use as padding.
 - **Zip-top bags** for small parts, screws and appliance bits.
 
-The [UBOXES Kitchen Moving Box Kit](https://www.amazon.com/UBOXES-Kitchen-Moving-Supplies-Inserts/dp/B007PBKOM6/?tag=kitchenpot-20) gathers most of this in one order. It includes four 16 by 12 by 12 inch boxes, plus two dish pack kits and two glass pack kits with cell dividers and foam pouches. Packing paper, 55 yards of tape, a dispenser and a marker are also in the box. The dividers keep each plate and glass in its own slot, which is the single best protection against breakage. It's rated 4.5 stars by more than 1,500 buyers. For a full kitchen, you'll likely need extra small boxes and paper on top, but the dish and glass kits handle the hardest part.
+The [UBOXES Kitchen Moving Box Kit](https://www.amazon.com/UBOXES-Kitchen-Moving-Supplies-Inserts/dp/B007PBKOM6/?tag=kitchenpot-20) gathers most of this in one order. It includes four 16 by 12 by 12 inch boxes, plus two dish pack kits and two glass pack kits with cell dividers and foam pouches. Packing paper, 55 yards of tape, a dispenser and a marker are also in the box. The dividers keep each plate and glass in its own slot, which is the single best protection against breakage. For a full kitchen, you'll likely need extra small boxes and paper on top, but the dish and glass kits handle the hardest part.
 
 ## Packing Order: Least Used to Most Used
 

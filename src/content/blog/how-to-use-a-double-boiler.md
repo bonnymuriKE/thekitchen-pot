@@ -220,7 +220,7 @@ The microwave deserves a fair hearing for chocolate. In 20-second bursts at half
 
 A bowl over a pot does everything a purpose-built set does. A dedicated one just does it with less fiddling.
 
-The [Farberware Classic 2-quart double boiler](https://www.amazon.com/Farberware-Classic-2-quart-double-boiler/dp/B00004RGB7/?tag=kitchenpot-20) is the version most home cooks end up with. It is a stainless saucepan with a matching insert and a lid, so the bottom pan works as a normal saucepan when you are not melting anything. Farberware lists it as induction compatible and oven safe to 350°F, and it goes in the dishwasher. Owner reviews are [worth reading before you buy](https://www.amazon.com/Farberware-Classic-2-quart-double-boiler/product-reviews/B00004RGB7/?tag=kitchenpot-20), since fit and handle comfort are personal.
+The [Farberware Classic 2-quart double boiler](https://www.amazon.com/Farberware-Classic-2-quart-double-boiler/dp/B00004RGB7/?tag=kitchenpot-20) is the version most home cooks end up with. It is a stainless saucepan with a matching insert and a lid, so the bottom pan works as a normal saucepan when you are not melting anything. Farberware lists it as induction compatible and oven safe to 350°F, and it goes in the dishwasher. Fit and handle comfort are personal, so check the dimensions before you buy.
 
 For small jobs there is a cheaper route. A [drop-in double boiler insert](https://www.amazon.com/drop-in-double-boiler-insert/dp/B007SPKRZI/?tag=kitchenpot-20) holds about two cups and sits inside a saucepan you already own. It suits a single batch of ganache or a couple of servings of custard, and it stores in a drawer rather than a cupboard.
 

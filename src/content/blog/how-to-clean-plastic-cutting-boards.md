@@ -53,7 +53,7 @@ Plastic and wood behave very differently here. Wood is softer and partly closes 
 - Unscented household bleach (for sanitizing and tough stains)
 - A clean towel or drying rack
 
-A sponge glides over knife marks without reaching inside them. A brush with stiff bristles does a much better job. The [OXO Good Grips Deep Clean Brush Set](https://www.amazon.com/OXO-Good-Grips-Deep-Clean/dp/B073R3D1C9/?tag=kitchenpot-20) pairs a firm scrub brush with a narrow detail brush. The small one gets right into grooves and the juice channel around the edge of a board. It has over 12,000 ratings at 4.7 stars, and the brushes work just as well on grout and drains.
+A sponge glides over knife marks without reaching inside them. A brush with stiff bristles does a much better job. The [OXO Good Grips Deep Clean Brush Set](https://www.amazon.com/OXO-Good-Grips-Deep-Clean/dp/B073R3D1C9/?tag=kitchenpot-20) pairs a firm scrub brush with a narrow detail brush. The small one gets right into grooves and the juice channel around the edge of a board. The brushes work just as well on grout and drains.
 
 ## Daily Cleaning: Every Time You Use It
 

@@ -73,7 +73,7 @@ Two ounces of dry pasta is one serving. A third of a cup of rice is one serving.
 
 A scale is also how you shrink recipes. Most recipes serve four. Halving "one cup of flour" in cups is messy; halving 120 grams is easy.
 
-What makes the OXO stand out is the display. It slides out on a short arm, so a big mixing bowl or dinner plate never hides the numbers. The steel platform lifts off for washing, which matters when you weigh raw chicken. It is also America's Test Kitchen's top-rated kitchen scale, and the pull-out display is the reason.
+What makes the OXO stand out is the display. It slides out on a short arm, so a big mixing bowl or dinner plate never hides the numbers. The steel platform lifts off for washing, which matters when you weigh raw chicken.
 
 If $65 feels like a lot, OXO makes a 5-pound version for less. For single portions, 5 pounds is plenty.
 

@@ -88,7 +88,7 @@ For coffee pods, sort by strength or by regular and decaf. If you keep flavored 
 
 On a small counter, every inch matters. A pod drawer sits under your coffee maker, so the machine and a month of pods share the same footprint.
 
-The [Nifty Coffee Pod Drawer](https://www.amazon.com/Nifty-Coffee-Pod-Drawer-Stainless-Steel/dp/B00R59ICV8/?tag=kitchenpot-20) is about 13 inches square and 3 inches tall. It holds up to 36 K-Cup-style pods on a rolling drawer that glides out from under the brewer. The stainless steel top is sturdy enough to hold most single-serve machines and wipes clean easily. It's one of the most popular pod organizers on Amazon, with strong ratings from tens of thousands of buyers.
+The [Nifty Coffee Pod Drawer](https://www.amazon.com/Nifty-Coffee-Pod-Drawer-Stainless-Steel/dp/B00R59ICV8/?tag=kitchenpot-20) is about 13 inches square and 3 inches tall. It holds up to 36 K-Cup-style pods on a rolling drawer that glides out from under the brewer. The stainless steel top is sturdy enough to hold most single-serve machines and wipes clean easily. It's a proven pod organizer.
 
 Before you buy any under-brewer drawer, check that your coffee maker's footprint fits on top, and that the extra 3 inches of height still clears your upper cabinets. If you're shopping for a compact brewer too, here are the [best small coffee makers](/blog/best-small-coffee-maker/) and our roundup of the [top Keurig coffee makers](/blog/top-5-keurig-coffee-maker/).
 

@@ -252,7 +252,7 @@ The claim drew a [proposed class action in October 2023](https://science.slashdo
 
 ### "Won't Stick, Chip or Flake"
 
-Ninja described NeverStick as a coating that "won't chip, flake or stick." That's a marketing line, not a lab result. Owner complaints about chipping and peeling do appear in NeverStick reviews, as they do for most nonstick pans.
+Ninja described NeverStick as a coating that "won't chip, flake or stick." That's a marketing line, not a lab result. Chipping and peeling can happen over time, as they do for most nonstick pans.
 
 ### The 10-Year Guarantee
 

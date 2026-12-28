@@ -90,7 +90,7 @@ If you are still deciding between juicing and blending, the split is simple. A j
 
 ## How We Chose
 
-Nothing here was bought or juiced for this article. The picks come from manufacturer spec sheets and care pages, plus published motor speeds and chute sizes. We also looked at the complaint patterns that repeat across verified owner reviews. The last test was simple: how well does each machine handle the jobs people buy a juicer for? Any model with more real flaws than strengths was left off.
+Nothing here was bought or juiced for this article. The picks come from manufacturer spec sheets and care pages, plus published motor speeds and chute sizes. We also looked at the weak points that repeat across each type of juicer. The last test was simple: how well does each machine handle the jobs people buy a juicer for? Any model with more real flaws than strengths was left off.
 
 ## 1. [Breville Juice Fountain Cold BJE430SIL](https://www.amazon.com/Breville-Juice-Fountain-Cold-BJE430SIL/dp/B016J1ICDU/?tag=kitchenpot-20): Best Overall
 

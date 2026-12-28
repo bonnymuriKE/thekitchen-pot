@@ -112,7 +112,7 @@ For roasts and poultry, the oven temperature matters less than the internal temp
 
 Many home ovens are off by 10 to 25 degrees, and some by more. If cakes sink, cookies burn on the bottom or roasts take much longer than expected, your oven may be the problem.
 
-The easiest way to check is with an oven thermometer. The [OXO Good Grips Oven Thermometer](https://www.amazon.com/OXO-Good-Grips-Oven-Thermometer/dp/B000079XWG/?tag=kitchenpot-20) is a handy choice for converting recipes because its dial shows both Fahrenheit and Celsius. The glass face lets the oven light shine through for easy reading, and its clip hangs from or stands on a rack without falling over. It's a popular pick on Amazon with more than a thousand bought every month.
+The easiest way to check is with an oven thermometer. The [OXO Good Grips Oven Thermometer](https://www.amazon.com/OXO-Good-Grips-Oven-Thermometer/dp/B000079XWG/?tag=kitchenpot-20) is a handy choice for converting recipes because its dial shows both Fahrenheit and Celsius. The glass face lets the oven light shine through for easy reading, and its clip hangs from or stands on a rack without falling over. It's a smart, affordable pick.
 
 1. **Place the thermometer** in the center of the middle rack.
 2. **Set the oven** to 350°F (180°C) and let it preheat for 20 minutes.

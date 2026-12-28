@@ -70,7 +70,7 @@ Lightly burned food is fine in most dishes. Badly burned meat can taste flat and
 
 This is the most important step. Every air pocket in a package gives moisture somewhere to go.
 
-A vacuum sealer removes nearly all the air and seals the bag shut, which is why vacuum-sealed food lasts so much longer. The [FoodSaver FM2100 Vacuum Sealer](https://www.amazon.com/FoodSaver-FM2100-Manual-Sealing-Preservation/dp/B00LUGK5QW/?tag=kitchenpot-20) is the one home cooks buy most. It has a built-in roll holder and cutter, so you can make bags exactly the size you need without scissors. Dual heat strips make a strong, airtight seal, and a separate mode handles moist foods like marinated meat. It also comes with a hose for vacuum canisters and zipper bags. It carries a 4.5-star average from more than 6,600 ratings and sells thousands of units every month.
+A vacuum sealer removes nearly all the air and seals the bag shut, which is why vacuum-sealed food lasts so much longer. The [FoodSaver FM2100 Vacuum Sealer](https://www.amazon.com/FoodSaver-FM2100-Manual-Sealing-Preservation/dp/B00LUGK5QW/?tag=kitchenpot-20) is the one home cooks buy most. It has a built-in roll holder and cutter, so you can make bags exactly the size you need without scissors. Dual heat strips make a strong, airtight seal, and a separate mode handles moist foods like marinated meat. It also comes with a hose for vacuum canisters and zipper bags.
 
 Vacuum-sealed meat can keep its quality for a year or more. It's especially worth it if you buy meat in bulk or freeze fish.
 

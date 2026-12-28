@@ -67,7 +67,7 @@ Blind corner cabinets often become black holes where pans disappear. The few inc
 
 **What to do instead:** fit corner cabinets with pull-outs, lazy Susans or swing-out shelves; see [how to organize a corner kitchen cabinet](/blog/organize-a-corner-kitchen-cabinet/). For narrow gaps, a slim rolling cart turns dead space into a pantry.
 
-The [SOLEJAZZ Slim Rolling Storage Cart](https://www.amazon.com/SOLEJAZZ-Storage-Shelving-Rolling-Bathroom/dp/B087P9N859/?tag=kitchenpot-20) is the one we'd use. It's about 5 inches wide, so it fits most gaps beside the fridge or washer, and it rolls out on wheels so you can reach the back. Its three tiers hold oils, cans and spices. It's rated about 4.3 stars by more than 4,800 buyers, and it's one of the best-selling carts of its kind. Measure your gap first and leave half an inch on each side. Other [slim rolling carts](/blog/best-slim-rolling-carts-for-the-gap-beside-your-fridge/) come in different widths.
+The [SOLEJAZZ Slim Rolling Storage Cart](https://www.amazon.com/SOLEJAZZ-Storage-Shelving-Rolling-Bathroom/dp/B087P9N859/?tag=kitchenpot-20) is the one we'd use. It's about 5 inches wide, so it fits most gaps beside the fridge or washer, and it rolls out on wheels so you can reach the back. Its three tiers hold oils, cans and spices. It's a proven cart of its kind. Measure your gap first and leave half an inch on each side. Other [slim rolling carts](/blog/best-slim-rolling-carts-for-the-gap-beside-your-fridge/) come in different widths.
 
 ## Mistake 5: Relying on One Ceiling Light
 

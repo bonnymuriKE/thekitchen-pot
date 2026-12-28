@@ -248,7 +248,7 @@ An anti-fatigue mat is a thick cushioned pad. It lets your feet and legs make ti
 
 The [GelPro Elite Anti-Fatigue Kitchen Mat](https://www.amazon.com/GelPro-Anti-Fatigue-Resistant-therapeutic-energy-return/dp/B00OKAJU1G/?tag=kitchenpot-20) layers gel over foam and comes in several lengths. A 20 by 36 inch size fits in front of most small sinks. For a lower-cost option, the [ComfiLife Anti Fatigue Floor Mat](https://www.amazon.com/ComfiLife-Anti-Fatigue-Floor-Mat/dp/B0797NL4WF/?tag=kitchenpot-20) is 3/4 inch thick and wipes clean with a damp cloth.
 
-Owners often mention one thing to watch for. Some rubber backings can stain vinyl over time. Look for a backing labeled safe for vinyl, and lift the mat now and then to let the floor breathe.
+There's one thing to watch for. Some rubber backings can stain vinyl over time. Look for a backing labeled safe for vinyl, and lift the mat now and then to let the floor breathe.
 
 ### Washable Runners
 

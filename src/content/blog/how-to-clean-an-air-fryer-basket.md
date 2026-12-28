@@ -205,7 +205,7 @@ This is much the same care list that keeps any nonstick pan in good shape, which
 
 Small surface scratches are common and usually just cosmetic. Flaking or peeling is different. Once the coating starts coming off, bits can end up in your food, and exposed metal makes food stick harder, which leads to more scrubbing and faster peeling.
 
-If your basket is flaking, stop using that part and check whether the manufacturer sells a replacement basket or crisper plate. Many brands do, and it's usually cheaper than a new machine. If the whole unit is aging out, our list of the [best air fryers under $100](/blog/best-air-fryers-under-100/) covers current budget options, and it's worth looking for models with a stainless or well-reviewed ceramic basket if you're hard on coatings.
+If your basket is flaking, stop using that part and check whether the manufacturer sells a replacement basket or crisper plate. Many brands do, and it's usually cheaper than a new machine. If the whole unit is aging out, our list of the [best air fryers under $100](/blog/best-air-fryers-under-100/) covers current budget options, and it's worth looking for models with a stainless or quality ceramic basket if you're hard on coatings.
 
 ## Keeping the Basket Cleaner While You Cook
 

@@ -79,7 +79,7 @@ In a small kitchen with no privacy concerns, the best treatment may be none at a
 
 If your kitchen window faces a neighbor's window or a busy sidewalk, frosted window film is one of the simplest fixes. It blocks the view in while still letting in soft, even light, so you don't lose brightness.
 
-[Rabbitgoo Frosted Glass Window Privacy Film](https://www.amazon.com/rabbitgoo-Protection-Adhesive-Reducing-Removable/dp/B00RDVE2L2/?tag=kitchenpot-20) is a good choice for a kitchen. It's a static-cling film with no glue, so it goes on with water and peels off cleanly, which makes it perfect for renters. It blocks UV rays, cuts glare and is easy to cut to size with scissors. It's a long-time best seller with a 4.3-star rating from more than 43,000 buyers.
+[Rabbitgoo Frosted Glass Window Privacy Film](https://www.amazon.com/rabbitgoo-Protection-Adhesive-Reducing-Removable/dp/B00RDVE2L2/?tag=kitchenpot-20) is a good choice for a kitchen. It's a static-cling film with no glue, so it goes on with water and peels off cleanly, which makes it perfect for renters. It blocks UV rays, cuts glare and is easy to cut to size with scissors. It's a long-time favorite.
 
 **How to apply frosted film:**
 

@@ -93,7 +93,7 @@ NutriBullet's cups run 24 and 32 ounces, and its full-size pitcher holds 64 ounc
 
 ## How We Compared Them
 
-No blenders were tested in a kitchen for this guide. The comparison comes from manufacturer specs and user guides, published safety and capacity limits, the parts each brand still sells, and patterns that show up repeatedly in verified owner reviews. Price was a factor, but repair and replacement costs mattered more.
+No blenders were tested in a kitchen for this guide. The comparison comes from manufacturer specs and user guides, published safety and capacity limits, the parts each brand still sells, and long-term real-world performance. Price was a factor, but repair and replacement costs mattered more.
 
 ## 1. [Ninja Professional Plus Blender DUO (BN751)](https://www.amazon.com/Ninja-Professional-Plus-Blender-DUO/dp/B0BMGSZMW9/?tag=kitchenpot-20): Best Overall for Most Kitchens
 
@@ -107,7 +107,7 @@ This is the model that makes the brand argument hard to win. You get Ninja's sta
 
 The Auto-iQ presets matter more than they look. Each one runs its own pattern of pulses and pauses, which lets the mixture fall back onto the blade between bursts. That beats holding a button down, and it is the reason frozen smoothies come out smooth instead of pocketed with ice.
 
-Owner reviews on this model return to two themes again and again: it crushes ice easily, and it takes up real counter space. Measure before you buy. If your counters are already full, the [countertop organization ideas in our small-kitchen guide](/blog/countertop-organization-ideas-for-a-small-kitchen/) will help you find a home for it.
+This model has two defining traits: it crushes ice easily, and it takes up real counter space. Measure before you buy. If your counters are already full, the [countertop organization ideas in our small-kitchen guide](/blog/countertop-organization-ideas-for-a-small-kitchen/) will help you find a home for it.
 
 **What we like:**
 

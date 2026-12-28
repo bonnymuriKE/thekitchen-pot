@@ -68,7 +68,7 @@ Gather everything before you start, because you won't want to stop halfway with 
 - Clear silicone caulk (optional, for edges near the sink and stove)
 - Painter's tape
 
-If you're still choosing tiles, a thicker gel-style tile hides small wall flaws better than a thin vinyl sticker. The [Smart Tiles Peel and Stick Backsplash](https://www.amazon.com/Smart-Tiles-Stick-Backsplash-Stacked/dp/B0BMB36Z1Z/?tag=kitchenpot-20) in Stacked White and Grey is a good example. It's heat and moisture resistant, sold in sheets that cover a lot of wall at once, and rated 4.2 stars by more than 1,700 buyers. Its sheets have uneven edges that interlock, which makes the seams harder to spot.
+If you're still choosing tiles, a thicker gel-style tile hides small wall flaws better than a thin vinyl sticker. The [Smart Tiles Peel and Stick Backsplash](https://www.amazon.com/Smart-Tiles-Stick-Backsplash-Stacked/dp/B0BMB36Z1Z/?tag=kitchenpot-20) in Stacked White and Grey is a good example. It's heat and moisture resistant and sold in sheets that cover a lot of wall at once. Its sheets have uneven edges that interlock, which makes the seams harder to spot.
 
 ## Step 1: Measure and Order Enough Tiles
 

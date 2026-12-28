@@ -66,7 +66,7 @@ Daily cleaning takes about a minute and prevents most stains.
 3. **Wipe with a damp microfiber cloth,** working from the back of the counter toward you.
 4. **Dry with a clean, dry cloth.** This prevents water spots and streaks, especially on dark granite.
 
-If you prefer a ready-made spray, use a pH-neutral cleaner made for stone. [Granite Gold Daily Cleaner](https://www.amazon.com/Granite-Gold-Streak-Free-Countertops-Floors-Made/dp/B0892F9FGB/?tag=kitchenpot-20) is a popular choice. It's formulated for granite, marble and quartz, is safe on food-prep areas, and leaves a streak-free finish with a light citrus scent. It's an Amazon's Choice pick with a 4.6-star rating and thousands of bottles sold every month, and the refill size makes it cheap to keep using.
+If you prefer a ready-made spray, use a pH-neutral cleaner made for stone. [Granite Gold Daily Cleaner](https://www.amazon.com/Granite-Gold-Streak-Free-Countertops-Floors-Made/dp/B0892F9FGB/?tag=kitchenpot-20) is a popular choice. It's formulated for granite, marble and quartz, is safe on food-prep areas, and leaves a streak-free finish with a light citrus scent. The refill size makes it cheap to keep using.
 
 ## How to Disinfect Granite
 

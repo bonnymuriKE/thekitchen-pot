@@ -61,7 +61,7 @@ Honing rods come in three main types:
 
 Pick a rod at least as long as your longest knife blade. A 10-inch rod suits most home kitchens with an 8-inch chef's knife.
 
-A good all-round choice is the [HOSHANHO Honing Rod, 10 Inch](https://www.amazon.com/HOSHANHO-Honing-Rod-10-Professional/dp/B0DX216RW7/?tag=kitchenpot-20). It's made from hardened Japanese high-carbon steel with a comfortable pakkawood handle, and it's one of the most popular honing rods on Amazon. The 10-inch length handles chef's knives, santokus and slicers.
+A good all-round choice is the [HOSHANHO Honing Rod, 10 Inch](https://www.amazon.com/HOSHANHO-Honing-Rod-10-Professional/dp/B0DX216RW7/?tag=kitchenpot-20). It's made from hardened Japanese high-carbon steel with a comfortable pakkawood handle. The 10-inch length handles chef's knives, santokus and slicers.
 
 ## Method 1: The Vertical Method (Safest for Beginners)
 

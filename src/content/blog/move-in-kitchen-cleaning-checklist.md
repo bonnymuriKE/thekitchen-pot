@@ -67,7 +67,7 @@ Pack these in a box you can reach first, before anything else gets unloaded:
 - A step stool
 - A vacuum or broom and mop
 
-A power scrubber saves a lot of effort on a big first clean. The [Holikme 22-Piece Drill Brush Attachment Set](https://www.amazon.com/Holikme-Attachments-Scrubber-Attachment-Automobile/dp/B07P7NFV1F/?tag=kitchenpot-20) turns a cordless drill into a scrubber, with brushes in different sizes and stiffnesses plus scouring pads and an extension rod. It makes short work of baked-on oven grime, grout lines, stove grates and the gunk in sliding cabinet tracks. It's one of the most widely bought drill brush kits on Amazon, with tens of thousands of ratings. Use the softer brushes on finished surfaces and keep the drill on a low speed.
+A power scrubber saves a lot of effort on a big first clean. The [Holikme 22-Piece Drill Brush Attachment Set](https://www.amazon.com/Holikme-Attachments-Scrubber-Attachment-Automobile/dp/B07P7NFV1F/?tag=kitchenpot-20) turns a cordless drill into a scrubber, with brushes in different sizes and stiffnesses plus scouring pads and an extension rod. It makes short work of baked-on oven grime, grout lines, stove grates and the gunk in sliding cabinet tracks. It's a proven drill brush kit. Use the softer brushes on finished surfaces and keep the drill on a low speed.
 
 ## Step 1: Clear the Air and Start High
 

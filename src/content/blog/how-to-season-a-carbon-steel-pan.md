@@ -51,7 +51,7 @@ Carbon steel and cast iron season the same way, but carbon steel has a smoother 
 - Tongs and an oven mitt
 - Good ventilation: seasoning makes smoke
 
-A seasoning wax is a handy alternative to liquid oil, because it's hard to overapply. [Crisbee Stik Cast Iron and Carbon Steel Seasoning](https://www.amazon.com/Crisbee-Stik-Original-Seasoning-Conditioner/dp/B01E2SFV9A/?tag=kitchenpot-20) is a blend of grapeseed oil and beeswax in a push-up tube. You rub a small dab onto a warm pan and buff it in, which leaves an even, ultra-thin coat. It has thousands of ratings at 4.6 stars and is one of the most popular seasoning products for carbon steel and cast iron.
+A seasoning wax is a handy alternative to liquid oil, because it's hard to overapply. [Crisbee Stik Cast Iron and Carbon Steel Seasoning](https://www.amazon.com/Crisbee-Stik-Original-Seasoning-Conditioner/dp/B01E2SFV9A/?tag=kitchenpot-20) is a blend of grapeseed oil and beeswax in a push-up tube. You rub a small dab onto a warm pan and buff it in, which leaves an even, ultra-thin coat. It's one of the best seasoning products for carbon steel and cast iron.
 
 ## Step 1: Remove the Factory Coating
 

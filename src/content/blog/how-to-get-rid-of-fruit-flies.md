@@ -83,7 +83,7 @@ If you don't have apple cider vinegar, a splash of red wine or beer works too. A
 
 For ongoing protection, a plug-in light trap is a neat, hands-off option. The [Zevo Flying Insect Trap](https://www.amazon.com/Indoor-Flying-Insect-Refill-Cartridge/dp/B0BWGM5HN5/?tag=kitchenpot-20) plugs into a wall outlet and uses blue and UV light to attract fruit flies and gnats onto a hidden sticky pad. There's no liquid to spill and no smell, and you just slide out the cartridge and toss it when it's full.
 
-It works best near the fruit bowl, trash can or sink, and especially overnight when the kitchen is dark and the light is the brightest thing in the room. It's one of the best-selling insect traps on Amazon, with tens of thousands sold every month. Because it keeps catching flies 24 hours a day, it's useful for the week or two it takes for remaining eggs to hatch.
+It works best near the fruit bowl, trash can or sink, and especially overnight when the kitchen is dark and the light is the brightest thing in the room. It's a proven insect trap. Because it keeps catching flies 24 hours a day, it's useful for the week or two it takes for remaining eggs to hatch.
 
 ### Other Trap Options
 

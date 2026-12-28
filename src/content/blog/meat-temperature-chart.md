@@ -137,7 +137,7 @@ That's why the doneness chart lists a lower "remove from heat" temperature. Let 
 
 ## How to Use a Meat Thermometer Correctly
 
-An instant-read thermometer is the simplest tool for getting meat right every time. The [Alpha Grillers Instant Read Meat Thermometer](https://www.amazon.com/Alpha-Grillers-Thermometer-Waterproof-Calibration/dp/B00S93EQUK/?tag=kitchenpot-20) reads in about two seconds, has a bright backlit display and comes pre-calibrated. It's waterproof for easy cleaning and has a magnet so it can live on the fridge. It's one of the best-selling meat thermometers on Amazon, with over 70,000 ratings at 4.7 stars.
+An instant-read thermometer is the simplest tool for getting meat right every time. The [Alpha Grillers Instant Read Meat Thermometer](https://www.amazon.com/Alpha-Grillers-Thermometer-Waterproof-Calibration/dp/B00S93EQUK/?tag=kitchenpot-20) reads in about two seconds, has a bright backlit display and comes pre-calibrated. It's waterproof for easy cleaning and has a magnet so it can live on the fridge. It's the meat thermometer we'd recommend to most cooks.
 
 To use any thermometer:
 

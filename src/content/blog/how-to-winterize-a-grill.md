@@ -94,7 +94,7 @@ Remove the battery from electronic igniters so it doesn't corrode. If your grill
 
 A good cover is the single best thing you can buy for a grill that lives outside. It needs to be waterproof, UV-resistant, sized to fit, and secured so wind can't lift it.
 
-The [Grillman Premium Grill Cover (58-Inch)](https://www.amazon.com/Grillman-Premium-Waterproof-Heavy-Duty-Barbecue/dp/B0765BJV74/?tag=kitchenpot-20) is the one we'd pick for most balcony gas grills. It's a heavy, PVC-lined Oxford fabric that keeps out rain and snow, with hook-and-loop straps and side buckles that hold it down in wind, which matters high up on a balcony. It holds a 4.4-star rating from more than 40,000 buyers. Measure your grill's width, depth and height before ordering; it comes in several sizes. For a compact or portable grill, choose a smaller size so the cover isn't flapping loosely.
+The [Grillman Premium Grill Cover (58-Inch)](https://www.amazon.com/Grillman-Premium-Waterproof-Heavy-Duty-Barbecue/dp/B0765BJV74/?tag=kitchenpot-20) is the one we'd pick for most balcony gas grills. It's a heavy, PVC-lined Oxford fabric that keeps out rain and snow, with hook-and-loop straps and side buckles that hold it down in wind, which matters high up on a balcony. Measure your grill's width, depth and height before ordering; it comes in several sizes. For a compact or portable grill, choose a smaller size so the cover isn't flapping loosely.
 
 Only cover a completely dry grill. On mild, dry days, lift the cover for a few hours to let any trapped moisture escape.
 

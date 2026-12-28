@@ -89,11 +89,11 @@ The only problem is space. A jar with a bag on top is tall and tippy. That is wh
 
 An herb keeper is just a better jar. It has a water reservoir at the bottom, a basket or insert that holds the stems upright, and a lid that keeps humidity in. It also stands steady and fits in a fridge door.
 
-The [OXO Good Grips GreenSaver Herb Keeper, 2.8 Qt](https://www.amazon.com/OXO-Grips-GreenSaver-Keeper-Large/dp/B073TZ6RP6/?tag=kitchenpot-20) is the one most people reach for. You fill the bottom with water and set the herbs in a removable basket. The basket holds the leaves away from the side walls, so air moves all the way around them. The lid keeps the humidity at the right level. Owners often report parsley and mint staying fresh for close to two weeks. The 2.8-quart size is tall enough for long-stemmed parsley and dill.
+The [OXO Good Grips GreenSaver Herb Keeper, 2.8 Qt](https://www.amazon.com/OXO-Grips-GreenSaver-Keeper-Large/dp/B073TZ6RP6/?tag=kitchenpot-20) is the one most people reach for. You fill the bottom with water and set the herbs in a removable basket. The basket holds the leaves away from the side walls, so air moves all the way around them. The lid keeps the humidity at the right level. Parsley and mint stay fresh for close to two weeks. The 2.8-quart size is tall enough for long-stemmed parsley and dill.
 
 If your fridge is tight, the smaller [OXO GreenSaver Herb Keeper, 1.8 Qt](https://www.amazon.com/OXO-11212200-11212200MLNYK-Plastic-Container/dp/B073SHH2TZ/?tag=kitchenpot-20) fits in most fridge doors. It works the same way and suits one bunch of cilantro or a few sprigs of mint.
 
-The [Prepara Herb Savor Pod 2.0, Set of 3](https://www.amazon.com/Prepara-Herb-Savor-Pod-2-0/dp/B00LIP5PDI/?tag=kitchenpot-20) takes a slimmer approach. Each pod is a narrow tube with a water well at the base. They clip shut and stand in a fridge door like bottles. Prepara says the pods can keep fresh-cut herbs for up to three weeks. Some owners say a very full bunch keeps the lid from closing all the way, so trim big bunches before you load them.
+The [Prepara Herb Savor Pod 2.0, Set of 3](https://www.amazon.com/Prepara-Herb-Savor-Pod-2-0/dp/B00LIP5PDI/?tag=kitchenpot-20) takes a slimmer approach. Each pod is a narrow tube with a water well at the base. They clip shut and stand in a fridge door like bottles. Prepara says the pods can keep fresh-cut herbs for up to three weeks. A very full bunch keeps the lid from closing all the way, so trim big bunches before you load them.
 
 | Herb Keeper | Capacity | Fits Fridge Door | Best For |
 | --- | --- | --- | --- |
