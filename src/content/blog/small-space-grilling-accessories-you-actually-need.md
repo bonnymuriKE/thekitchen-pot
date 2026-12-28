@@ -5,7 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-21
 modDate: 2026-09-21
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/small-space-grilling-accessories-you-actually-need-cover.webp"
+coverAlt: "A hand using stainless steel tongs to flip burgers on a small round charcoal grill"
 excerpt: Grill accessory aisles are full of gadgets you'll use once and then
   store forever. If you're grilling on a balcony or small patio, space is the
   real currency, so here's the short list of accessories that genuinely earn

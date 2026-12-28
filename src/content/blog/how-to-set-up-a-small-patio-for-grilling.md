@@ -5,7 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-21
 modDate: 2026-09-21
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/how-to-set-up-a-small-patio-for-grilling-cover.webp"
+coverAlt: "A black kamado grill on a small patio surrounded by potted plants and string lights"
 excerpt: A small patio can absolutely handle real grilling, you just need a
   layout that respects the space instead of fighting it. Here's exactly how to
   set up a small patio for grilling, from placement and clearance to seating

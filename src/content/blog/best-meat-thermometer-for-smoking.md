@@ -7,12 +7,12 @@ source: wordpress
 slug: best-meat-thermometer-for-smoking
 pubDate: 2020-05-25
 modDate: 2026-09-30
-image: ""
+image: "/images/blog/best-meat-thermometer-for-smoking-cover.webp"
 coverAsin: B0HGXHV8M6
 category: Gas And Charcoal Grills
 author: Boniface Muriuki
 authorImage: ""
-coverAlt: "A wireless meat thermometer probe in a smoked brisket on a smoker grate, with a phone app showing the temperature"
+coverAlt: "Racks of pork ribs smoking slowly on a barbecue grill"
 tags:
   - meat-thermometer
   - smoking-meat

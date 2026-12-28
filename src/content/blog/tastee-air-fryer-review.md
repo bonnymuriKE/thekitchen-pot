@@ -5,8 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-19
 modDate: 2026-10-19
 author: Boniface Muriuki
-image: ""
-coverAlt: "A Tastee Sensor Magic smart air fryer on a small kitchen counter with its temperature probe in a chicken thigh behind the viewing window"
+image: "/images/blog/tastee-air-fryer-review-cover.webp"
+coverAlt: "Golden, crispy potato wedges with chopped parsley, the kind of crisp finish an air fryer delivers"
 excerpt: "A plain-English Tastee air fryer review: how the built-in food probe stops cooking at the right internal temperature, what the ceramic basket and window add, who it suits, its real limits, and how it compares with ordinary air fryers."
 description: "Tastee air fryer review: how the built-in probe stops cooking at the right internal temperature, the ceramic coating, who it is for, and its honest limits."
 seo: "Tastee air fryer review for home cooks. Learn how the Sensor Magic probe works, whether the ceramic basket is non-toxic, how it compares with Cosori and Ninja air fryers, and who should buy it."

@@ -7,11 +7,11 @@ source: wordpress
 slug: what-to-use-instead-of-cornstarch
 pubDate: 2020-10-27
 modDate: 2026-09-22
-image: ""
+image: "/images/blog/what-to-use-instead-of-cornstarch-cover.webp"
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""
-coverAlt: Small bowls of all-purpose flour, potato starch, tapioca starch and arrowroot powder beside a pan of gravy and a whisk
+coverAlt: "A white bowl of fine white starch powder being stirred, ready to thicken a sauce"
 tags:
   - cornstarch-substitute
   - thickeners

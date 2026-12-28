@@ -5,9 +5,9 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-08
 modDate: 2026-10-08
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/what-to-put-on-top-of-kitchen-cabinets-cover.webp"
 coverAsin: B07PFLRXN4
-coverAlt: "A small kitchen with white upper cabinets topped by matching woven baskets and clear lidded bins, a warm LED glow along the cabinet tops, and an empty clear zone above the range hood"
+coverAlt: "A bright kitchen with potted plants lined up along the top of the cabinets above a wooden breakfast bar"
 excerpt: "The space above your cabinets and fridge can hold the platters, roasting pans and party gear you use a few times a year. Here is what to put up there, what to keep off, and how to keep it clean."
 description: "What to put on top of kitchen cabinets: lidded bins for seasonal gear, baskets above the fridge, washable liners against grease and the zones to keep bare."
 seo: "What to put on top of kitchen cabinets and above the fridge: seasonal storage, lidded bins, baskets, gap sizes, grease-safe zones and an easy cleaning routine."

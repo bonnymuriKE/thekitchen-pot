@@ -5,7 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-21
 modDate: 2026-09-21
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/how-to-reduce-kitchen-energy-use-in-a-small-apartment-cover.webp"
+coverAlt: "A hand turning the burner knob on a compact apartment gas stove"
 excerpt: Your kitchen is probably the biggest energy user in your apartment,
   even if it's tiny. The good news is that most of the fixes cost nothing and
   take five minutes. Here's a real, renter-friendly plan for cutting your

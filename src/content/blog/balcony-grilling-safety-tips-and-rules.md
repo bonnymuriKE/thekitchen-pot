@@ -5,7 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-21
 modDate: 2026-09-21
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/balcony-grilling-safety-tips-and-rules-cover.webp"
+coverAlt: "An open, empty compact gas grill with clean grates set up on an outdoor balcony"
 excerpt: Grilling on a balcony feels harmless until you learn how many apartment
   fires start exactly this way. Before you fire anything up, here's what you
   need to know about balcony grilling safety, what's usually allowed, and how to

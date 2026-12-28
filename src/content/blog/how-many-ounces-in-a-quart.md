@@ -7,11 +7,11 @@ source: wordpress
 slug: how-many-ounces-in-a-quart
 pubDate: 2021-02-05
 modDate: 2026-09-22
-image: ""
+image: "/images/blog/how-many-ounces-in-a-quart-cover.webp"
 category: How To Guides
 author: Boniface Muriuki
 authorImage: ""
-coverAlt: A glass 4-cup measuring jug filled with water to the one-quart line next to a set of measuring cups
+coverAlt: "A clear measuring jug with ounce and cup markings filled with milk on a kitchen table"
 tags:
   - how-many-ounces-in-a-quart
   - kitchen-conversions

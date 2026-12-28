@@ -5,7 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-21
 modDate: 2026-09-21
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/how-to-bake-in-a-small-kitchen-without-extra-counter-space-cover.webp"
+coverAlt: "Cookie dough rolled out on a small kitchen counter with a rolling pin, eggs and metal cookie cutters"
 excerpt: No counter space doesn't mean no baking. With the right order of
   operations, a few multi-use tools, and some smart borrowing of space you're
   not using, you can bake bread, cookies, and cakes in a kitchen with barely

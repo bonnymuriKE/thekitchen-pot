@@ -5,7 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-27
 modDate: 2026-09-27
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/what-your-cookware-sounds-are-telling-you-cover.webp"
+coverAlt: "Shrimp sizzling in a dark frying pan over a gas burner"
 excerpt: A hum, a tick, a dull thud when you tap it. Cookware talks constantly,
   and most of what it says is useful information you're probably ignoring.
   Here's how to translate the noises your pots and pans make.

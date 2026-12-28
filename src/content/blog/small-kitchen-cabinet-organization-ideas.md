@@ -5,7 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-09-21
 modDate: 2026-09-21
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/small-kitchen-cabinet-organization-ideas-cover.webp"
+coverAlt: "An open white kitchen cabinet organized with matching jars on the top shelf and clear dry-food canisters below"
 excerpt: A small kitchen doesn't have less potential storage, it just has less
   forgiving cabinets. Every inch that's wasted on awkward stacking or dead
   corner space is space you actually need. These small kitchen cabinet

@@ -9,11 +9,11 @@ source: wordpress
 slug: milo-dutch-oven-review
 pubDate: 2021-03-27
 modDate: 2025-01-16
-image: ""
+image: "/images/blog/milo-dutch-oven-review-cover.webp"
 category: Cookware Equipment
 author: Boniface Muriuki
 authorImage: ""
-coverAlt: Milo Dutch Oven Review -  Why It Is Worth Your Money
+coverAlt: "A freshly baked sourdough loaf on parchment inside a white-enameled Dutch oven"
 tags:
   - abbio-cookware
   - misen-cookware

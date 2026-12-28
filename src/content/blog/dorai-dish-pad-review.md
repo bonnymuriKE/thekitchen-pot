@@ -5,8 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-18
 modDate: 2026-10-18
 author: Boniface Muriuki
-image: ""
-coverAlt: "A slate-gray Dorai stone dish pad beside a small kitchen sink, with rinsed glasses and plates drying on its silicone cover and a dry counter around it"
+image: "/images/blog/dorai-dish-pad-review-cover.webp"
+coverAlt: "Freshly washed glasses and plates drying beside a kitchen sink"
 excerpt: "The Dorai Dish Pad dries dishes on diatomaceous earth stone instead of a soggy towel. Here is how it works, which size fits your kitchen, how to clean it and where it falls short."
 description: "Dorai Dish Pad review: how the diatomaceous earth stone pulls water off dishes, which size fits a counter, how to clean and sand it, and who should buy it."
 seo: "Dorai Dish Pad review: how the diatomaceous earth stone dries dishes, Drift vs Ridge vs Large vs Over the Sink, how to clean and sand it, and is Dorai worth it."

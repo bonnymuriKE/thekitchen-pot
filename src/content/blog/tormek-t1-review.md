@@ -5,8 +5,8 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-10-18
 modDate: 2026-10-18
 author: Boniface Muriuki
-image: ""
-coverAlt: "A Tormek T-1 kitchen knife sharpener on a small kitchen counter with a chef's knife resting in its angle guide"
+image: "/images/blog/tormek-t1-review-cover.webp"
+coverAlt: "Hands sharpening a kitchen knife on a whetstone set on a damp towel over a wooden counter"
 excerpt: "A plain-English Tormek T-1 review: how the diamond wheel and fixed angle guide sharpen without grinding your knives away, which knives it suits, how often to use it, and when the T-2 Pro or T-8 makes more sense."
 description: "Tormek T-1 review: how its diamond wheel and fixed angle guide sharpen knives without wasting steel, which knives suit it, and how it stacks up to the T-2."
 seo: "Tormek T-1 review for home cooks. Learn how the T-1 kitchen knife sharpener works, how it compares with whetstones, pull-through sharpeners, the T-2 Pro and the T-8, and whether a Tormek is worth it for your knives."

@@ -5,9 +5,9 @@ layout: ../../layouts/BlogLayout.astro
 pubDate: 2026-12-22
 modDate: 2026-12-22
 author: Boniface Muriuki
-image: ""
+image: "/images/blog/best-tea-maker-with-infuser-cover.webp"
 coverAsin: B0891TGY44
-coverAlt: "Glass electric tea kettle with a removable stainless steel tea infuser"
+coverAlt: "A glass electric tea maker with a stacked teapot on a black heating base in a home kitchen"
 excerpt: "An electric tea maker with an infuser heats water to the right temperature for each tea and steeps loose leaves without a separate pot. These five picks range from a simple glass kettle to a fully automatic tea machine."
 description: "The best tea maker with infuser brews loose leaf at the right heat. We compare Viante, Breville, Cuckoo, BUYDEEM and Chefman models. Find your match today."
 seo: "The best electric tea makers with infuser: Viante Alba, Breville Tea Maker, Cuckoo glass kettle, BUYDEEM K2423 and a compact Chefman kettle for loose leaf tea."
