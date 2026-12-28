@@ -37,7 +37,7 @@ Plastic zip bags are handy, but they tear, leak and end up in the trash after on
 
 The best ones seal tight, stand up for easy filling and go straight in the dishwasher.
 
-**The short version:** the Stasher Stand-Up Mid is the best reusable silicone bag for most kitchens. It stands on its own, seals tight, holds 56 ounces and handles the freezer, microwave, oven and dishwasher. The Stasher 4-pack is the best starter set, and Zip Top's wide-mouth bags are easiest to fill. The CuLiDing 4-pack is the best budget buy, and the Annaklin 9-pack covers every size for less.
+**The short version:** the [Stasher Stand-Up Mid](https://www.amazon.com/Stasher-Silicone-Reusable-Storage-Stand-Up/dp/B07RCP7WCH/?tag=kitchenpot-20) is the best reusable silicone bag for most kitchens. It stands on its own, seals tight, holds 56 ounces and handles the freezer, microwave, oven and dishwasher. The Stasher 4-pack is the best starter set, and Zip Top's wide-mouth bags are easiest to fill. The CuLiDing 4-pack is the best budget buy, and the Annaklin 9-pack covers every size for less.
 
 ## Our Picks at a Glance
 
@@ -66,7 +66,7 @@ Stasher is the brand that made silicone bags popular, and the Stand-Up Mid is it
 
 The pinch-press seal closes along the whole top and holds liquids well when it's pressed shut properly. The platinum silicone is thick and sturdy, so the bag doesn't flop or tear. It goes from the freezer to the microwave to the dishwasher, and you can even use it for sous vide cooking.
 
-The 56-ounce size is big enough for a family portion of leftovers, a marinating chicken or a bag of salad greens, yet small enough to fit in the fridge door. It carries a 4.7-star rating from thousands of buyers and sells steadily every month. The seal takes a firm press, so run your fingers along it twice when you're storing liquids.
+The 56-ounce size is big enough for a family portion of leftovers, a marinating chicken or a bag of salad greens, yet small enough to fit in the fridge door. It's a dependable, well-made set. The seal takes a firm press, so run your fingers along it twice when you're storing liquids.
 
 **What we like:**
 
@@ -74,7 +74,7 @@ The 56-ounce size is big enough for a family portion of leftovers, a marinating 
 - Strong, leakproof press seal
 - Thick, durable platinum silicone
 - Freezer, microwave, oven and dishwasher safe
-- Excellent ratings from a long-running brand
+- Long-running, trusted brand
 
 **What could be better:**
 
@@ -94,7 +94,7 @@ If you're switching from plastic bags, this 4-pack covers the sizes you'll use m
 
 These are the same thick Stasher bags as the Stand-Up Mid, with the same tight seal. They lie flat rather than standing, which makes them easy to stack in the freezer. One set replaces hundreds of disposable bags a year.
 
-It's one of the most-bought silicone bag sets on Amazon, with well over a thousand sold each month. It's a smart way to try several sizes before buying more.
+It's a proven silicone bag set. It's a smart way to try several sizes before buying more.
 
 **What we like:**
 
@@ -115,7 +115,6 @@ It's one of the most-bought silicone bag sets on Amazon, with well over a thousa
 - **Includes:** 2 sandwich bags and 1 snack bag
 - **Material:** Platinum silicone, made in the USA
 - **Seal:** Zipper
-- **Rating:** 4.5 stars from over 5,000 ratings
 
 Zip Top takes a different approach. Its bags stand up and stay wide open on their own, so you can fill them like a bowl, then zip them shut. That makes them the easiest silicone bags to load with soup, cereal or chopped fruit.
 
@@ -147,7 +146,7 @@ Zip Top bags are made in the USA from platinum silicone, and they come in severa
 
 If you want to try silicone bags without spending much, the CuLiDing 4-pack is a solid choice. You get four stand-up bags in two handy sizes for about the price of one premium bag.
 
-They're made from platinum silicone like the pricier picks, and they handle the oven, microwave, freezer and dishwasher. The stand-up shape and zipper make them easy to fill and close. They sell strongly, with hundreds bought every month.
+They're made from platinum silicone like the pricier picks, and they handle the oven, microwave, freezer and dishwasher. The stand-up shape and zipper make them easy to fill and close.
 
 They're thinner than Stasher bags, so they're better for snacks, sandwiches and leftovers than heavy marinades or sous vide.
 

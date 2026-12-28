@@ -34,7 +34,7 @@ source: decap
 
 Mixing bowls are easy to collect and hard to store. A few odd bowls of different shapes can fill a whole cupboard shelf in a small kitchen.
 
-**The short version:** the Umite Chef Mixing Bowls with Airtight Lids are the best space-saving set for most kitchens. Six stainless bowls nest into one, and the lids turn them into storage containers. The Joseph Joseph Nest 9 Plus packs bowls, a colander, a sieve and measuring cups into a single stack. The OXO Good Grips 3-Piece Stainless set is the pick for sturdy, non-slip bowls with handles.
+**The short version:** the [Umite Chef Mixing Bowls with Airtight Lids](https://www.amazon.com/Umite-Chef-Stainless-Nesting-Non-Slip/dp/B08THF9J8S/?tag=kitchenpot-20) are the best space-saving set for most kitchens. Six stainless bowls nest into one, and the lids turn them into storage containers. The Joseph Joseph Nest 9 Plus packs bowls, a colander, a sieve and measuring cups into a single stack. The OXO Good Grips 3-Piece Stainless set is the pick for sturdy, non-slip bowls with handles.
 
 ## Why Nesting Bowls Matter in a Small Kitchen
 
@@ -61,7 +61,7 @@ The best sets save even more space by doing more than one job. Bowls with lids r
 - **Lids:** BPA-free plastic lids for every bowl
 - **Care:** dishwasher safe
 
-The Umite Chef set is the most useful mixing bowl set for a small kitchen. It's also one of the best-selling sets on Amazon, rated about 4.6 stars by more than 29,000 buyers. It sells steadily year-round, which made it our first choice.
+The Umite Chef set is the most useful mixing bowl set for a small kitchen. It's a proven, practical set. It sells steadily year-round, which made it our first choice.
 
 Six bowls from 1 to 7 quarts cover everything from whisking a single egg to rising a large batch of bread dough. They nest neatly into the largest bowl, so the whole set takes up one bowl's worth of shelf space. The deep shape keeps batter and flour from splashing when you use a [hand mixer](/blog/best-hand-mixers/).
 
@@ -113,7 +113,7 @@ It's plastic, so it's lighter but less durable than stainless steel, and it can 
 - **Features:** pouring spout, wide rim
 - **Care:** dishwasher safe
 
-If you bake or mix a lot, the OXO set is the most comfortable to use. It's rated about 4.8 stars by nearly 3,000 buyers. The three bowls cover the sizes most people use every day, and they nest neatly.
+If you bake or mix a lot, the OXO set is the most comfortable to use. The three bowls cover the sizes most people use every day, and they nest neatly.
 
 The non-slip bottoms hold firm even when you tilt the bowl to whisk, and the soft handle on each bowl gives you a secure grip when pouring batter. The wide spout makes pouring pancake batter or dressing cleaner. The brushed stainless interior resists stains and smells.
 
@@ -134,7 +134,7 @@ With just three bowls and no lids, it doesn't replace storage containers the way
 
 We looked for mixing bowl sets that nest tightly, cover the sizes most cooks use and replace other tools where possible. We weighed material, stability, ease of cleaning and how much shelf space the set takes when stacked.
 
-For Best Overall, we only considered sets rated at least 4.3 stars by at least 500 buyers that sell steadily over time. The Umite Chef set clears that rule with tens of thousands of ratings. We left out sets with frequent complaints about rust, warping or flimsy bowls.
+For Best Overall, we only considered sets with a long, proven track record. The Umite Chef set has that. We left out sets with frequent complaints about rust, warping or flimsy bowls.
 
 ## Which Mixing Bowl Set Should You Buy?
 
@@ -222,7 +222,7 @@ Knowing which bowl to reach for saves washing up and keeps the counter clear.
 
 ## Mixing Bowls on a Budget
 
-You don't need an expensive set to save space. What matters most is that the bowls nest well and cover the sizes you use. A basic stainless set that stacks tightly will save more space than a pricier set of odd shapes. If money is tight, start with three bowls in small, medium and large sizes, and add a lidded set later. Look for sets that sell steadily and have many reviews, since those are most likely to hold up. Avoid very thin, lightweight steel bowls, which dent easily and can warp out of shape so they no longer nest.
+You don't need an expensive set to save space. What matters most is that the bowls nest well and cover the sizes you use. A basic stainless set that stacks tightly will save more space than a pricier set of odd shapes. If money is tight, start with three bowls in small, medium and large sizes, and add a lidded set later. Look for sets with a long track record, since those are most likely to hold up. Avoid very thin, lightweight steel bowls, which dent easily and can warp out of shape so they no longer nest.
 
 ## Bowls and Bakeware: Planning One Baking Cabinet
 

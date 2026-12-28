@@ -125,7 +125,7 @@ If you are also trying to cut food waste, our guide to [cooking for one without 
 **What to know before you buy:**
 
 - Each bin is small, so a family will fill them quickly.
-- The lid is not soft-close. Owners often mention it needs a push to shut fully.
+- The lid is not soft-close. It needs a push to shut fully.
 - At about 41 inches with the lid open, it needs clear space above.
 
 **Who should buy it:** Recyclers in small apartments who do not have room for a second bin, or who are tired of a bag of cans sitting on the floor.

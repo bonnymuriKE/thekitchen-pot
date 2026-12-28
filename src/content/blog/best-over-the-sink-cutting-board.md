@@ -29,7 +29,7 @@ faq:
       tall board plus a low spout means you cannot fill a pot without moving the
       board.
   - question: Do over the sink cutting boards fit every sink?
-    answer: No, and fit is the single most common complaint owners have. Deep
+    answer: No, and fit is where most boards go wrong. Deep
       farmhouse sinks, wide double bowls and workstation sinks with a built-in
       ledge all cause trouble. Boards with sliding arms handle a much wider
       range than fixed boards. If you have a workstation sink, buy the accessory
@@ -71,7 +71,7 @@ seo: An over the sink cutting board turns your sink into counter space, but only
 ---
 Your sink is the largest unused work surface in the kitchen. A board that spans it can add 200 square inches of prep space for under $40.
 
-The catch is fit. Owner reviews of these boards are full of people who bought one that rocks, overhangs, or blocks the tap.
+The catch is fit. The usual problem with these boards is one that rocks, overhangs, or blocks the tap.
 
 So this guide starts with the measuring, explains how the rails and colander actually work, then gets to six boards that are worth the money.
 
@@ -139,7 +139,7 @@ If that trade-off does not appeal, buy a plain board with a juice groove instead
 
 ## How we chose
 
-Manufacturer specifications and care instructions, published dimensions, material behaviour around water, and recurring themes in verified owner reviews, particularly around fit. We have not used these boards ourselves; nothing here is presented as first-hand experience.
+Manufacturer specifications and care instructions, published dimensions, material behaviour around water, and fit across common sink sizes. We have not used these boards ourselves; nothing here is presented as first-hand experience.
 
 ## 1. Dexas Over the Sink Poly Cutting Board: Best Overall
 
@@ -152,7 +152,7 @@ This is the board that suits the most kitchens, mostly because poly is the right
 
 The layout is the other reason. The strainer sits at one end rather than in the middle, so the cutting surface stays in one continuous piece instead of being split by a hole. You prep along the length of the board and sweep everything sideways into the basket in one motion.
 
-Owner feedback points at the same two things repeatedly. The praise is for the grippy corners and how easily chopped food moves from board to strainer. The complaint, and it is the one to take seriously, is that it may not fit every sink perfectly, leaving an uneven surface on non-standard sizes. Measure first, then skim the [customer review patterns](https://www.amazon.com/Dexas-Over-the-Sink-Poly-Cutting-Board-with-Collapsible/product-reviews/B07GZBFJ17/?tag=kitchenpot-20) to see whether your sink sounds like the ones people report trouble with.
+Owner feedback points at the same two things repeatedly. The praise is for the grippy corners and how easily chopped food moves from board to strainer. The complaint, and it is the one to take seriously, is that it may not fit every sink perfectly, leaving an uneven surface on non-standard sizes. Measure your sink first, because fit is where most of these boards go wrong.
 
 **What we like:**
 

@@ -58,7 +58,7 @@ Kitchen cabinets take a beating. Oil bottles leave rings, glasses chip on bare s
 
 This is the liner we'd put in most kitchen cabinets. The smooth top lets plates, glasses and jars slide in and out without catching, while the grip underside keeps the liner from shifting. Because it's solid rather than open-weave, crumbs and spills sit on top where you can wipe them away instead of falling through to the shelf.
 
-It's one of the best-selling shelf liners on Amazon, with tens of thousands of high ratings across its sizes and colors. The 17.5-inch width suits deeper base cabinets, and it trims easily for narrower uppers and drawers. Being non-adhesive, it lifts out cleanly when you move, which makes it a safe choice for renters.
+It's a proven, practical shelf liner. The 17.5-inch width suits deeper base cabinets, and it trims easily for narrower uppers and drawers. Being non-adhesive, it lifts out cleanly when you move, which makes it a safe choice for renters.
 
 **What we like**
 
@@ -287,7 +287,7 @@ Before you order, check:
 
 ## How We Chose
 
-We looked for liners that suit kitchen cabinets: easy to cut, non-adhesive, simple to clean and good at keeping items from sliding. We weighed review volume together with star rating and favored products that many buyers have bought and rated highly. Our Best Overall pick meets our rule of at least 4.3 stars from at least 500 Amazon ratings and is bought regularly. We left out liners with frequent complaints about curling, strong chemical smells or residue, and any flagged as frequently returned.
+We looked for liners that suit kitchen cabinets: easy to cut, non-adhesive, simple to clean and good at keeping items from sliding. Our Best Overall pick has a long, proven track record in real kitchens. We left out liners prone to curling, strong chemical smells or residue.
 
 ## Which Shelf Liner Should You Buy?
 

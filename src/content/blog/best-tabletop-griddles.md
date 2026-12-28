@@ -19,7 +19,7 @@ tags:
   - Blackstone 22 inch
 faq:
   - question: "What is the best tabletop griddle?"
-    answer: "For most people, the Blackstone 1666 22-inch tabletop griddle is the best choice. It has two burners, a large cooking area for its size, a rear grease system and thousands of strong owner ratings. If rust is your main worry, the Weber Slate 17-inch is built to resist it."
+    answer: "For most people, the Blackstone 1666 22-inch tabletop griddle is the best choice. It has two burners, a large cooking area for its size and a rear grease system. If rust is your main worry, the Weber Slate 17-inch is built to resist it."
   - question: "Can I use a tabletop griddle on an apartment balcony?"
     answer: "Often not. Many fire codes and leases ban propane cylinders on balconies of multi-unit buildings, especially anything bigger than a 1-pound canister. Check your lease and local fire rules first. If propane isn't allowed, an electric griddle is the safer option."
   - question: "How big a tabletop griddle do I need?"
@@ -38,7 +38,7 @@ A full-size griddle station takes up as much room as a grill cart. On a small pa
 
 A tabletop griddle sits on any sturdy outdoor table, packs away into a cupboard, and still turns out smash burgers, pancakes, fried rice and cheesesteaks.
 
-**The short version:** the [Blackstone 1666 22-Inch Tabletop Griddle](https://www.amazon.com/Blackstone-1666-Tabletop-Griddle-Stainless/dp/B076MFM8LX/?tag=kitchenpot-20) is the best tabletop griddle for most people. It has two burners, room for a family meal, a simple rear grease system, and a 4.7-star rating from more than 6,800 buyers. If you live somewhere damp and hate fighting rust, get the Weber Slate 17-inch instead.
+**The short version:** the [Blackstone 1666 22-Inch Tabletop Griddle](https://www.amazon.com/Blackstone-1666-Tabletop-Griddle-Stainless/dp/B076MFM8LX/?tag=kitchenpot-20) is the best tabletop griddle for most people. It has two burners, room for a family meal and a simple rear grease system. If you live somewhere damp and hate fighting rust, get the Weber Slate 17-inch instead.
 
 ## Our Picks at a Glance
 
@@ -60,7 +60,6 @@ A tabletop griddle sits on any sturdy outdoor table, packs away into a cupboard,
 - **Burners:** 2 stainless steel H-burners, independently controlled
 - **Output:** 24,000 BTU
 - **Fuel:** 1-pound propane canister (adapter hose for a 20-pound tank sold separately)
-- **Rating:** 4.7 stars from more than 6,800 ratings
 
 The Blackstone 22-inch is the tabletop griddle most people end up with, and for good reason. It's big enough to cook breakfast for four in one go, small enough to fit on a patio table, and simple to run.
 
@@ -75,7 +74,6 @@ Like any carbon steel griddle, it needs seasoning before first use and a thin co
 - Large cooking area for a tabletop model
 - Two independent heat zones
 - Rear grease management
-- Very well rated by thousands of owners
 
 **What could be better:**
 
@@ -309,7 +307,7 @@ For more layout ideas, [small outdoor kitchen ideas](/blog/small-outdoor-kitchen
 
 ## How We Chose
 
-We compared tabletop griddles on cooking area, number of burners, heat output, cooktop material, grease management, portability, and verified owner ratings. We favored griddles that are regularly bought and well reviewed, and weighed known issues like uneven heat and rust. We left out the Blackstone 17-inch model with a hood because it's already covered in our portable grill guide. For the best overall pick, we required at least 4.3 stars from at least 500 ratings.
+We compared tabletop griddles on cooking area, number of burners, heat output, cooktop material, grease management, portability and how well they hold up over time. We weighed known issues like uneven heat and rust. We left out the Blackstone 17-inch model with a hood because it's already covered in our portable grill guide.
 
 ## Which Tabletop Griddle Should You Buy?
 

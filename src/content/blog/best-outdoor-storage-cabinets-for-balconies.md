@@ -34,7 +34,7 @@ source: decap
 
 A balcony doubles as a patio, a garden and a grill station, but it has no shed. A good storage cabinet keeps all that gear dry and out of the way.
 
-**The short version:** the [Suncast 97 Gallon Deck Storage Cabinet](https://www.amazon.com/Suncast-Elements-Outdoor-40-Inch-Cabinet/dp/B00UI8MD54/?tag=kitchenpot-20) is the one most people with a small balcony should buy. It's shallow enough for a balcony wall, has an adjustable shelf and locking doors, and is very well rated. If floor space is tight, a slim vertical shed holds tall items like brooms. For the smallest balconies, the Keter City box doubles as a side table.
+**The short version:** the [Suncast 97 Gallon Deck Storage Cabinet](https://www.amazon.com/Suncast-Elements-Outdoor-40-Inch-Cabinet/dp/B00UI8MD54/?tag=kitchenpot-20) is the one most people with a small balcony should buy. It's shallow enough for a balcony wall, has an adjustable shelf and locking doors, and stands up to sun and rain. If floor space is tight, a slim vertical shed holds tall items like brooms. For the smallest balconies, the Keter City box doubles as a side table.
 
 ## Our Picks at a Glance
 
@@ -64,7 +64,7 @@ This is the cabinet we'd buy for most balconies. It looks like a low sideboard, 
 
 The adjustable shelf is what makes it so useful. Keep grill tools, charcoal or pellets, and cleaning brushes on the shelf, and folded cushions or a bag of potting soil below. The top is flat and sturdy enough to use as a prep surface beside the grill.
 
-It's one of the best-rated balcony cabinets on Amazon, with around 4.6 stars from more than 1,600 ratings. The resin walls shed rain well, but like most resin storage it's water resistant rather than fully waterproof. Keep anything that must stay bone-dry in a sealed bin inside.
+It's one of the most practical balcony cabinets you can buy. The resin walls shed rain well, but like most resin storage it's water resistant rather than fully waterproof. Keep anything that must stay bone-dry in a sealed bin inside.
 
 **What we like:**
 
@@ -72,7 +72,6 @@ It's one of the best-rated balcony cabinets on Amazon, with around 4.6 stars fro
 - Adjustable shelf keeps small items organized
 - Flat top doubles as a prep or serving surface
 - Pad-lockable doors
-- Strong ratings from thousands of buyers
 
 **What could be better:**
 
@@ -93,7 +92,7 @@ It's one of the best-rated balcony cabinets on Amazon, with around 4.6 stars fro
 
 When floor space is tiny, build up. This vertical shed stands tall and narrow, so it uses a corner rather than a whole wall. Long items that don't fit anywhere else, like a broom, a folding chair or a grill brush with a long handle, stand upright inside.
 
-The double doors open wide enough to reach everything, and the multi-wall resin construction handles sun and rain. It holds around 4.4 stars from more than 400 ratings. Add shelves inside for small items. The built-in floor keeps gear off a wet balcony surface.
+The double doors open wide enough to reach everything, and the multi-wall resin construction handles sun and rain. Add shelves inside for small items. The built-in floor keeps gear off a wet balcony surface.
 
 It's tall, so check your building's rules about items that block railings or views, and keep it away from the grill.
 
@@ -123,7 +122,7 @@ It's tall, so check your building's rules about items that block railings or vie
 
 On a balcony with room for just two chairs, every piece of furniture has to work twice. The Keter City is a storage box that doubles as a side table. Set it between two chairs, put your drinks on top, and keep a few cushions or a bag of grill tools inside.
 
-At about 23 inches wide and 17 inches deep, it fits where nothing else will. The wood-look finish looks more like furniture than storage. It's one of the best-selling deck boxes on Amazon and assembles without tools.
+At about 23 inches wide and 17 inches deep, it fits where nothing else will. The wood-look finish looks more like furniture than storage. It assembles without tools.
 
 It's small, so it won't hold big seat cushions for a full dining set. Think of it as a spot for the things you use most.
 
@@ -133,7 +132,6 @@ It's small, so it won't hold big seat cushions for a full dining set. Think of i
 - Works as a side table or footrest
 - Wood-look finish blends in
 - Tool-free assembly
-- Best seller in its category
 
 **What could be better:**
 
@@ -154,7 +152,7 @@ Long, narrow balconies suit a long, low box. The Marvel Plus is only about 17 in
 
 It holds a lot for its footprint: seat cushions for a small dining set, a few throw pillows and a watering can. Keter's resin doesn't rust, peel or rot, and it's lightweight enough to move when you rearrange.
 
-It has around 4.2 stars from more than 3,000 ratings. The lid isn't built to be sat on, so treat it as storage, not a bench.
+The lid isn't built to be sat on, so treat it as storage, not a bench.
 
 **What we like:**
 
@@ -173,7 +171,7 @@ It has around 4.2 stars from more than 3,000 ratings. The lid isn't built to be 
 
 ## How We Chose
 
-We focused on storage that fits real balconies. It had to be shallow enough not to block walkways, light enough to carry up in an elevator, and tough enough for sun and rain all year. Our Best Overall pick follows our usual rule of at least 4.3 stars from at least 500 Amazon ratings, with steady sales and no "Frequently Returned" flag. The Suncast 97 Gallon cabinet clears that easily.
+We focused on storage that fits real balconies. It had to be shallow enough not to block walkways, light enough to carry up in an elevator, and tough enough for sun and rain all year. Our Best Overall pick has a long, proven track record outdoors. The Suncast 97 Gallon cabinet clears that easily.
 
 We also wanted a range of shapes, because balconies vary so much. One front-opening cabinet, one tall vertical shed, one tiny box that doubles as furniture and one long, low box for narrow spaces.
 

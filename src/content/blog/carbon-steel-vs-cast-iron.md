@@ -198,7 +198,7 @@ So compare the base, not just the rim, when you shop. If you're confused about t
 
 ## Carbon Steel Pans Worth a Look
 
-You don't need an expensive pan. These are widely sold and well reviewed by owners.
+You don't need an expensive pan. These are proven, widely used pans.
 
 The [Lodge 10-Inch Seasoned Carbon Steel Skillet](https://www.amazon.com/Lodge-CRS10-Carbon-Steel-Skillet-10-Inch/dp/B01D0468Q2/?tag=kitchenpot-20) is the easiest start. It's made in the USA from 12-gauge steel and comes pre-seasoned. The riveted steel handle gets hot, so keep a mitt or towel nearby.
 

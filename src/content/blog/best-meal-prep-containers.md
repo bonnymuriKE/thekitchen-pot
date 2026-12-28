@@ -37,7 +37,7 @@ Meal prep only works if your containers keep up. Lids that crack, plastic that s
 
 Good containers seal tight, stack neatly and handle the fridge, freezer, microwave and dishwasher every single week.
 
-**The short version:** the Pyrex Freshlock 5-pack is the best meal prep container set for most people. It's sturdy glass with airtight locking lids, holds a full 4-cup meal, and stacks neatly in the fridge. For separated meals, the Pyrex Glass Meal Box adds a divider. Rubbermaid Brilliance is the best plastic option for carrying lunches. PrepNaturals is best if you want to bake right in the container, and Bentgo Prep is the best budget set for prepping in bulk.
+**The short version:** the [Pyrex Freshlock 5-pack](https://www.amazon.com/Pyrex-Containers-BPA-Free-Dishwasher-Microwave/dp/B0BLPBV2MW/?tag=kitchenpot-20) is the best meal prep container set for most people. It's sturdy glass with airtight locking lids, holds a full 4-cup meal, and stacks neatly in the fridge. For separated meals, the Pyrex Glass Meal Box adds a divider. Rubbermaid Brilliance is the best plastic option for carrying lunches. PrepNaturals is best if you want to bake right in the container, and Bentgo Prep is the best budget set for prepping in bulk.
 
 ## Our Picks at a Glance
 
@@ -66,14 +66,13 @@ Pyrex has made glass bakeware and storage for generations, and the Freshlock lin
 
 The 4-cup square size fits a full lunch or dinner portion, from a grain bowl to a serving of chili with rice. Square containers also use fridge space better than round ones and stack neatly. The glass doesn't stain or hold smells, so last week's curry won't flavor this week's salad.
 
-Each lid has a write-and-erase label area for the date and contents. The set has a 4.7-star average from more than 2,000 ratings and sells thousands of units a month. Amazon marks it as an Overall Pick, which means it's highly rated, bought often and rarely returned.
+Each lid has a write-and-erase label area for the date and contents.
 
 **What we like:**
 
 - Airtight, leakproof locking lids
 - Glass that won't stain or hold odors
 - Square shape stacks efficiently
-- Rarely returned, steady seller
 
 **What could be better:**
 
@@ -93,7 +92,7 @@ If you like your rice and curry kept apart until lunchtime, this divided version
 
 The rectangular shape fits easily in a bag and in the fridge. The lids lock tight and seal well enough for sauces. Because the divider is glass, it doesn't warp or stain over time the way plastic dividers can.
 
-It's an Amazon Overall Pick for divided glass containers and sells over a thousand sets a month. It's a smart buy for people who prep the same main-and-side meal every day.
+It's a smart choice for divided glass containers. It's a smart buy for people who prep the same main-and-side meal every day.
 
 **What we like:**
 
@@ -120,7 +119,7 @@ Rubbermaid Brilliance looks like glass but weighs a fraction as much, which make
 
 The lids have built-in vents, so you can microwave without removing them and without splatter. Latches on both sides lock the lid down and keep it leakproof. Each container has two compartments, and the 2.85-cup size is right for a lunch portion.
 
-It's one of the best-selling food storage sets on Amazon, with thousands bought every month. It's a great option for kids' lunches, commuters and anyone who's broken a glass container on a hard floor.
+It's a proven, practical food storage set. It's a great option for kids' lunches, commuters and anyone who's broken a glass container on a hard floor.
 
 **What we like:**
 
@@ -145,7 +144,7 @@ It's one of the best-selling food storage sets on Amazon, with thousands bought 
 
 Borosilicate glass handles temperature changes better than standard glass, which is why it's used for lab equipment. For meal prep, that means you can bake a portion of lasagna or roasted vegetables right in the container, then cool it, snap on the lid and refrigerate it.
 
-The 30 oz size is generous for a full meal, and the rectangular shape fits a sandwich or a burrito. The four-latch lids lock on securely. PrepNaturals has been a popular meal prep brand for years and sells over a thousand of these sets each month.
+The 30 oz size is generous for a full meal, and the rectangular shape fits a sandwich or a burrito. The four-latch lids lock on securely. PrepNaturals has been a trusted meal prep brand for years.
 
 Always let the glass cool before freezing, and thaw it before putting it in a hot oven.
 
@@ -174,7 +173,7 @@ When you prep a lot of meals at once, cost adds up fast. Bentgo Prep gives you t
 
 The containers are thicker than disposable takeout boxes and are made to be reused for months. Three sections help with portion control, with one large space for a main and two smaller ones for sides. Custom-fit lids snap on firmly and the containers nest when empty.
 
-Bentgo is one of the most popular lunch and meal prep brands on Amazon, and this set sells over a thousand units a month across its colors. It's a great choice for families, fitness meal prep or anyone filling the freezer in bulk.
+Bentgo is one of the best-known lunch and meal prep brands. It's a great choice for families, fitness meal prep or anyone filling the freezer in bulk.
 
 **What we like:**
 

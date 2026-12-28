@@ -116,7 +116,7 @@ Finally, look at how the handle is attached. **Full tang** means the blade metal
 
 ## How We Chose
 
-No test kitchen here, so the shortlist comes from three things: manufacturer and retailer specs for blade shape, head size and handle construction; independent testing on what blade geometry works; and the patterns that show up in verified owner reviews, especially complaints about handles loosening or blades being too stiff to be useful.
+No test kitchen here, so the shortlist comes from three things: manufacturer and retailer specs for blade shape, head size and handle construction; independent testing on what blade geometry works; and common long-term weak points, especially handles loosening or blades being too stiff to be useful.
 
 ## 1. HaSteeL 2-Pack Fish Spatula Turner: Best Overall
 
@@ -147,7 +147,7 @@ The practical reason to choose this version over a wooden-handled one is the dis
 
 **Who should buy it:** Anyone replacing a drawer full of warped plastic turners with one set that handles cast iron, stainless and the grill. It pairs naturally with a [cast iron skillet](/blog/lodge-cast-iron-skillet-review/) and with stainless cookware you already preheat properly.
 
-Worth skimming the [owner reviews for this set](https://www.amazon.com/HaSteeL-2-Pack-Fish-Spatula-Turner-Set/product-reviews/B07V3JVQZT/?tag=kitchenpot-20) before you buy, mostly to look at the buyer photos. They are the quickest way to see how thin the front edge really is, which is the one thing listings never show you clearly.
+They are the quickest way to see how thin the front edge really is, which is the one thing listings never show you clearly.
 
 [Check Price on Amazon](https://www.amazon.com/HaSteeL-2-Pack-Fish-Spatula-Turner-Set/dp/B07V3JVQZT/?tag=kitchenpot-20)
 

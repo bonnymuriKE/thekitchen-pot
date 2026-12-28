@@ -112,7 +112,7 @@ The handles are dual riveted, with silicone over stainless steel. That gives you
 
 Rachael Ray says to hand wash this set. The site lists it as not dishwasher safe, so plan on a quick sink wash after dinner. Our guide to [cleaning a ceramic or nonstick pan](/blog/how-to-clean-ceramic-pan/) covers the gentle routine that keeps coatings slick longer.
 
-Owner reviews on the [Rachael Ray Cucina reviews page](https://www.amazon.com/Rachael-Ray-Cucina-Nonstick-Cookware-Set/product-reviews/B00JYHNNYK/?tag=kitchenpot-20) are worth a scroll before you buy. Read them for how the coating holds up over time.
+Read them for how the coating holds up over time.
 
 **What we like:**
 

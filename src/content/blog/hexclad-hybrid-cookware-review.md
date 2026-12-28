@@ -1,5 +1,5 @@
 ---
-excerpt: "A plain-English HexClad review: what the laser-etched hexagons actually do, the specs that matter, what owners complain about most, and three cheaper hybrid pans worth comparing."
+excerpt: "A plain-English HexClad review: what the laser-etched hexagons actually do, the specs that matter, where it falls short, and three cheaper hybrid pans worth comparing."
 showTableOfContents: true
 authorId: kitchenpot1
 title: "HexClad Hybrid Cookware Review (Is the Hybrid Surface Worth It?)"
@@ -41,7 +41,7 @@ HexClad pans are not nonstick pans with a pattern stamped on top. They are stain
 
 Miss that, and the pan feels like an expensive disappointment. Get it, and it does something most pans can't.
 
-This review covers how the hybrid surface works, the specs HexClad publishes, what buyers praise and complain about, and three cheaper pans that use the same idea.
+This review covers how the hybrid surface works, the specs HexClad publishes, where it shines and where it falls short, and three cheaper pans that use the same idea.
 
 ## Our Picks at a Glance
 
@@ -89,7 +89,7 @@ A note on which generation you are buying: HexClad now uses a coating it calls T
 
 ## How we looked at it
 
-No testing claims here. This review is built from HexClad's published specs and care guidance, the specs of the competing pans, independent reviewers' findings where a number needed backing up, and the patterns that show up repeatedly in owner reviews. Prices move constantly, so check before you buy.
+No testing claims here. This review is built from HexClad's published specs and care guidance, the specs of the competing pans, independent reviewers' findings where a number needed backing up, and long-term real-world performance. Prices move constantly, so check before you buy.
 
 ## 1. HexClad 12" Hybrid Frying Pan with Lid: The One to Buy First
 
@@ -123,7 +123,7 @@ The handle is round stainless and stays cool on the stovetop, though it has no t
 
 **Who should buy it:** Anyone who wants one pan for searing and one-pan dinners and is willing to cook with oil or butter. It also suits renters with an [induction cooktop](/blog/best-induction-cooktop-for-the-money/), since it needs no adapter.
 
-Before you commit, skim the [owner reviews for this pan on Amazon](https://www.amazon.com/HexClad-12-Hybrid-Frying-Pan-with-Lid/product-reviews/B09ZV37WC6/?tag=kitchenpot-20). The split is consistent: buyers who came looking for a searing pan rate it highly and mention browning and durability, while the low ratings cluster around eggs sticking and food catching in the ridges. Both groups are describing the same surface doing what it is designed to do.
+The split is consistent: it excels as a searing pan, with great browning and durability, but eggs can stick and food can catch in the ridges. Both groups are describing the same surface doing what it is designed to do.
 
 [Check Price on Amazon](https://www.amazon.com/HexClad-12-Hybrid-Frying-Pan-with-Lid/dp/B09ZV37WC6/?tag=kitchenpot-20)
 

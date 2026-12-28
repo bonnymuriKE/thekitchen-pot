@@ -113,7 +113,7 @@ Pick one spot, usually on top of or beside the mini fridge, and keep everything 
 
 A [small cutting board](/blog/best-cutting-board/) and a couple of [airtight food storage containers](/blog/best-airtight-food-storage-containers/) keep things tidy and pest-free. [Glass vs plastic food storage containers](/blog/glass-vs-plastic-food-storage-containers/) explains which is safer in the microwave.
 
-One tool that earns its place on almost every dorm shelf is the [Rapid Ramen Cooker Deluxe](https://www.amazon.com/Rapid-Microwavable-Cookware-Instant-Dishwasher/dp/B094RD9BHP/?tag=kitchenpot-20). It's a microwave-safe, dishwasher-safe container shaped to fit two packs of noodles, with a fill line so the water never boils over. It's also great for pasta, oatmeal and soup. It's rated 4.7 stars by more than 23,000 buyers.
+One tool that earns its place on almost every dorm shelf is the [Rapid Ramen Cooker Deluxe](https://www.amazon.com/Rapid-Microwavable-Cookware-Instant-Dishwasher/dp/B094RD9BHP/?tag=kitchenpot-20). It's a microwave-safe, dishwasher-safe container shaped to fit two packs of noodles, with a fill line so the water never boils over. It's also great for pasta, oatmeal and soup.
 
 ![Bowl of noodles and vegetables eaten with chopsticks](/images/blog/dorm-room-cooking-noodles.webp)
 

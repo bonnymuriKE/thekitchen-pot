@@ -60,11 +60,11 @@ That gives the coffee a heavy, velvety body that paper filters strip away, so th
 - **Flavor:** Rich, full-bodied and complex, with spice and dark chocolate
 - **Best for:** Anyone who wants a reliable, bold French press coffee
 
-Major Dickason's is Peet's most famous coffee, and it's one of the best-selling dark roasts in the US. It blends beans from Latin America and Indonesia into a heavy, rich coffee with a long, spicy finish.
+Major Dickason's is Peet's most famous coffee and a classic American dark roast. It blends beans from Latin America and Indonesia into a heavy, rich coffee with a long, spicy finish.
 
 That heavy body is exactly what French press does best. The metal filter keeps all the oils in the cup, so you get a thick, smooth coffee that stands up to milk and cream. Even brewed black, it's rich without being harsh.
 
-It's easy to buy, with thousands of high ratings on Amazon and frequent Subscribe & Save discounts.
+It's easy to buy, with frequent Subscribe & Save discounts.
 
 **What we like:**
 

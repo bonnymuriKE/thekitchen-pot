@@ -111,7 +111,7 @@ A serrated blade tears through crusty bread and thick cuts happily. For paper-th
 
 ## How we picked
 
-We compared published blade diameters, motor wattage, drive type, thickness range and removable parts, weighted toward cleaning access, since a slicer you dread cleaning is a slicer you stop using. We also looked for recurring themes in verified owner reviews and left out anything discontinued.
+We compared published blade diameters, motor wattage, drive type, thickness range and removable parts, weighted toward cleaning access, since a slicer you dread cleaning is a slicer you stop using. We also looked for long-term weak points and left out anything discontinued.
 
 ## Comparison table
 
@@ -138,7 +138,7 @@ The 240-watt belt-driven motor is the part you feel. The belt cushions the shock
 
 The blade lifts out for cleaning, which matters more than it sounds. A slicer you cannot take apart gets wiped instead of washed, and wiping does not reach the back face of the blade. Set the thickness plate to zero, unplug, and remove the blade with the tool provided.
 
-Recurring themes in [owner reviews on Amazon](https://www.amazon.com/BESWOOD250-10-inch-Electric-Slicer/product-reviews/B01AQH636Q/?tag=kitchenpot-20) cluster around the same two points: buyers consistently describe it as heavier and more solid than they expected, and the complaints that do show up are about the size and weight of the thing rather than how it cuts. Plan a permanent home for it before you order.
+It's heavier and more solid than most home slicers, and its only real drawback is its size and weight rather than how it cuts. Plan a permanent home for it before you order.
 
 **What we like:**
 

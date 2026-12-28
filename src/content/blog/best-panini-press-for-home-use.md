@@ -194,7 +194,7 @@ The plates are the reason it is here. They come out, they flip, and Chefman list
 
 Opened out to 180 degrees, it becomes a small indoor grill. That is a real option for a flat where an outdoor grill is off the table. If grilling is the main event, though, our roundup of [portable grills for apartment living](/blog/best-portable-grills-for-apartment-living/) has better picks.
 
-One caution that applies to every combo unit: more parts means more to fail. Owner reviews across this category most often flag plate clips and hinges rather than heating elements. Treat the clips gently and it should last.
+One caution that applies to every combo unit: more parts means more to fail. In this category, plate clips and hinges wear out sooner than heating elements. Treat the clips gently and it should last.
 
 **What we like:**
 

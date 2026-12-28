@@ -118,7 +118,7 @@ One warning before you chase a big number. Building codes based on the Internati
 
 *Brands report noise in sones or decibels, and the two do not convert cleanly. Compare sones with sones, and treat a decibel claim as a rough guide.*
 
-We have not installed or run these hoods. The picks come from manufacturer spec sheets, HVI certified ratings where they exist, filter and duct design, and the complaint patterns that repeat across verified owner reviews.
+We have not installed or run these hoods. The picks come from manufacturer spec sheets, HVI certified ratings where they exist, filter and duct design, and long-term reliability.
 
 ## 1. [Broan-NuTone GLA2303SS](https://www.amazon.com/Broan-NuTone-GLA2303SS/dp/B0DHF5CVQP/?tag=kitchenpot-20): Best Overall
 

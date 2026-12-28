@@ -39,7 +39,7 @@ Most coffee makers are built for a family of six. If you brew two mugs a morning
 
 A small drip coffee maker brews just enough, then tucks under a low cabinet.
 
-**The short version:** For the best coffee from a small machine, get the [Zojirushi Zutto 5-Cup Drip Coffeemaker](https://www.amazon.com/Zojirushi-EC-DAC50-Zutto-5-Cup-Coffeemaker/dp/B000EPLK6O/?tag=kitchenpot-20). It has a removable water tank and a built-in water filter. On a budget, the [Mr. Coffee 5-Cup Mini Brew Switch](https://www.amazon.com/Mr-Coffee-2129512-5-Cup-Switch/dp/B08QD33PZ2/?tag=kitchenpot-20) is one of Amazon's best-selling coffee makers and does the basics well. If you only ever drink one mug, the [Hamilton Beach The Scoop](https://www.amazon.com/Hamilton-Beach-47620-Single-Serve-Coffee/dp/B0B94Q9WKN/?tag=kitchenpot-20) brews a single cup from grounds with no pods.
+**The short version:** For the best coffee from a small machine, get the [Zojirushi Zutto 5-Cup Drip Coffeemaker](https://www.amazon.com/Zojirushi-EC-DAC50-Zutto-5-Cup-Coffeemaker/dp/B000EPLK6O/?tag=kitchenpot-20). It has a removable water tank and a built-in water filter. On a budget, the [Mr. Coffee 5-Cup Mini Brew Switch](https://www.amazon.com/Mr-Coffee-2129512-5-Cup-Switch/dp/B08QD33PZ2/?tag=kitchenpot-20) does the basics well. If you only ever drink one mug, the [Hamilton Beach The Scoop](https://www.amazon.com/Hamilton-Beach-47620-Single-Serve-Coffee/dp/B0B94Q9WKN/?tag=kitchenpot-20) brews a single cup from grounds with no pods.
 
 ## What Counts as a Small Coffee Maker?
 
@@ -122,7 +122,7 @@ Note that the steel carafe is not insulated. It still sits on a warming plate, s
 - Stainless carafe that will not shatter
 - Auto shutoff after 30 minutes
 - Reusable filter, no paper needed
-- Long-running model with thousands of ratings
+- Long-running, proven model
 
 **What to know before you buy:**
 
@@ -145,7 +145,7 @@ The KRUPS takes up the least counter depth of the drip machines here, at under 6
 
 The stainless front looks sharper than most budget brewers, which matters in a studio where the kitchen is part of the living room. Our [kitchenette ideas](/blog/kitchenette-ideas/) show how to keep a visible kitchen looking calm. A simple on and off button keeps it easy to use, and the drip-free carafe pours cleanly.
 
-It is a very popular machine with tens of thousands of ratings. Owners note that it brews best with a full scoop of coffee per cup, so do not skimp on grounds.
+It's a proven, popular machine. It brews best with a full scoop of coffee per cup, so do not skimp on grounds.
 
 **What we like:**
 
@@ -172,7 +172,7 @@ It is a very popular machine with tens of thousands of ratings. Owners note that
 
 Programmable coffee makers are usually big. This one fits a full timer into a 5-cup body. Set it the night before and coffee is ready when you wake up, which is the easiest morning upgrade a small kitchen can get.
 
-The carafe has ounce markings as well as cup marks, so you know exactly how much water you pour in. Auto shutoff turns it off after brewing for safety and power savings. It is an Amazon's Choice pick with thousands of ratings.
+The carafe has ounce markings as well as cup marks, so you know exactly how much water you pour in. Auto shutoff turns it off after brewing for safety and power savings.
 
 It is a little deeper than the KRUPS and Zojirushi. Measure if your counter is shallow.
 
@@ -199,18 +199,18 @@ It is a little deeper than the KRUPS and Zojirushi. Measure if your counter is s
 - **Features:** Grab-a-Cup auto pause, lift-and-clean filter basket, water window
 - **Filter:** Paper basket filters, sold separately
 
-This is one of the best-selling coffee makers on Amazon, with more than 30,000 ratings. It costs very little, brews two 12-ounce mugs, and has a simple switch. Grab-a-Cup auto pause lets you pour before it finishes.
+It's a proven, compact coffee maker. It costs very little, brews two 12-ounce mugs, and has a simple switch. Grab-a-Cup auto pause lets you pour before it finishes.
 
 It stands only about 7 inches tall, so it slides under the lowest cabinets and even onto a shelf. That makes it a good fit for [RV kitchens](/blog/rv-kitchen-organization-ideas/) and [tiny house kitchens](/blog/tiny-house-kitchen-ideas/), where overhead space is tight. It is deeper front to back than the others, though, so measure your counter depth.
 
-Owners point out two small things. Paper filters are not included, so buy a pack of small basket filters with it. And the lid hinges on the side, which some left-handed users find awkward to fill.
+Two small things are worth knowing. Paper filters are not included, so buy a pack of small basket filters with it. And the lid hinges on the side, which some left-handed users find awkward to fill.
 
 **What we like:**
 
 - Very low price
 - Only about 7 inches tall
 - Auto pause
-- Huge owner base with high ratings
+- Proven, long-running design
 
 **What to know before you buy:**
 

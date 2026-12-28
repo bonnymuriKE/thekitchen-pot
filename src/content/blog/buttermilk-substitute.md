@@ -113,7 +113,7 @@ Kefir is a fermented milk drink that's already thin and tangy, so it's the close
 
 If you bake with buttermilk often, powdered buttermilk is the most convenient option. It keeps in the pantry or fridge for months, so you never have to buy a carton for half a cup.
 
-The [Hoosier Hill Farm Buttermilk Powder](https://www.amazon.com/Hoosier-Hill-Farm-Buttermilk-Powder/dp/B00V3M8XRG/?tag=kitchenpot-20) is an Amazon's Choice pick with thousands bought every month. It's gluten-free and made from real buttermilk solids. Most bakers whisk the powder into the dry ingredients and add water with the wet ingredients, which avoids clumps. Follow the jar's directions for the ratio.
+The [Hoosier Hill Farm Buttermilk Powder](https://www.amazon.com/Hoosier-Hill-Farm-Buttermilk-Powder/dp/B00V3M8XRG/?tag=kitchenpot-20) is the one we keep in the pantry. It's gluten-free and made from real buttermilk solids. Most bakers whisk the powder into the dry ingredients and add water with the wet ingredients, which avoids clumps. Follow the jar's directions for the ratio.
 
 Store the jar tightly closed after opening. Moisture makes it clump.
 

@@ -36,7 +36,7 @@ Pellet grills used to mean a huge barrel on legs that took over half the patio. 
 
 That makes them a great fit for small yards, townhouse patios and decks where a full-size smoker won't fit.
 
-**The short version:** the Pit Boss 150PPS Mahogany Tabletop is the best pellet grill for small spaces. It's compact, sears better than most small pellet grills thanks to its flame broiler, and it's rated 4.5 stars by more than 680 Amazon buyers. For more control and a lower price, pick the Z Grills 200A. If you have room for a slim full-size grill, the Z Grills 450A is the best value.
+**The short version:** the [Pit Boss 150PPS](https://www.amazon.com/PIT-BOSS-10697-Pellet-Mahogany/dp/B08Y66479M/?tag=kitchenpot-20) Mahogany Tabletop is the best pellet grill for small spaces. It's compact and sears better than most small pellet grills thanks to its flame broiler. For more control and a lower price, pick the Z Grills 200A. If you have room for a slim full-size grill, the Z Grills 450A is the best value.
 
 ## Our Picks at a Glance
 
@@ -60,7 +60,6 @@ That makes them a great fit for small yards, townhouse patios and decks where a 
 - **Temperature range:** 180°F to 500°F
 - **Searing:** Slide-plate flame broiler for direct flame
 - **Hopper:** 5 pounds
-- **Rating:** 4.5 stars from more than 680 ratings
 - **Warranty:** 5 years
 
 The Pit Boss 150PPS packs a lot into a tabletop grill. The cooking area holds about a dozen burgers, more than most grills this size. It sits on a sturdy table or a tailgate and stores in a garage corner when you're done.
@@ -76,7 +75,6 @@ The hopper is small, so long smokes need a refill or two.
 - Flame broiler for searing
 - Large cooking area for its size
 - Strong 5-year warranty
-- Well-reviewed and regularly bought
 
 **What could be better:**
 
@@ -149,7 +147,6 @@ The cooking area is the smallest here. It's ideal for one or two people, or for 
 - **Legs:** Fold flat for storage and transport
 - **Controller:** Digital Arc controller
 - **Hopper:** 8 pounds
-- **Rating:** 4.4 stars from more than 750 ratings
 
 The Tailgater 20 is a full-height grill that folds down. Its legs collapse, so it rolls into a shed or garage corner and stands back up when you're ready to cook. That makes it a good fit for small patios where you don't want a grill sitting out all year.
 
@@ -177,11 +174,10 @@ It's heavier than the tabletop models at about 60 pounds. Folded, it still needs
 - **Hopper:** 15 pounds
 - **Controller:** PID controller with meat probe
 - **Extras:** Foldable front shelf
-- **Rating:** 4.4 stars from more than 6,300 ratings
 
 If you have room for a small cart grill, the ZPG-450A is the most cooking space you'll get in a compact footprint. It's narrower than most full-size pellet grills, with a foldable front shelf instead of wide side tables.
 
-The 459-square-inch area handles a full brisket flat, a couple of pork shoulders or dinner for six. The 15-pound hopper runs for many hours, so it's the best choice here for long weekend smokes. It's also one of the most-reviewed pellet grills on Amazon, with thousands of happy owners.
+The 459-square-inch area handles a full brisket flat, a couple of pork shoulders or dinner for six. The 15-pound hopper runs for many hours, so it's the best choice here for long weekend smokes. It's also one of the most proven pellet grills you can buy.
 
 At about 84 pounds, it isn't portable. It needs a permanent spot on a patio or deck.
 
@@ -305,11 +301,11 @@ These won't match true low-and-slow pellet smoke, but they come close for everyd
 
 ## How We Chose
 
-We compared compact pellet grills on cooking area, footprint, hopper size, temperature control, searing ability, build and verified owner ratings. We favored grills that are regularly bought and well reviewed, with steady temperature control and sturdy construction, and we left out models with patterns of controller failures or rust complaints. For the best overall pick, we required at least 4.3 stars from at least 500 ratings.
+We compared compact pellet grills on cooking area, footprint, hopper size, temperature control, searing ability, build and how well they hold up over time. We favored grills with steady temperature control and sturdy construction, and we left out models with patterns of controller failures or rust.
 
 ## Which Pellet Grill Should You Buy?
 
-For most small spaces, the [Pit Boss 150PPS](https://www.amazon.com/PIT-BOSS-10697-Pellet-Mahogany/dp/B08Y66479M/?tag=kitchenpot-20) is the best all-round choice. It's compact, well reviewed and sears better than other small pellet grills. Choose the Z Grills 200A for tight budgets and precise control, or the Traeger Ranger for low-and-slow smoking for one or two. Pick the Tailgater 20 if you want a grill that folds away, or the Z Grills 450A if you have room for a slim cart and cook for a crowd.
+For most small spaces, the [Pit Boss 150PPS](https://www.amazon.com/PIT-BOSS-10697-Pellet-Mahogany/dp/B08Y66479M/?tag=kitchenpot-20) is the best all-round choice. It's compact, proven and sears better than other small pellet grills. Choose the Z Grills 200A for tight budgets and precise control, or the Traeger Ranger for low-and-slow smoking for one or two. Pick the Tailgater 20 if you want a grill that folds away, or the Z Grills 450A if you have room for a slim cart and cook for a crowd.
 
 For more on outdoor cooking safety, the [National Fire Protection Association](https://www.nfpa.org/education-and-research/home-fire-safety/grilling) has grilling safety basics, and the [USDA](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart) lists safe minimum cooking temperatures.
 

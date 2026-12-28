@@ -8,8 +8,8 @@ author: Boniface Muriuki
 image: ""
 coverAsin: B0050DLDJE
 coverAlt: "A 7-inch santoku knife with a granton blade and black handle"
-excerpt: "A santoku is a short, light Japanese all-purpose knife that handles vegetables, meat and fish. These five picks cover a top-rated Swiss workhorse, a premium Damascus blade, an all-steel classic, hard Japanese steel at a fair price and a compact santoku for small hands."
-description: "The best santoku knives for everyday prep: a top-rated Swiss workhorse, premium Damascus steel, an all-steel classic, hard Japanese steel and a small pick."
+excerpt: "A santoku is a short, light Japanese all-purpose knife that handles vegetables, meat and fish. These five picks cover a well-made Swiss workhorse, a premium Damascus blade, an all-steel classic, hard Japanese steel at a fair price and a compact santoku for small hands."
+description: "The best santoku knives for everyday prep: a well-made Swiss workhorse, premium Damascus steel, an all-steel classic, hard Japanese steel and a small pick."
 seo: "The best santoku knives: Victorinox Swiss Classic, Shun Classic, Global G-80, HOSHANHO 7-inch and Shun Premier 5.5-inch, plus santoku vs chef's knife and care tips."
 category: Kitchenware
 tags:
@@ -39,7 +39,7 @@ That shape makes it quick and easy for everyday slicing and dicing.
 
 If your knife skills lean toward up-and-down chopping rather than rocking, a santoku may feel more natural in your hand.
 
-**The short version:** the Victorinox Swiss Classic 7-inch Santoku is the best overall, with a sharp granton blade and a grippy handle at a fair price. Choose the Shun Classic for a premium Damascus blade, or the Global G-80 for a light, all-steel design. The HOSHANHO 7-inch brings very hard Japanese steel at a good price, and the Shun Premier 5.5-inch is a compact santoku for small hands and small boards.
+**The short version:** the [Victorinox Swiss Classic 7-inch Santoku](https://www.amazon.com/Victorinox-182201-0-Santoku-Knife-Silver/dp/B0050DLDJE/?tag=kitchenpot-20) is the best overall, with a sharp granton blade and a grippy handle at a fair price. Choose the Shun Classic for a premium Damascus blade, or the Global G-80 for a light, all-steel design. The HOSHANHO 7-inch brings very hard Japanese steel at a good price, and the Shun Premier 5.5-inch is a compact santoku for small hands and small boards.
 
 ## Our Picks at a Glance
 
@@ -68,7 +68,7 @@ Victorinox knives are a fixture in restaurant kitchens because they're sharp, to
 
 The handle is light and grippy, even when wet. Because the steel is a little softer than Japanese steel, it's less likely to chip and easy to bring back with a honing rod or pull-through sharpener.
 
-With thousands of ratings and a 4.8-star average, it's one of the highest-rated santokus on Amazon.
+It's one of the finest santokus at its price.
 
 **What we like:**
 

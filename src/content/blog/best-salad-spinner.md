@@ -36,7 +36,7 @@ Wet lettuce is the reason so many homemade salads taste flat. Water dilutes the 
 
 A salad spinner fixes that in about ten seconds, and it's useful for herbs, berries and even pasta too.
 
-**The short version:** the OXO Good Grips Salad Spinner is the best salad spinner for most kitchens. Its one-handed pump spins greens dry fast, the brake stops it instantly, and it's one of Amazon's best-selling kitchen tools. Choose the OXO Glass Salad Spinner if you want to serve from the bowl, or the OXO Little Salad and Herb Spinner for one or two people. The Zyliss Easy Spin suits anyone who prefers a pull cord.
+**The short version:** the [OXO Good Grips Salad Spinner](https://www.amazon.com/OXO-Good-Grips-Salad-Spinner/dp/B00004OCKR/?tag=kitchenpot-20) is the best salad spinner for most kitchens. Its one-handed pump spins greens dry fast, and the brake stops it instantly. Choose the OXO Glass Salad Spinner if you want to serve from the bowl, or the OXO Little Salad and Herb Spinner for one or two people. The Zyliss Easy Spin suits anyone who prefers a pull cord.
 
 ## Our Picks at a Glance
 
@@ -59,7 +59,7 @@ A salad spinner fixes that in about ten seconds, and it's useful for herbs, berr
 - **Dishwasher-safe:** Bowl and basket, top rack
 - **Extras:** Non-slip base, lid comes apart for cleaning
 
-The OXO Good Grips spinner is the most popular salad spinner on Amazon, bought by thousands of people every month, and it's easy to see why. You press the soft knob on top and the basket spins fast, and each press keeps it going. When you're done, a brake button stops it instantly so you can lift out the greens.
+The OXO Good Grips spinner is the salad spinner most kitchens should own, and it's easy to see why. You press the soft knob on top and the basket spins fast, and each press keeps it going. When you're done, a brake button stops it instantly so you can lift out the greens.
 
 The large bowl holds a whole head of lettuce or a big batch of kale for meal prep. A non-slip base keeps it steady on the counter while you pump, and the knob locks down flat for storage so it stacks in a cabinet. The basket doubles as a colander, and the clear bowl works as a serving bowl.
 
@@ -109,7 +109,7 @@ The extra weight keeps it steady while you pump. The trade-off is that it's heav
 - **Size:** Compact for small cabinets
 - **Best for:** One or two people, herbs, berries
 
-Not everyone needs a spinner big enough for a family salad. The Little Salad and Herb Spinner is a smaller version of OXO's best seller, perfect for a side salad for two, a bunch of cilantro or a pint of berries. It's one of Amazon's best-selling salad spinners in its own right.
+Not everyone needs a spinner big enough for a family salad. The Little Salad and Herb Spinner is a smaller version of OXO's classic, perfect for a side salad for two, a bunch of cilantro or a pint of berries.
 
 It fits in a small cabinet, takes less counter space while you use it, and still has the same easy pump and brake. If you live alone or in a small apartment, this is the size you'll actually reach for.
 
@@ -136,7 +136,7 @@ It fits in a small cabinet, takes less counter space while you use it, and still
 
 The Zyliss Easy Spin uses a pull cord instead of a pump. You pull the handle a few times and the basket spins up quickly, which some people find easier than pressing down, especially with smaller hands. The handle folds down and clips into place, so the lid stays flat for storage.
 
-Zyliss's AquaVent basket has ridges that spread greens out for better drying. It has a solid 4.4-star rating from thousands of reviews. Pull cords wear faster than pumps over years of use, but it's a good pick if you prefer this style or need a low-profile lid.
+Zyliss's AquaVent basket has ridges that spread greens out for better drying. Pull cords wear faster than pumps over years of use, but it's a good pick if you prefer this style or need a low-profile lid.
 
 **What we like:**
 

@@ -37,7 +37,7 @@ Most spice collections start with a few jars and slowly take over a cabinet. Bef
 
 A good spice rack fixes that by putting every label in view. The trick is choosing one that fits the space you actually have.
 
-**The short version:** the SpaceAid Spice Drawer Organizer is the best spice rack for most kitchens. It turns one drawer into a four-tier display and comes with 28 matching glass jars and labels. If your spices live in a cabinet, the SpaceAid pull-out rack makes narrow gaps useful, and the YouCopia SpiceStack fits deeper shelves. For the counter, the Kamenstein revolving rack comes filled with spices. The SpaceAid wall rack frees up shelf space, and the Copco 3-tier shelf is the simplest low-cost fix.
+**The short version:** the [SpaceAid Spice Drawer Organizer](https://www.amazon.com/SpaceAid-Organizer-Seasoning-Kitchen-Drawers/dp/B09GB35JP1/?tag=kitchenpot-20) is the best spice rack for most kitchens. It turns one drawer into a four-tier display and comes with 28 matching glass jars and labels. If your spices live in a cabinet, the SpaceAid pull-out rack makes narrow gaps useful, and the YouCopia SpiceStack fits deeper shelves. For the counter, the Kamenstein revolving rack comes filled with spices. The SpaceAid wall rack frees up shelf space, and the Copco 3-tier shelf is the simplest low-cost fix.
 
 ## Our Picks at a Glance
 
@@ -70,14 +70,12 @@ What sets it apart is the full kit. You get 28 matching square glass jars with a
 
 Measure before you buy. The tray needs a drawer at least 13 inches wide, 17.5 inches deep and about 3 inches tall inside. SpaceAid also makes narrower and wider versions if your drawer is a different size.
 
-It carries a 4.8-star average from more than 5,000 ratings and sells a couple of thousand units a month. Amazon also marks it as an Overall Pick, which means it's rated highly, bought often and rarely returned.
 
 **What we like:**
 
 - Every label visible from above
 - Comes with 28 matching glass jars
 - Labels and chalk marker included
-- Rarely returned, steady seller
 
 **What could be better:**
 
@@ -97,7 +95,7 @@ If you're starting a spice collection from scratch, this revolving rack is the e
 
 The polished stainless steel tower spins smoothly, so you can turn it to find what you need without lifting jars. It takes up less than 8 inches of counter space, which makes it a fit for small kitchens.
 
-Keep it away from the stove and sunny windows, since heat and light fade spices. A corner of the counter or a pantry shelf works well, and it pairs nicely with other [countertop organization ideas](/blog/countertop-organization-ideas-for-a-small-kitchen/). It has a 4.6-star average from more than 16,000 ratings and sells thousands of units every month.
+Keep it away from the stove and sunny windows, since heat and light fade spices. A corner of the counter or a pantry shelf works well, and it pairs nicely with other [countertop organization ideas](/blog/countertop-organization-ideas-for-a-small-kitchen/).
 
 **What we like:**
 
@@ -124,7 +122,7 @@ Every kitchen has a narrow strip of cabinet space that's too small for plates or
 
 The idea is simple. Instead of reaching into the back of a cabinet, you slide a drawer out and see every jar from the side. Standard store bottles and most glass spice jars fit, and the included labels stick to the front panel so you know which drawer holds what.
 
-It's made of sturdy steel and slides on smooth rails. You can screw the base down so it doesn't shift, or leave it freestanding. More sliding options for pots, lids and cleaning supplies are in these [pull-out cabinet organizers](/blog/best-pull-out-cabinet-organizers/). Check that your cabinet is at least 12 inches tall inside before you order. It holds a 4.6-star average from more than 2,500 ratings, with over a thousand bought each month.
+It's made of sturdy steel and slides on smooth rails. You can screw the base down so it doesn't shift, or leave it freestanding. More sliding options for pots, lids and cleaning supplies are in these [pull-out cabinet organizers](/blog/best-pull-out-cabinet-organizers/). Check that your cabinet is at least 12 inches tall inside before you order.
 
 **What we like:**
 
@@ -151,7 +149,7 @@ Deep cabinets swallow spices. You put a jar at the back and forget it's there. T
 
 Each drawer holds eight bottles, and the dividers adjust to fit tall or wide jars, including most standard store bottles. Because the drawers stack vertically, the rack uses the height of a cabinet rather than its depth. It comes with 104 labels.
 
-The SpiceStack is made from sturdy plastic and doesn't need tools or screws. Measure your cabinet height and depth first, since it needs room to tilt each drawer forward. It carries a 4.7-star rating from more than 1,800 buyers and sells several hundred units a month.
+The SpiceStack is made from sturdy plastic and doesn't need tools or screws. Measure your cabinet height and depth first, since it needs room to tilt each drawer forward.
 
 **What we like:**
 
@@ -178,7 +176,7 @@ When drawers and shelves are already full, go vertical. This SpaceAid rack mount
 
 It comes with 28 square glass jars, a big sheet of labels, a chalk marker and a small funnel for refilling. The three tiers keep jars in a single row each, so every label faces out. The white finish blends into most kitchens.
 
-Before mounting it on a cabinet door, check that the door has room to close with the jars in place. A pantry door or a bare wall near the prep area is usually easier. If you like the idea of using door space, there are more [cabinet door organizers](/blog/best-cabinet-door-organizer/) for wraps, lids and cleaning supplies. It has a 4.8-star average from more than 9,000 ratings.
+Before mounting it on a cabinet door, check that the door has room to close with the jars in place. A pantry door or a bare wall near the prep area is usually easier. If you like the idea of using door space, there are more [cabinet door organizers](/blog/best-cabinet-door-organizer/) for wraps, lids and cleaning supplies.
 
 **What we like:**
 
@@ -201,11 +199,11 @@ Before mounting it on a cabinet door, check that the door has room to close with
 - **Surface:** Non-skid lining on each step
 - **Best for:** A quick, low-cost fix for any shelf
 
-Sometimes the simplest fix is the right one. This Copco step shelf raises each row of jars a little higher than the one in front, so you can read the labels at the back of a cabinet. It's been around for years and remains one of the best-selling spice organizers on Amazon.
+Sometimes the simplest fix is the right one. This Copco step shelf raises each row of jars a little higher than the one in front, so you can read the labels at the back of a cabinet. It's been around for years and remains a smart spice organizer.
 
 The non-skid lining keeps jars from sliding when you pull one out. It also works for cans, sauces and baking supplies in a pantry, or for skincare in a bathroom. There's nothing to assemble.
 
-It's the cheapest pick here and the easiest to try. If your cabinet is wider than 15 inches, buy two and set them side by side. Amazon lists it as an Overall Pick, with thousands bought every month.
+It's the cheapest pick here and the easiest to try. If your cabinet is wider than 15 inches, buy two and set them side by side.
 
 **What we like:**
 

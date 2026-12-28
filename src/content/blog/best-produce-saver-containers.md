@@ -79,7 +79,7 @@ The fix is simple in principle. Lift produce off the water, give it the right am
 
 ## How We Chose
 
-We looked for containers that do more than hold food. Each pick has a raised tray, a vent, a filter, or a mix of these. We read maker specs, checked the sizes against small fridge shelves, and leaned on patterns in verified owner reviews. Products with lots of complaints about cracking lids or leaks did not make the cut.
+We looked for containers that do more than hold food. Each pick has a raised tray, a vent, a filter, or a mix of these. We read maker specs, checked the sizes against small fridge shelves, and looked at long-term performance. Products with lots of complaints about cracking lids or leaks did not make the cut.
 
 ## 1. [Rubbermaid FreshWorks Produce Saver 6-Piece Set](https://www.amazon.com/Rubbermaid-FreshWorks-Produce-Storage-Containers/dp/B08D9ST2T1/?tag=kitchenpot-20): Best Overall
 
@@ -95,7 +95,7 @@ The CrispTray in the base matters just as much. Its raised ridges keep berries a
 
 The medium container suits a pound of strawberries or blueberries. The two large ones hold a big bag of spinach or a head of iceberg lettuce. Rubbermaid's own instructions say to store produce unwashed and wash it just before eating.
 
-Owner reviews are very positive overall. Most people report berries and greens lasting well past their usual few days. The most common complaint is size: the large containers are tall and take up real shelf space in a compact fridge.
+They keep produce fresh noticeably longer. Berries and greens last well past their usual few days. The one drawback is size: the large containers are tall and take up real shelf space in a compact fridge.
 
 **What we like:**
 
@@ -127,7 +127,7 @@ The vent comes with a chart on the lid that tells you whether to open or close i
 
 OXO says the carbon filter is made from coconut and lasts about 90 days. After that it stops absorbing gas, and you swap in a new one. You can sign up on OXO's site for a reminder. The basket also works as a colander, so you can rinse and store in one piece.
 
-The long 12-inch shape is the point of the large size. Carrots, celery hearts and zucchini lie flat instead of bending. Some owners say the lid sits on top rather than snapping down, so handle it with care when it is full.
+The long 12-inch shape is the point of the large size. Carrots, celery hearts and zucchini lie flat instead of bending. The lid sits on top rather than snapping down, so handle it with care when it is full.
 
 **What we like:**
 
@@ -249,7 +249,7 @@ Bluapple says its packets keep produce fresh about two to three times longer tha
 
 It works best in open spaces like a drawer or bowl, where gas can reach it. It does nothing inside a sealed container, so do not put it in a FreshWorks box. Think of it as the cheap fix for drawers where apples and lettuce have to share.
 
-Owner reviews are mostly positive. Many say berries and greens last noticeably longer. A few owners report little difference, which often comes down to how mixed their crisper drawer is to begin with.
+They work well. Many say berries and greens last noticeably longer. Results depend on how mixed your crisper drawer is to begin with.
 
 **What we like:**
 

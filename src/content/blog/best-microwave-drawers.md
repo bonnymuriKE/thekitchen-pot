@@ -118,9 +118,9 @@ At 15 inches tall, it suits a standard base cabinet opening. Check the cutout di
 
 ## How We Chose
 
-Microwave drawers are a specialty appliance. Far fewer people buy them than countertop microwaves, so none has the thousands of Amazon ratings you see on everyday models. Our usual rule is that a Best Overall pick needs at least 4.3 stars from at least 500 Amazon ratings. No microwave drawer meets that bar on Amazon. So for this category, we looked at each model's track record across major appliance retailers. We also weighed how long it has been on sale and how common it is in real kitchens.
+Microwave drawers are a specialty appliance. Far fewer people buy them than countertop microwaves, so we leaned on build quality, brand support and installation fit. For this category, we looked at each model's track record across major appliance retailers. We also weighed how long it has been on sale and how common it is in real kitchens.
 
-The Sharp SMD2470ASY wins on that measure. It's the longest-running and most widely installed drawer, it's sold by almost every appliance retailer, and owners consistently praise its ease of use. We also checked that both picks are standard 24-inch sizes, use regular 120-volt power and come from brands that sell replacement parts in the US.
+The Sharp SMD2470ASY wins on that measure. It's the longest-running and most widely installed drawer, it's sold by almost every appliance retailer, and it's very easy to use. We also checked that both picks are standard 24-inch sizes, use regular 120-volt power and come from brands that sell replacement parts in the US.
 
 We left out drawers that are hard to find on Amazon, models that have been discontinued, and premium drawers that cost several times more without adding much for a small kitchen.
 
@@ -229,7 +229,7 @@ Finally, check for anything behind the cabinet: plumbing, gas lines or ducts can
 
 Freeing the counter changes how a small kitchen feels. The spot where the microwave used to sit becomes prep space, a place for a coffee maker, or simply clear counter. Many people find the kitchen looks bigger and calmer. If you're looking for more ways to open up the room, [make a small kitchen look bigger](/blog/make-a-small-kitchen-look-bigger/) has ideas that pair well with a hidden microwave.
 
-The drawer also changes routines. Reheating lunch, softening butter or warming milk happens below the counter, right where you work. Many owners say they use the microwave more, not less, because it's easier to reach.
+The drawer also changes routines. Reheating lunch, softening butter or warming milk happens below the counter, right where you work. You'll likely use the microwave more, not less, because it's easier to reach.
 
 ## Energy Use
 

@@ -197,7 +197,7 @@ This is the narrow sibling of the 7000 Series. At about 5.3 inches wide, it slid
 
 You trade some range for the small size. It comes with three discs, and the batch is smaller.
 
-Owner reviews show a clear pattern. Most problems trace back to flour and liquid amounts, and buyers who measure carefully report much better pasta. You can read the [owner reviews of the Philips Viva Compact](https://www.amazon.com/Philips-HR2371-05-Compact-Collection/product-reviews/B01MCYJN9X/?tag=kitchenpot-20) to see the patterns yourself.
+There's a clear pattern. Most problems trace back to flour and liquid amounts, and buyers who measure carefully report much better pasta.
 
 **What we like:**
 

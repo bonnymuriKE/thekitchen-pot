@@ -35,7 +35,7 @@ source: decap
 
 A moka pot makes strong, rich coffee on the stove in about five minutes. It costs a fraction of an espresso machine, takes up almost no counter space and lasts for years.
 
-**The short version:** the Bialetti Moka Express is the best moka pot for most people. It's the original design, makes excellent coffee and is the top seller in its category. Choose the Bialetti Venus for induction cooktops, the GROSCHE Milano for a comfortable, stylish all-rounder, the Primula Classic on a budget, and the Bialetti Brikka if you want crema.
+**The short version:** the [Bialetti Moka Express](https://www.amazon.com/Bialetti-275-06-Express-6-Cup-Espresso/dp/B00004RFRU/?tag=kitchenpot-20) is the best moka pot for most people. It's the original design and makes excellent coffee. Choose the Bialetti Venus for induction cooktops, the GROSCHE Milano for a comfortable, stylish all-rounder, the Primula Classic on a budget, and the Bialetti Brikka if you want crema.
 
 ## Our Picks at a Glance
 
@@ -64,7 +64,7 @@ The Bialetti Moka Express is the original moka pot, designed in 1933 and still m
 
 It's simple to use and very forgiving. Fill the base with water to the valve, add finely ground coffee to the funnel, screw it together and heat it until the coffee gurgles into the top. The result is strong, full-bodied coffee that works on its own or as a base for milk drinks.
 
-It's the number one best seller in moka pots on Amazon, with thousands of pots sold every month and tens of thousands of high ratings. Replacement gaskets and filters are cheap and easy to find, so one pot can last for decades.
+It's the moka pot that started it all. Replacement gaskets and filters are cheap and easy to find, so one pot can last for decades.
 
 **What we like:**
 
@@ -91,7 +91,7 @@ If you cook on induction, the Bialetti Venus is the moka pot to get. It's made f
 
 Stainless steel is also tougher than aluminum. It won't discolor, doesn't react with coffee, and can be cleaned with mild soap. The curved shape looks modern, and the flip-up lid and spout make pouring easy.
 
-The Venus holds an Amazon's Choice badge and a 4.4 to 4.6-star rating across tens of thousands of ratings. It comes in 4-, 6- and 10-cup sizes.
+It comes in 4-, 6- and 10-cup sizes.
 
 **What we like:**
 
@@ -118,7 +118,7 @@ The GROSCHE Milano is a great choice if you want a moka pot that looks good on t
 
 It brews just like a classic moka pot, with strong, rich coffee in a few minutes. GROSCHE also supports clean-water projects with each sale, which many buyers like.
 
-It's an Amazon's Choice pick with a 4.4-star rating from more than 24,000 buyers. A stainless steel Milano Steel version is available if you need induction.
+A stainless steel Milano Steel version is available if you need induction.
 
 **What we like:**
 
@@ -145,7 +145,7 @@ The Primula Classic costs less than most moka pots but still makes strong, rich 
 
 It's made from cast aluminum that heats evenly, with a heat-resistant handle and a flip-up lid. It's simple, light and easy to take camping.
 
-The Primula sells thousands of units a month and has a 4.4-star rating from more than 31,000 buyers, making it the second best-selling moka pot on Amazon. It's an easy, low-risk way to try stovetop espresso.
+It's an easy, low-risk way to try stovetop espresso.
 
 **What we like:**
 
@@ -170,7 +170,7 @@ The Primula sells thousands of units a month and has a 4.4-star rating from more
 
 Regular moka pots don't make crema, the golden foam on top of espresso. The Bialetti Brikka is different. A special pressure valve holds back the coffee until pressure builds, then releases it in a rush, creating a layer of crema that looks much closer to café espresso.
 
-It takes a bit more care to use. Follow the water line exactly and use the right grind, and the results are impressive. It has a 4.1-star rating from more than 8,000 buyers, with most complaints coming from people who didn't follow the instructions.
+It takes a bit more care to use. Follow the water line exactly and use the right grind, and the results are impressive. Most problems come from not following the instructions.
 
 **What we like:**
 
@@ -321,7 +321,7 @@ A moka pot also makes a great gift for coffee lovers. A Bialetti and a bag of fr
 
 ## The Bottom Line
 
-The Bialetti Moka Express is the best moka pot for most kitchens. It's the original design, makes rich, reliable coffee, and is the top seller with excellent ratings. Choose the Bialetti Venus for induction cooktops and easy cleaning, or the GROSCHE Milano for comfort and style. The Primula Classic has the lowest price, and the Bialetti Brikka adds crema to your stovetop espresso.
+The Bialetti Moka Express is the best moka pot for most kitchens. It's the original design and makes rich, reliable coffee. Choose the Bialetti Venus for induction cooktops and easy cleaning, or the GROSCHE Milano for comfort and style. The Primula Classic has the lowest price, and the Bialetti Brikka adds crema to your stovetop espresso.
 
 ## Related Guides
 

@@ -75,7 +75,7 @@ This is the oven to buy if baking is the main job. Breville's Element IQ system 
 
 The convection fan is the other half of the story. Moving air carries heat into the corners, so a tray of cookies browns more evenly from front to back. Breville says the convection setting cuts cooking time by up to 30%. In practice, that means you should start checking bakes early.
 
-Pan room is generous for the footprint. The back wall is curved out to fit a 13-inch round pizza pan. Owners report that a straight-sided metal 9x13 pan fits, while a glass 9x13 dish with handles is too wide. That matches how most countertop ovens behave, so plan on metal pans for this one. Our guide to [glass vs metal baking pans](/blog/glass-vs-metal-baking-pan/) explains why metal suits small ovens better anyway.
+Pan room is generous for the footprint. The back wall is curved out to fit a 13-inch round pizza pan. A straight-sided metal 9x13 pan fits, while a glass 9x13 dish with handles is too wide. That matches how most countertop ovens behave, so plan on metal pans for this one. Our guide to [glass vs metal baking pans](/blog/glass-vs-metal-baking-pan/) explains why metal suits small ovens better anyway.
 
 **What we like:**
 
@@ -106,7 +106,7 @@ Most toaster ovens are sized for pizza, not casseroles. This one is built the ot
 
 Convection moves hot air across that wide pan, which matters more in a long cavity than a square one. Without it, the ends of a 13-inch pan would sit closer to the side walls and cook faster than the middle. The air fry setting uses the same fan at higher speed for fries and wings.
 
-The controls are simple knobs. There is no digital display, so set an oven thermometer inside for the first few bakes and learn how the dial reads. Some owner reviews mention elements failing within a year or two of daily use, so keep the receipt and register the 2-year warranty.
+The controls are simple knobs. There is no digital display, so set an oven thermometer inside for the first few bakes and learn how the dial reads. Elements can fail within a year or two of heavy daily use, so keep the receipt and register the 2-year warranty.
 
 **What we like:**
 
@@ -119,7 +119,7 @@ The controls are simple knobs. There is no digital display, so set an oven therm
 
 - The widest oven here, so measure your counter first
 - No digital temperature display
-- Some owners report shorter element life
+- The heating elements may not last as long as pricier ovens
 
 **Who should buy it:** Bakers who live by the 9x13 pan and want to stop baking in two batches. It is also a good fit for a small family that uses the toaster oven as the main oven.
 

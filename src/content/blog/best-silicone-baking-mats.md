@@ -62,7 +62,7 @@ Silpat is the original nonstick baking mat, first made for professional pastry k
 
 A fiberglass mesh core wrapped in high-quality silicone spreads heat evenly, so cookies brown consistently from edge to center. Sticky foods like caramel, meringue and roasted vegetables lift off easily without grease or spray. The mat lies flat without curling and fits standard half sheet pans exactly.
 
-It's one of the most highly rated baking mats on Amazon, with a strong average from thousands of buyers.
+It's one of the best baking mats you can buy.
 
 **What we like:**
 
@@ -92,7 +92,7 @@ You get two half-sheet mats for less than the price of one premium mat. They rel
 
 Having two mats means you can load one tray while the other bakes. They're also handy for roasting, kneading dough and as a nonstick surface for sticky jobs.
 
-With tens of thousands of Amazon ratings and a high average, they're one of the most popular mats available.
+They're a proven baking staple.
 
 **What we like:**
 
@@ -120,7 +120,7 @@ Macarons need perfectly even circles so the halves match. These mats have printe
 
 They also work as regular baking mats for cookies, choux pastry and roasted foods. The guides help with piping meringues, small cookies and even pancakes.
 
-They have a very large number of Amazon ratings with a high average.
+They're a proven baking staple.
 
 **What we like:**
 

@@ -56,7 +56,7 @@ A small kitchen can't hold a full cookware set. The good news is that one well-c
 - **Oven safe:** to 500°F
 - **Cooktops:** gas, electric, induction
 
-A braiser is a wide, shallow pot with a heavy lid. It's the most useful shape you can own in a small kitchen. It's wide enough to sear chicken thighs like a skillet, deep enough for a stew or pasta sauce, and attractive enough to go straight to the table. Lodge's version is affordable for enameled cast iron and holds a 4.7-star rating from about 9,000 buyers, with thousands sold every month.
+A braiser is a wide, shallow pot with a heavy lid. It's the most useful shape you can own in a small kitchen. It's wide enough to sear chicken thighs like a skillet, deep enough for a stew or pasta sauce, and attractive enough to go straight to the table. Lodge's version is affordable for enameled cast iron.
 
 The enamel means no seasoning, no rust and no worries about cooking tomatoes or wine. Cast iron holds heat beautifully, so it browns evenly and keeps food warm once you serve. It goes from stovetop to oven, so you can sear, then braise or bake. Use it for shakshuka, risotto, braised chicken, a small lasagna, roasted vegetables, or even a small loaf of no-knead bread. The light enamel interior also lets you see how your food is browning, which makes it easier to cook well.
 
@@ -85,7 +85,7 @@ The enamel means no seasoning, no rust and no worries about cooking tomatoes or 
 
 If you want one pan that handles eggs, stir-fries, pasta and steamed vegetables, the PossiblePan is built for exactly that. It's deep like a sauté pan, wide like a skillet, and holds 4 quarts, enough to boil pasta or cook a one-pot chili for four. The steamer basket doubles as a strainer, so you can cook pasta and drain it without a colander.
 
-Ninja's NeverStick coating is made at higher temperatures than standard nonstick and is rated for high-heat searing and metal-tool use, which makes it tougher than most nonstick pans. It's also oven safe to 500°F, unusual for nonstick. It holds a 4.7-star rating on Amazon.
+Ninja's NeverStick coating is made at higher temperatures than standard nonstick and is rated for high-heat searing and metal-tool use, which makes it tougher than most nonstick pans. It's also oven safe to 500°F, unusual for nonstick.
 
 **What we like**
 
@@ -110,7 +110,7 @@ Ninja's NeverStick coating is made at higher temperatures than standard nonstick
 - **Oven safe:** to 450°F
 - **Cooktops:** all, including induction
 
-The Always Pan made the "one pan for everything" idea popular, and the 2.0 version fixes the original's biggest complaint by making it oven safe. It fries, sautés, steams, boils and bakes, and the spatula and steamer basket nest inside, so the whole kit stores as one piece. It's rated about 4.3 stars by more than 3,500 Amazon buyers.
+The Always Pan made the "one pan for everything" idea popular, and the 2.0 version fixes the original's biggest complaint by making it oven safe. It fries, sautés, steams, boils and bakes, and the spatula and steamer basket nest inside, so the whole kit stores as one piece.
 
 The ceramic coating is free of PTFE (the main chemical in traditional nonstick), which appeals if you prefer ceramic cookware. It works best at low to medium heat. At 2.6 quarts, it suits one or two people; Our Place also makes a larger 4-quart version for families.
 
@@ -264,7 +264,7 @@ A single good pan is a great first purchase for a first apartment, a dorm with a
 
 ## How We Chose
 
-We looked for pans that can truly replace a skillet, a saucepan and a Dutch oven or baking dish: wide, deep, lidded and oven safe. We weighed review volume with star rating and favored pans that many buyers have bought and rated highly. Our Best Overall pick meets our rule of at least 4.3 stars from at least 500 Amazon ratings and sells in large numbers every month. We left out pans with frequent complaints about coatings failing early or warping, and any flagged as frequently returned.
+We looked for pans that can truly replace a skillet, a saucepan and a Dutch oven or baking dish: wide, deep, lidded and oven safe. Our Best Overall pick has a long, proven track record in real kitchens. We left out pans known for coatings failing early or warping.
 
 ## Which Multi-Use Pan Should You Buy?
 

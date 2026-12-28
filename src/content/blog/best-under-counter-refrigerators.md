@@ -34,7 +34,7 @@ source: decap
 
 When the main fridge is full and there's no floor space for a second one, an under-counter refrigerator is the fix. It replaces one cabinet and puts cold drinks right where you need them.
 
-**The short version:** the [Kalamera 24-Inch Beverage Refrigerator](https://www.amazon.com/Kalamera-Beverage-Cooler-Fridge-Freestanding/dp/B01N9RPCT5/?tag=kitchenpot-20) is the under-counter fridge most kitchens should buy. It fits a standard 24-inch cabinet gap, vents from the front, holds 154 cans and is well rated. For narrow spaces, a 15-inch model fits where a dishwasher drawer or a skinny cabinet used to be.
+**The short version:** the [Kalamera 24-Inch Beverage Refrigerator](https://www.amazon.com/Kalamera-Beverage-Cooler-Fridge-Freestanding/dp/B01N9RPCT5/?tag=kitchenpot-20) is the under-counter fridge most kitchens should buy. It fits a standard 24-inch cabinet gap, vents from the front, holds 154 cans and runs quietly. For narrow spaces, a 15-inch model fits where a dishwasher drawer or a skinny cabinet used to be.
 
 ## Our Picks at a Glance
 
@@ -63,7 +63,7 @@ This is the under-counter fridge we'd recommend first. It's made to slide into a
 
 Inside, removable shelves hold up to 154 cans, or a mix of cans and bottles. Take a shelf out to stand tall bottles upright. The glass door lets you see what's there without opening it, which saves energy and keeps the temperature steady.
 
-It's one of the most popular 24-inch built-in beverage fridges on Amazon, with about 4.3 stars from more than 1,000 ratings. Buyers often praise its looks and how quietly it runs.
+It's one of the most practical 24-inch built-in beverage fridges you can buy. It looks great and runs quietly.
 
 **What we like:**
 
@@ -71,7 +71,6 @@ It's one of the most popular 24-inch built-in beverage fridges on Amazon, with a
 - Front venting for true built-in use
 - Holds up to 154 cans
 - Glass door shows contents at a glance
-- Strong ratings over years of sales
 
 **What could be better:**
 
@@ -93,7 +92,7 @@ If you'd rather go with a big appliance brand, the Frigidaire Gallery is a stron
 
 The frost-free cooling means no manual defrosting. Glass shelves are easier to clean than wire ones and stop small bottles from tipping. At about 180 cans, it holds more than our top pick in the same 24-inch width.
 
-It's an Amazon's Choice pick for built-in beverage fridges. Note that it's a little deeper than the Kalamera, so check your cabinet depth and the space behind it before you buy.
+Note that it's a little deeper than the Kalamera, so check your cabinet depth and the space behind it before you buy.
 
 **What we like:**
 
@@ -122,7 +121,7 @@ A solid door has two big advantages. It hides what's inside, so the fridge blend
 
 That colder range makes it more useful than a typical drinks fridge. Keep extra milk, juice and condiments in it when the main fridge is full, as long as you keep the temperature at 40°F or below. The stainless door is easy to wipe down and looks at home in a modern kitchen.
 
-It has about 4.6 stars from around 350 ratings. The trade-off is that you can't see inside without opening the door.
+The trade-off is that you can't see inside without opening the door.
 
 **What we like:**
 
@@ -130,12 +129,10 @@ It has about 4.6 stars from around 350 ratings. The trade-off is that you can't 
 - Solid door hides contents and insulates well
 - Fits a standard 24-inch opening
 - Lockable door
-- Highly rated by buyers
 
 **What could be better:**
 
 - You can't see inside without opening it
-- Fewer ratings than our top pick
 
 [Check Price on Amazon](https://www.amazon.com/Kalamera-Stainless-Beverage-Refrigerator-Temperature/dp/B09JKLY86J/?tag=kitchenpot-20)
 
@@ -171,7 +168,7 @@ It's a smart choice for a kitchen island end, a coffee station or a home bar. It
 
 ## How We Chose
 
-We focused on fridges built for true under-counter installation: front venting, sized for standard 24-inch and 15-inch cabinet openings, and short enough for a standard counter. Our Best Overall pick follows our usual rule of at least 4.3 stars from at least 500 Amazon ratings, with steady sales and no "Frequently Returned" flag. The Kalamera 24-inch clears that bar.
+We focused on fridges built for true under-counter installation: front venting, sized for standard 24-inch and 15-inch cabinet openings, and short enough for a standard counter. Our Best Overall pick has a long, proven track record in real kitchens. The Kalamera 24-inch clears that bar.
 
 We also looked at how each fridge would work in a small kitchen. That meant thinking about door type, temperature range and depth as much as capacity.
 

@@ -36,7 +36,7 @@ A regular dish rack eats a big piece of counter, and its drip tray needs emptyin
 
 Water drips straight into the sink, and the counter stays free for cooking.
 
-**The short version:** the Ohuhu Silicone Roll-Up Rack is the best over-the-sink dish rack for most small kitchens. It's well rated, holds heavy pans, won't scratch dishes and rolls into a drawer. Choose the ADBIU 2-Tier rack if you wash for a family and have open space above the sink. The OXO Extendable rack is a sturdy, rust-free frame, and the MECHEER Roll-Up costs the least.
+**The short version:** the [Ohuhu Silicone Roll-Up Rack](https://www.amazon.com/Ohuhu-Collapsible-Multipurpose-Silicone-Stainless/dp/B0836VYDRB/?tag=kitchenpot-20) is the best over-the-sink dish rack for most small kitchens. It holds heavy pans, won't scratch dishes and rolls into a drawer. Choose the ADBIU 2-Tier rack if you wash for a family and have open space above the sink. The OXO Extendable rack is a sturdy, rust-free frame, and the MECHEER Roll-Up costs the least.
 
 ## Our Picks at a Glance
 
@@ -59,7 +59,7 @@ Water drips straight into the sink, and the counter stays free for cooking.
 - **Weight limit:** About 100 pounds
 - **Storage:** Rolls up to fit in a drawer
 
-The Ohuhu roll-up rack is one of the best-rated over-the-sink racks on Amazon, with thousands of ratings at 4.7 stars. It's a simple design done well: solid steel rods wrapped completely in silicone, so plates and glasses don't slide or chip, and the rods never rust.
+The Ohuhu roll-up rack is one of the best over-the-sink racks you can buy. It's a simple design done well: solid steel rods wrapped completely in silicone, so plates and glasses don't slide or chip, and the rods never rust.
 
 Unroll it across your sink and it becomes a drying rack, a spot to rinse fruit and vegetables, or a trivet for a hot pan. When you're done, roll it up and tuck it in a drawer. The 15.4-inch depth is wide enough to bridge most standard sinks with room to spare on each edge.
 
@@ -67,7 +67,6 @@ Because the rods are solid rather than hollow, it holds heavy pots without saggi
 
 **What we like:**
 
-- Highly rated with thousands of reviews
 - Silicone coating protects dishes and won't rust
 - Holds heavy pots and pans
 - Doubles as a trivet and rinse rack
@@ -88,7 +87,7 @@ Because the rods are solid rather than hollow, it holds heavy pots without saggi
 
 If you cook every day for a family, a roll-up rack fills up fast. The ADBIU 2-Tier rack stands over the sink on four legs and gives you two full levels of drying space, with snap-on baskets for plates, bowls, cups, cutlery and cutting boards.
 
-The length and height both adjust, so it fits a wide range of sinks and clears most faucets. Because it stands on its own feet, there's nothing to screw into the wall, which makes it renter-friendly. The snap-on design means you can move baskets around to suit what you wash most. It's one of the best-selling over-sink frames on Amazon, bought by more than a thousand people a month.
+The length and height both adjust, so it fits a wide range of sinks and clears most faucets. Because it stands on its own feet, there's nothing to screw into the wall, which makes it renter-friendly. The snap-on design means you can move baskets around to suit what you wash most. It's a proven over-sink frame.
 
 Check the space above your sink before buying. You need enough height under the upper cabinet, and a tall gooseneck faucet may get in the way.
 
@@ -140,7 +139,7 @@ It holds less than the ADBIU two-tier rack, but it's tidier, lower and better su
 - **Storage:** Rolls up flat
 - **Best for:** Small sinks and tight budgets
 
-The MECHEER roll-up rack is one of Amazon's best-selling sink racks and costs very little. It works the same way as the Ohuhu: lay it across the sink, dry dishes on it, then roll it away.
+The MECHEER roll-up rack costs very little. It works the same way as the Ohuhu: lay it across the sink, dry dishes on it, then roll it away.
 
 The stainless steel rods are heat-resistant, so you can rest a hot pan on it straight from the stove. At 11.8 inches deep, it's slimmer than the Ohuhu, which suits narrow sinks and single-bowl sinks in apartments and RVs. Note that it isn't made for farmhouse sinks.
 
@@ -287,7 +286,7 @@ If you often wash for more people than your rack holds, rack dry the plates and 
 
 ## Which Over-the-Sink Dish Rack Should You Buy?
 
-For most small kitchens, the Ohuhu Silicone Roll-Up Rack is the best choice. It's well rated, protects dishes, holds heavy pans and rolls out of sight. Choose the ADBIU 2-Tier for big family loads if you have clear space above the sink. The OXO Extendable gives you a low, rust-free frame with plate slots, and the MECHEER Roll-Up is the cheapest option that still works well.
+For most small kitchens, the Ohuhu Silicone Roll-Up Rack is the best choice. It protects dishes, holds heavy pans and rolls out of sight. Choose the ADBIU 2-Tier for big family loads if you have clear space above the sink. The OXO Extendable gives you a low, rust-free frame with plate slots, and the MECHEER Roll-Up is the cheapest option that still works well.
 
 ## Related Guides
 

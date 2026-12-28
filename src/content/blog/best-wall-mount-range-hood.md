@@ -37,7 +37,7 @@ When your stove sits on an open wall, an under-cabinet hood won't work. A wall-m
 
 The right one keeps the kitchen clear without roaring like a jet engine.
 
-**The short version:** the Cosmo COS-63175S is the best wall-mount range hood for most kitchens, with 380 CFM, quiet operation, baffle filters and touch controls. The Empava 30-inch 400 CFM hood is a great-value alternative. The Hauslane WM-530 PRO is the most powerful pick, the Firegas converts easily to ductless, and the ZLINE KB brings a pro look.
+**The short version:** the [Cosmo COS-63175S](https://www.amazon.com/63175S-Convertible-additional-Chimney-Style-Permanent/dp/B01DN00K0S/?tag=kitchenpot-20) is the best wall-mount range hood for most kitchens, with 380 CFM, quiet operation, baffle filters and touch controls. The Empava 30-inch 400 CFM hood is a great-value alternative. The Hauslane WM-530 PRO is the most powerful pick, the Firegas converts easily to ductless, and the ZLINE KB brings a pro look.
 
 ## Our Picks at a Glance
 

@@ -37,7 +37,7 @@ Loose leaf tea tastes better than most tea bags, but brewing it usually means a 
 
 The best ones heat water to the exact temperature each tea needs, hold the leaves in a removable basket and keep the tea warm while you drink it.
 
-**The short version:** the Viante Alba is the best electric tea maker with infuser for most people. It's a glass kettle with temperature presets for different teas, a stainless steel infuser and no plastic touching the water. The Breville Tea Maker is the best fully automatic option, lowering and lifting the leaves for you. The Cuckoo glass kettle offers seven presets and long keep-warm, the BUYDEEM K2423 adds programs for herbal drinks, and the Chefman 1L is the best compact, budget pick.
+**The short version:** the [Viante Alba](https://www.amazon.com/Electric-Tea-Maker-Glass-Kettle-Temperature-Controls--Removable-infuser/dp/B0891TGY44/?tag=kitchenpot-20) is the best electric tea maker with infuser for most people. It's a glass kettle with temperature presets for different teas, a stainless steel infuser and no plastic touching the water. The Breville Tea Maker is the best fully automatic option, lowering and lifting the leaves for you. The Cuckoo glass kettle offers seven presets and long keep-warm, the BUYDEEM K2423 adds programs for herbal drinks, and the Chefman 1L is the best compact, budget pick.
 
 ## Our Picks at a Glance
 
@@ -66,7 +66,7 @@ The Viante Alba gets the basics right. It's a clear glass kettle with a removabl
 
 A big selling point is the materials. Every surface that touches the water is glass or stainless steel, with no plastic liner or spout. That matters to people who brew tea daily and want a clean taste.
 
-Lift out the infuser and it works as a regular kettle for coffee, oatmeal or instant noodles. It holds a 4.4-star average from more than 4,700 ratings and sells a couple of thousand units every month, making it one of the most popular tea makers on Amazon.
+Lift out the infuser and it works as a regular kettle for coffee, oatmeal or instant noodles. It's one of the most practical tea makers you can buy.
 
 **What we like:**
 
@@ -93,7 +93,7 @@ The Breville Tea Maker is the closest thing to a tea robot. You add loose leaves
 
 You can also set it to have tea ready when you wake up, and it keeps the tea warm for an hour. The glass jug and brushed stainless steel finish look good on any counter.
 
-It's expensive, but for serious tea drinkers who want perfect results with no effort, nothing else comes close. It has a 4.6-star average from more than 2,000 ratings, and Amazon marks it as an Overall Pick, meaning it's rarely returned.
+It's expensive, but for serious tea drinkers who want perfect results with no effort, nothing else comes close.
 
 **What we like:**
 
@@ -174,7 +174,7 @@ If you mostly brew tea for one or two and don't need temperature presets, the Ch
 
 The compact size suits small kitchens, dorms and offices. The lid lifts off completely for easy filling and cleaning, and boil-dry protection turns it off if it runs empty.
 
-There are no temperature settings, so let the water cool for a minute or two before steeping green or white tea. It's one of the best-selling kettles with an infuser on Amazon, with thousands bought every month.
+There are no temperature settings, so let the water cool for a minute or two before steeping green or white tea. It's a proven kettle with an infuser.
 
 **What we like:**
 

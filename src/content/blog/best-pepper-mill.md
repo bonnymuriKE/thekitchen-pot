@@ -133,7 +133,7 @@ One habit worth building: adjust the setting before you fill the hopper, or at l
 
 ## How we chose
 
-No first-hand testing here. These picks come from manufacturer specs and mechanism documentation, published findings from independent reviewers, warranty terms, and recurring themes in verified owner reviews. Anything we could not confirm from a primary source is left out.
+No first-hand testing here. These picks come from manufacturer specs and mechanism documentation, published findings from independent reviewers, warranty terms, and long-term reliability. Anything we could not confirm from a primary source is left out.
 
 ## 1. Cole & Mason Derwent Pepper Mill: Best Overall
 
@@ -146,7 +146,7 @@ This is the mill most kitchens should own. The Derwent pairs a carbon steel pepp
 
 The acrylic window solves a small but constant annoyance: you can see when you are running low instead of discovering it mid-recipe. Refilling means unscrewing the top cap, and the opening is wide enough to pour from a bag without a funnel.
 
-Owner reviews cluster around the same two things. The praise is about even, generous output and easy refilling compared with cheaper mills people replaced. The most common gripe is that the coarsest setting still is not coarse enough for anyone who wants a proper cracked-pepper crust. You can read the [customer review patterns for yourself](https://www.amazon.com/Cole-and-Mason-Derwent-Pepper-Mill/product-reviews/B003OICYZO/?tag=kitchenpot-20) before you commit.
+Two things stand out. The praise is about even, generous output and easy refilling compared with cheaper mills people replaced. The most common gripe is that the coarsest setting still is not coarse enough for anyone who wants a proper cracked-pepper crust.
 
 **What we like:**
 

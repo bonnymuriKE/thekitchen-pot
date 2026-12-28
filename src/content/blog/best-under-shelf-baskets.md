@@ -36,7 +36,7 @@ Most kitchen cabinet shelves leave a gap of empty air under the shelf above. An 
 
 No drilling, no tools. You slide the arms onto the shelf and fill the basket.
 
-**The short version:** the [Simple Houseware Under Shelf Basket, 2-Pack](https://www.amazon.com/Simple-Houseware-Under-Shelf-Basket/dp/B07K6TDCLT/?tag=kitchenpot-20) is the best under-shelf basket for most cabinets. It's sturdy, easy to slide on and one of Amazon's most popular under-shelf baskets, with a 4.4-star average. If your shelves are thick, choose the AmonHouseware model with adjustable arms.
+**The short version:** the [Simple Houseware Under Shelf Basket, 2-Pack](https://www.amazon.com/Simple-Houseware-Under-Shelf-Basket/dp/B07K6TDCLT/?tag=kitchenpot-20) is the best under-shelf basket for most cabinets. It's sturdy and easy to slide on. If your shelves are thick, choose the AmonHouseware model with adjustable arms.
 
 ## Our Picks at a Glance
 
@@ -70,7 +70,7 @@ Like any fixed-arm basket, it needs a shelf of normal thickness and a free front
 - Sturdy, tight wire grid
 - Two baskets in the pack
 - Easy to install and move
-- Popular, well-reviewed design
+- Proven design
 
 **What could be better:**
 
@@ -295,7 +295,7 @@ Under-shelf baskets fill up quickly. Once a month, take a minute to check what's
 
 ## How We Chose
 
-We compared under-shelf baskets on fit, shelf-thickness range, sturdiness, ease of installation, capacity and owner feedback. We favored designs that are regularly bought and well reviewed, and chose picks that cover different cabinets and needs. For the best overall pick, we required at least 4.3 stars from at least 500 ratings.
+We compared under-shelf baskets on fit, shelf-thickness range, sturdiness, ease of installation, capacity and owner feedback. We chose picks that cover different cabinets and needs.
 
 ## Which Under-Shelf Basket Should You Buy?
 

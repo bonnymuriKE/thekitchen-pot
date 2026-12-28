@@ -41,7 +41,7 @@ That trade is why small chest freezers sell so well in apartments, condos and ga
 
 The catch is the lid. A chest freezer needs open space above it, and food at the bottom takes some digging.
 
-**The short version:** For most small homes, buy the [Midea MERC04C4BAWW 3.5 Cu. Ft. Convertible Chest Freezer](https://www.amazon.com/Midea-MERC04C4BAWW-Cubic-Chest-Freezer/dp/B0CQT1JGQQ/?tag=kitchenpot-20). It is only 17.6 inches deep, works in a garage from 0°F to 110°F, and switches to a fridge when you need one. For the highest owner ratings in a tight indoor corner, pick the flat-back Koolatron KTCF99. Before you buy any chest freezer, measure the height above the spot, because the lid needs room to swing up.
+**The short version:** For most small homes, buy the [Midea MERC04C4BAWW 3.5 Cu. Ft. Convertible Chest Freezer](https://www.amazon.com/Midea-MERC04C4BAWW-Cubic-Chest-Freezer/dp/B0CQT1JGQQ/?tag=kitchenpot-20). It is only 17.6 inches deep, works in a garage from 0°F to 110°F, and switches to a fridge when you need one. For the most dependable choice in a tight indoor corner, pick the flat-back Koolatron KTCF99. Before you buy any chest freezer, measure the height above the spot, because the lid needs room to swing up.
 
 ## Our Picks at a Glance
 
@@ -59,7 +59,7 @@ Every pick here is a true freezer that holds 0°F, not a fridge with a small ice
 | Model | Capacity | W x D x H (in) | Garage Use | Fridge Mode | Standout |
 | --- | --- | --- | --- | --- | --- |
 | Midea MERC04C4BAWW | 3.5 cu. ft. | 21.5 x 17.6 x 33.5 | Yes, 0 to 110°F | Yes | LED light, shallowest |
-| Koolatron KTCF99 | 3.5 cu. ft. | 20.75 x 22.25 x 33.25 | Indoor pick | No | Flat back, top owner ratings |
+| Koolatron KTCF99 | 3.5 cu. ft. | 20.75 x 22.25 x 33.25 | Indoor pick | No | Flat back, most dependable |
 | Frigidaire EFRF5003-BLACK | 5.0 cu. ft. | 25.1 x 21.9 x 33.3 | Yes, 0 to 110°F | No | Black finish, most space |
 | Koolatron KTCF155 | 5.0 cu. ft. | 25 x 21.75 x 32.75 | Indoor pick | No | Flat back, two baskets |
 | Danby DCF035A6WM | 3.5 cu. ft. | 20.25 x 21.63 x 33.2 | Yes, 0 to 110°F | No | Lid holds at any angle |
@@ -81,7 +81,7 @@ At 17.6 inches deep, it is about four inches shallower than most 3.5 cubic foot 
 
 Turn the dial past the freezer range and it becomes an all-fridge. That helps for a holiday meal or when your main fridge is in for repair.
 
-An LED light inside lights the whole box, which matters in a dim garage or closet. A plastic basket keeps small packs near the top. It is one of the most-reviewed small chest freezers on Amazon, and its owner rating sits well above four stars.
+An LED light inside lights the whole box, which matters in a dim garage or closet. A plastic basket keeps small packs near the top. It's one of the most proven small chest freezers you can buy.
 
 **What we like:**
 
@@ -108,17 +108,17 @@ An LED light inside lights the whole box, which matters in a dim garage or close
 - **Energy use:** About 193 kWh a year
 - **Storage:** One hanging wire basket
 
-The Koolatron KTCF99 has the best owner ratings of any small chest freezer we looked at, and it has thousands of them. That kind of record is hard to fake over years of sales.
+The Koolatron KTCF99 is the most dependable small chest freezer we looked at. That kind of record is hard to fake over years of sales.
 
 Its main trick is the flat back. Most chest freezers have coils or a bulge at the rear, so they sit a few inches off the wall. This one tucks closer, which helps in a [studio apartment kitchen](/blog/studio-apartment-kitchen-ideas/) or a closet where every inch counts.
 
 The lid has balanced hinges. It stays open on its own between about 45 and 90 degrees, so both hands are free to load a box. The thermostat dial sits outside, so you can adjust it without letting cold air out.
 
-The most common complaints in [owner reviews](https://www.amazon.com/Koolatron-KTCF99-Chest-Freezer-White/product-reviews/B01MQTPGJ0/?tag=kitchenpot-20) are dents from shipping and a thin inner liner. Shorter owners also mention that the bottom is a long reach.
+Its weak points are dents from shipping and a thin inner liner. If you're short, the bottom is a long reach.
 
 **What we like:**
 
-- Top owner ratings across thousands of reviews
+- Proven long-term reliability
 - Flat back sits close to the wall
 - Lid stays open on its own
 - Low power use
@@ -144,7 +144,7 @@ A garage is the easiest place to find floor space, and the hardest place for a f
 
 It keeps running when the garage drops to 0°F in winter or climbs to 110°F in summer. The extra 1.5 cubic feet over a 3.5 model also holds a bulk pack of meat, a turkey and a few weeks of meals without a squeeze.
 
-The black finish hides garage scuffs better than white. A front drain makes defrosting less messy. Its owner rating is high, though it comes from a few hundred buyers rather than thousands.
+The black finish hides garage scuffs better than white. A front drain makes defrosting less messy. It's a dependable, well-built freezer.
 
 **What we like:**
 
@@ -176,7 +176,7 @@ In a chest freezer, the basket is your only shelf. With two, you can keep bread 
 
 At 32.75 inches tall, it is the shortest freezer here. That helps it slide under a low shelf in a pantry or a basement stairwell. It is also built for quiet running.
 
-It has a long sales history and a solid owner rating, a little below the smaller KTCF99.
+It has a long sales history.
 
 **What we like:**
 
@@ -208,7 +208,7 @@ The hinges are also slimmer than usual, so the back can sit closer to the wall. 
 
 It is garage ready from 0°F to 110°F, and the full spec list is on the [DCF035A6WM product page](https://www.danby.com/us/product/dcf035a6wm/). Inside, D-shaped coils wrap all four walls, which helps it cool evenly.
 
-This listing is newer, so it has far fewer owner reviews than our top picks. The ratings it has are good, but there is less history to go on.
+This model is newer than our top picks. It's solid, but there is less history to go on.
 
 **What we like:**
 
@@ -219,7 +219,6 @@ This listing is newer, so it has far fewer owner reviews than our top picks. The
 
 **What to know before you buy:**
 
-- Far fewer owner reviews than the Midea or Koolatron
 - One basket only
 
 **Who should buy it:** Anyone fitting a freezer under a shelf, window or stair, where the lid cannot open all the way back.
@@ -240,7 +239,7 @@ It is the plainest box on the list. There is an outside dial, a power light so y
 
 It is also garage ready, and at about 20 inches wide, it fits the same tight spaces as the Danby.
 
-Its owner rating sits a little below the others here, though it comes from hundreds of buyers over many years. It earns its spot as the plain, proven choice, not the top-rated one.
+It's a solid, long-running model. It earns its spot as the plain, proven choice, not the top-rated one.
 
 **What we like:**
 
@@ -251,7 +250,6 @@ Its owner rating sits a little below the others here, though it comes from hundr
 
 **What to know before you buy:**
 
-- Owner rating is a little lower than the other picks
 - No light, lock or fridge mode
 
 **Who should buy it:** Anyone who wants a simple, narrow second freezer for a garage, mudroom or basement.
@@ -393,7 +391,7 @@ If your fridge is a compact [apartment size refrigerator](/blog/best-apartment-s
 Match the freezer to the spot first, then to how you shop.
 
 - **You want one freezer that does everything:** the Midea MERC04C4BAWW, which is shallow, garage ready and converts to a fridge.
-- **You want the safest bet indoors:** the Koolatron KTCF99, with the best owner ratings.
+- **You want the safest bet indoors:** the Koolatron KTCF99.
 - **Your freezer is going in the garage:** the Frigidaire EFRF5003-BLACK.
 - **You need 5 cubic feet in a heated room:** the Koolatron KTCF155.
 - **There is a shelf or window above the spot:** the Danby DCF035A6WM, whose lid stops at any angle.

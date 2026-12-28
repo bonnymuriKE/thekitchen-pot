@@ -37,7 +37,7 @@ A nakiri looks like a small cleaver, but it's light and thin. Its flat edge hits
 
 If you cook a lot of vegetables, it can be the knife you reach for most.
 
-**The short version:** the Mercer Culinary Genesis Nakiri is the best overall, with a sharp, sturdy blade and a grippy handle at a fair price. Choose the Shun Classic for a premium Damascus blade or the HOSHANHO 7-inch for hard Japanese steel at a good price. The HOSHANHO Damascus makes a beautiful gift, and the Kai Wasabi is a budget knife made in Japan.
+**The short version:** the [Mercer Culinary Genesis Nakiri](https://www.amazon.com/Mercer-Culinary-Genesis-7-Inch-Vegatable/dp/B000OOQZWY/?tag=kitchenpot-20) is the best overall, with a sharp, sturdy blade and a grippy handle at a fair price. Choose the Shun Classic for a premium Damascus blade or the HOSHANHO 7-inch for hard Japanese steel at a good price. The HOSHANHO Damascus makes a beautiful gift, and the Kai Wasabi is a budget knife made in Japan.
 
 ## Our Picks at a Glance
 
@@ -66,7 +66,7 @@ Mercer makes knives for culinary schools and restaurant kitchens, and the Genesi
 
 The edge is ground to a sharp 15 degrees, so it glides through onions and squash. The rubbery Santoprene handle stays grippy even with wet hands, which matters when you're chopping a pile of tomatoes.
 
-It's one of the highest-rated nakiris on Amazon, with thousands of reviews.
+It's one of the finest nakiris at its price.
 
 **What we like:**
 
@@ -123,7 +123,7 @@ The hard steel holds an edge for a long time, but it needs gentle use. Keep it a
 - **Handle:** Pakkawood
 - **Best for:** Cooks who want hard steel without the premium price
 
-HOSHANHO's 7-inch nakiri offers much of what makes Japanese knives special, like a hard, thin blade and a sharp 15-degree edge, at a mid-range price. It's one of the best-selling nakiris on Amazon too.
+HOSHANHO's 7-inch nakiri offers much of what makes Japanese knives special, like a hard, thin blade and a sharp 15-degree edge, at a mid-range price.
 
 The longer 7-inch blade handles big vegetables like cabbage and butternut squash. The Pakkawood handle is smooth and comfortable, and the blade has enough height to keep your knuckles off the board.
 
@@ -188,7 +188,6 @@ The handle is a blend of plastic and bamboo powder, so it's light and easy to cl
 - Made in Japan
 - Light and sharp
 - Easy-care handle
-- Thousands of good ratings
 
 **What to know before you buy:**
 

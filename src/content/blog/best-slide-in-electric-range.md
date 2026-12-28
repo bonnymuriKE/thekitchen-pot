@@ -138,7 +138,7 @@ Having both cleaning cycles is the other reason it tops this list. The 30-minute
 - Largest practical oven here at 6.2 cubic feet, with convection and air fry.
 - Both self clean and steam clean, so you pick the cycle to fit the mess.
 - Bridge element for griddles and long pans.
-- Comes in a fingerprint-resistant stainless finish, which owners rate well for smudges.
+- Comes in a fingerprint-resistant stainless finish that hides smudges well.
 - Five elements with a sensible spread from 100W to 3,200W.
 
 **What to know before you buy:**

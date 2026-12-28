@@ -36,7 +36,7 @@ A toaster oven can bake, roast and broil almost anything a full oven can, but on
 
 The right toaster oven bakeware fits with room for air to move, doesn't warp near the elements, and cleans up easily. It also turns a toaster oven into a real second oven for a small kitchen.
 
-**The short version:** the P&P CHEF 10.4-Inch Toaster Oven Pans With Racks are the best toaster oven pans for most people. They're heavy stainless steel, fit standard 4-slice ovens, come with two pans and two racks, and are rated 4.6 stars by more than 600 buyers. For bigger toaster ovens, choose the P&P CHEF 12.5-inch set with a silicone mat.
+**The short version:** the [P&P CHEF 10.4-Inch Toaster Oven Pans With Racks](https://www.amazon.com/Toaster-CHEF-Stainless-Roasting-Dishwasher/dp/B0B5GR3W2B/?tag=kitchenpot-20) are the best toaster oven pans for most people. They're heavy stainless steel, fit standard 4-slice ovens and come with two pans and two racks. For bigger toaster ovens, choose the P&P CHEF 12.5-inch set with a silicone mat.
 
 ## Our Picks at a Glance
 
@@ -58,7 +58,6 @@ The right toaster oven bakeware fits with room for air to move, doesn't warp nea
 - **Material:** Stainless steel pans and racks
 - **Includes:** 2 pans and 2 cooling and roasting racks
 - **Care:** Oven and dishwasher safe
-- **Rating:** 4.6 stars from more than 600 ratings
 
 These pans are sized for standard 4-slice toaster ovens, which covers most countertop models. At 10.4 by 8 inches, they leave room around the edges for hot air to circulate, so food browns evenly.
 
@@ -88,7 +87,6 @@ Stainless steel can stick more than nonstick, so use a little oil or a sheet of 
 - **Material:** Stainless steel pan and rack
 - **Includes:** Pan, rack and silicone baking mat
 - **Care:** Oven and dishwasher safe
-- **Rating:** 4.6 stars from more than 300 ratings
 
 If you have a 6-slice toaster oven or a larger countertop convection oven, the 12.5-inch set gives you more cooking space. It fits a full batch of cookies, a pound of roasted vegetables or four chicken thighs.
 
@@ -142,7 +140,6 @@ The nonstick coating releases food easily, but it needs gentle care. Hand wash, 
 - **Size:** About 11 inches long, with a smaller size option
 - **Material:** Baking stone
 - **Uses:** Pizza, flatbread, rolls, reheating
-- **Rating:** 4.3 stars from more than 1,000 ratings
 
 A small baking stone is the easiest way to get a crisp crust from a toaster oven. The stone soaks up heat and releases it evenly into the bottom of the pizza, which a thin metal tray can't do.
 
@@ -283,7 +280,7 @@ Buying a sturdy pan once costs less than replacing thin, cheap trays every singl
 
 ## How We Chose
 
-We compared toaster oven pans and bakeware on size, fit for common toaster ovens, material, warp resistance, ease of cleaning and verified owner ratings. We favored bakeware that's regularly bought and well reviewed, and passed on pans with patterns of warping, rusting or peeling coatings. We also chose different products from our full-size sheet pan and bakeware guides, so each guide covers its own ground. For the best overall pick, we required at least 4.3 stars from at least 500 ratings.
+We compared toaster oven pans and bakeware on size, fit for common toaster ovens, material, warp resistance, ease of cleaning and how well they hold up over time. We passed on pans with patterns of warping, rusting or peeling coatings. We also chose different products from our full-size sheet pan and bakeware guides, so each guide covers its own ground.
 
 ## Which Toaster Oven Pan Should You Buy?
 

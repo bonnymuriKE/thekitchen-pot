@@ -34,7 +34,7 @@ source: decap
 
 The cabinet under the kitchen sink is often the messiest space in the house. Pipes cut through the middle, bottles tip over, and the things you need sit right at the back.
 
-**The short version:** the Delamu 2-Tier Pull-Out Organizer is the best under-sink organizer for most kitchens. Its clear drawers slide out, the dividers keep bottles upright, and it's one of Amazon's most popular choices. For heavy bottles, the PXRACK Adjustable organizer has a sturdy metal frame. The REALINN L-Shaped organizer wraps around pipes, and the Simple Houseware Expandable Shelf stretches across the cabinet with gaps for plumbing.
+**The short version:** the [Delamu 2-Tier Pull-Out Organizer](https://www.amazon.com/Multi-Purpose-Countertop-Organizers-Stackable-Organization/dp/B0BNQ56MH5/?tag=kitchenpot-20) is the best under-sink organizer for most kitchens. Its clear drawers slide out, the dividers keep bottles upright, and it's one of Amazon's most popular choices. For heavy bottles, the PXRACK Adjustable organizer has a sturdy metal frame. The REALINN L-Shaped organizer wraps around pipes, and the Simple Houseware Expandable Shelf stretches across the cabinet with gaps for plumbing.
 
 ## Our Picks at a Glance
 
@@ -57,7 +57,7 @@ The cabinet under the kitchen sink is often the messiest space in the house. Pip
 - **Extras:** Eight movable dividers, anti-slip mat
 - **Size:** About 13 x 8 x 10.6 inches each
 
-The Delamu 2-Tier organizer is one of the most popular under-sink organizers on Amazon, with thousands of ratings at 4.4 stars and an Amazon's Choice badge. You get two units, each with two slide-out drawers. Because they're compact, you can place one on each side of the drain pipe and use space most organizers can't reach.
+The Delamu 2-Tier organizer is the under-sink organizer we'd start with. You get two units, each with two slide-out drawers. Because they're compact, you can place one on each side of the drain pipe and use space most organizers can't reach.
 
 The clear drawers make it easy to see what's inside without pulling everything out. Movable dividers keep sponges, dishwasher pods, gloves and small bottles in their own spots, so nothing tips over when you slide a drawer open. The drawers also lift out, so you can carry a whole set of cleaning supplies to another room.
 
@@ -112,7 +112,7 @@ Wooden handles give it a cleaner look than a basic wire rack. The large size sui
 
 Most under-sink cabinets have a drain pipe that drops right where an organizer wants to sit. The REALINN solves that with an L shape. The upper basket slides out above the lower one, but the frame is open on one side, so it wraps around the pipe instead of fighting it.
 
-It's one of the best-selling under-sink organizers on Amazon. Because the L shape can face left or right, it suits most cabinet layouts. Use the tall lower section for spray bottles and the top basket for sponges, cloths and small items.
+It's a proven under-sink organizer. Because the L shape can face left or right, it suits most cabinet layouts. Use the tall lower section for spray bottles and the top basket for sponges, cloths and small items.
 
 This is the one to choose if other organizers simply won't fit. Measure the space between the side wall and the pipe before ordering. For more layout ideas, [organizing under the kitchen sink](/blog/organize-under-the-kitchen-sink/) breaks the cabinet into zones.
 

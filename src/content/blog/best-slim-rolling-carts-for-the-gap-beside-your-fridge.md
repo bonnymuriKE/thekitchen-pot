@@ -34,7 +34,7 @@ source: decap
 
 Almost every small kitchen has a dead strip of floor beside the fridge. It collects dust, lost lids and the occasional fallen magnet. A slim rolling cart turns it into a pull-out pantry.
 
-**The short version:** the [Qiaoxuan 6-Tier Slim Rolling Storage Cart](https://www.amazon.com/Qiaoxuan-Rolling-Storage-Shelving-Organizer/dp/B0CT7M946D/?tag=kitchenpot-20) is the best slim cart for most fridge gaps. It's only 6 inches deep, stands about 5 feet tall with six metal shelves, and holds a 4.5-star rating from nearly 800 buyers. For gaps under 5 inches, the SOLEJAZZ fits where almost nothing else does.
+**The short version:** the [Qiaoxuan 6-Tier Slim Rolling Storage Cart](https://www.amazon.com/Qiaoxuan-Rolling-Storage-Shelving-Organizer/dp/B0CT7M946D/?tag=kitchenpot-20) is the best slim cart for most fridge gaps. It's only 6 inches deep and stands about 5 feet tall with six metal shelves. For gaps under 5 inches, the SOLEJAZZ fits where almost nothing else does.
 
 ## Our Picks at a Glance
 
@@ -54,7 +54,6 @@ Almost every small kitchen has a dead strip of floor beside the fridge. It colle
 - **Tiers:** 6 metal shelves with raised rails
 - **Material:** powder-coated metal
 - **Wheels:** 4 casters, 2 locking
-- **Rating:** 4.5 stars from nearly 800 ratings
 
 Most slim carts stop at three or four tiers and waist height. The Qiaoxuan goes up to about 61 inches, which matches the height of most fridges and uses the whole gap from floor to fridge top. Six shelves give you a lot of storage in a space you weren't using at all.
 
@@ -81,7 +80,6 @@ At 6 inches deep, it needs a gap of at least 6.5 inches to roll in and out comfo
 - **Size:** 4.76 inches wide, 15.35 inches deep, 39.17 inches tall
 - **Tiers:** 4 plastic shelves on metal rods
 - **Wheels:** 4 casters
-- **Rating:** 4.3 stars from more than 4,800 ratings
 
 If your gap is under 5 inches, your options shrink fast. The SOLEJAZZ is one of the slimmest carts available, at just 4.76 inches, and still gives you four shelves.
 
@@ -262,7 +260,7 @@ Slim carts need no tools, no drilling and no adhesive, which makes them ideal fo
 
 ## How We Chose
 
-We focused on carts slim enough for the common 4 to 8-inch gap beside a fridge, comparing width, height, shelf count, frame material, wheel quality and how easy each is to load. We weighed the number of ratings alongside the star score, because many slim carts have only a handful of reviews. For our best overall pick, we required at least 4.3 stars from at least 500 ratings, and we chose carts that are regularly bought and well reviewed.
+We focused on carts slim enough for the common 4 to 8-inch gap beside a fridge, comparing width, height, shelf count, frame material, wheel quality and how easy each is to load. For our best overall pick, we chose a cart with a long, proven track record.
 
 ## Which Slim Rolling Cart Should You Buy?
 

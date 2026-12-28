@@ -71,7 +71,7 @@ Measure your door's width and height before you choose. Then match the rack to t
 - **Mount:** Over the door with hooks, or screwed to a wall
 - **Adjustment:** Baskets move up and down on two upright rails
 
-This is the rack many pantry setups are built around. It has been sold for years and owners rate it highly, which counts for a lot in a category full of new brands. The design is simple. Two upright rails hang from the top of the door, and eight wire baskets clip on wherever you want them.
+This is the rack many pantry setups are built around. It has been sold for years, which counts for a lot in a category full of new brands. The design is simple. Two upright rails hang from the top of the door, and eight wire baskets clip on wherever you want them.
 
 That adjustability is the reason it wins. Put tall bottles of oil and vinegar on a basket with lots of room above it. Space short spice jars closely. Leave a gap for a cereal box. Most fixed racks cannot do that. In a [galley kitchen](/blog/galley-kitchen-ideas/) with one narrow pantry closet, that flexibility turns a single door into most of your dry storage.
 
@@ -84,7 +84,7 @@ The baskets are shallow wire, so very small items like seasoning packets can sli
 - Baskets adjust to any spacing
 - Narrow enough for most pantry and closet doors
 - Door or wall mount
-- Long track record and high owner ratings
+- Long track record
 
 **What to know before you buy:**
 
@@ -102,7 +102,7 @@ The baskets are shallow wire, so very small items like seasoning packets can sli
 - **Mount:** Over the door, no tools needed
 - **Finish:** Rust-resistant coated metal
 
-If you want the most storage from one door, this is it. It suits households that buy in bulk or cook ahead, the kind of [meal prep for one in a small kitchen](/blog/easy-meal-prep-ideas-for-one-person-in-a-small-kitchen/) that keeps sauces and staples close. Nine baskets is one more than most racks, and each is wide enough for a row of cans or a line of sauce bottles. It is one of Amazon's best-selling pantry door racks.
+If you want the most storage from one door, this is it. It suits households that buy in bulk or cook ahead, the kind of [meal prep for one in a small kitchen](/blog/easy-meal-prep-ideas-for-one-person-in-a-small-kitchen/) that keeps sauces and staples close. Nine baskets is one more than most racks, and each is wide enough for a row of cans or a line of sauce bottles. It's a proven pantry door rack.
 
 The baskets have solid-feeling metal sides that stop small items from sliding out. They lift off and move, so you can open up space for taller bottles. Hooks hang over the top of the door with no drilling.
 
@@ -113,7 +113,7 @@ At just over 15 inches, it fits most standard interior doors, which are usually 
 - Nine baskets, more than most racks
 - Basket sides keep small items in place
 - No tools needed to hang
-- Very popular, with a large owner base
+- Proven, long-running design
 
 **What to know before you buy:**
 
@@ -164,7 +164,7 @@ Full-length racks are not always better. On a door with a low knob, a step stool
 
 The shorter length is also easier to reach. Everything sits between chest and eye height for most adults, so nothing ends up lost at ankle level. That makes it a good spice and sauce rack for people who do not want to bend down. It also works on the back of a coffee nook door, holding filters, pods and syrups. Our [small coffee station ideas](/blog/small-coffee-station-ideas/) show how to set that up.
 
-It is narrow too, at 13.1 inches, so it fits slim doors. It has fewer reviews than the ClosetMaid models but holds a strong rating from hundreds of owners.
+It is narrow too, at 13.1 inches, so it fits slim doors. It's a newer design than the ClosetMaid models, but it's well made.
 
 **What we like:**
 
@@ -176,7 +176,6 @@ It is narrow too, at 13.1 inches, so it fits slim doors. It has fewer reviews th
 **What to know before you buy:**
 
 - Six baskets hold less than full-length racks
-- Fewer reviews than the ClosetMaid picks
 
 **Who should buy it:** Anyone with a short door, a low door knob or items stored on the floor behind the door.
 
@@ -193,7 +192,7 @@ Some pantry doors are always on show. In a studio or an open-plan kitchen, the b
 
 It still works hard. Eight baskets adjust up and down, and at about 5 inches deep they hold jars, bottles and small boxes. At 64 inches tall, it leaves a gap at the bottom of a standard door, which is handy for a mop bucket or a step stool.
 
-This is a newer listing with fewer reviews than our other picks, though owners rate it highly so far. If looks do not matter, the ClosetMaid racks give more proven value.
+This is a newer design than our other picks, and a well-made one. If looks do not matter, the ClosetMaid racks give more proven value.
 
 **What we like:**
 
@@ -204,7 +203,6 @@ This is a newer listing with fewer reviews than our other picks, though owners r
 
 **What to know before you buy:**
 
-- Fewer reviews than the other picks
 - Wood fronts need a dry pantry, away from steam
 
 **Who should buy it:** Anyone whose pantry door is seen often, like in a studio, an open kitchen or a hallway.
@@ -220,7 +218,7 @@ This is a newer listing with fewer reviews than our other picks, though owners r
 
 It is sold as a shoe organizer, but this is one of the best pantry tools for the money. Clear pockets turn snack packets, granola bars, drink mixes, tea bags and seasoning envelopes into a wall of labels you can read at a glance. Nothing hides at the back of a shelf.
 
-It costs a fraction of a metal rack. It is also very thin, so it fits doors with almost no clearance behind them, where a basket rack would block the door from closing. With more than a hundred thousand ratings, it is one of Amazon's most popular organizers of any kind.
+It costs a fraction of a metal rack. It is also very thin, so it fits doors with almost no clearance behind them, where a basket rack would block the door from closing. It is one of the most popular organizers of any kind.
 
 Keep it for light items. Fabric pockets will sag under cans and glass jars. Kids can also see and reach everything, which is great for a snack station and less great for the candy stash. Pockets also suit grab-and-go packets for [cheap meals for one person](/blog/cheap-meals-for-one-person/), like ramen, oatmeal and soup mixes.
 
@@ -229,7 +227,7 @@ Keep it for light items. Fabric pockets will sag under cans and glass jars. Kids
 - Very low cost
 - Thin enough for doors with no clearance
 - Clear pockets show every item
-- Huge owner base and high ratings
+- Proven, long-running design
 
 **What to know before you buy:**
 

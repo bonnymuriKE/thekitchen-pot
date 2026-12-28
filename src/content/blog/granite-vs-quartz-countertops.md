@@ -94,7 +94,7 @@ On either surface, the safest habit is to use trivets or hot pads. That matters 
 
 **Granite needs sealing.** Most granite should be sealed at installation and then about once a year. To check, sprinkle a little water on the counter. If it beads up, the seal is good. If it darkens the stone within a few minutes, it's time to reseal.
 
-Sealing is a simple DIY job. Clean the counter, spray on a stone sealer, let it soak in for a few minutes, then wipe off the excess. [Granite Gold Sealer](https://www.amazon.com/Granite-Gold-Sealer-Spray-Water-Based/dp/B000BZYBHM/?tag=kitchenpot-20) is a water-based, food-safe spray that's easy to apply and helps repel oil, coffee, wine and water. It's one of the most popular stone sealers on Amazon, with a 4.5-star rating from more than 7,000 buyers. One bottle covers a typical kitchen for at least one sealing.
+Sealing is a simple DIY job. Clean the counter, spray on a stone sealer, let it soak in for a few minutes, then wipe off the excess. [Granite Gold Sealer](https://www.amazon.com/Granite-Gold-Sealer-Spray-Water-Based/dp/B000BZYBHM/?tag=kitchenpot-20) is a water-based, food-safe spray that's easy to apply and helps repel oil, coffee, wine and water. It's a proven stone sealer. One bottle covers a typical kitchen for at least one sealing.
 
 **Quartz never needs sealing.** Its surface is non-porous, so spills sit on top until you wipe them away. Even so, very strong dyes like turmeric or permanent marker can leave marks if left for a long time, so wipe spills promptly.
 
@@ -114,7 +114,7 @@ Both surfaces are easy to clean, but each has a few rules.
 - Avoid harsh alkaline cleaners, oven cleaner and bleach, which can damage the resin.
 - Use a plastic scraper for dried-on food, not metal.
 
-A dedicated quartz cleaner adds shine without streaks. [Weiman Quartz Countertop Cleaner and Polish](https://www.amazon.com/Weiman-Quartz-Countertop-Cleaner-Polish/dp/B08GV3QL1P/?tag=kitchenpot-20) is formulated for engineered stone, leaves a streak-free finish and includes UV protection that helps reduce fading. The two-pack comes with a microfiber towel and is a top seller, rated 4.7 stars by thousands of buyers.
+A dedicated quartz cleaner adds shine without streaks. [Weiman Quartz Countertop Cleaner and Polish](https://www.amazon.com/Weiman-Quartz-Countertop-Cleaner-Polish/dp/B08GV3QL1P/?tag=kitchenpot-20) is formulated for engineered stone, leaves a streak-free finish and includes UV protection that helps reduce fading. The two-pack comes with a microfiber towel.
 
 For a full routine, including how to remove oil stains and water rings, see [how to clean granite countertops](/blog/how-to-clean-granite-countertops/).
 

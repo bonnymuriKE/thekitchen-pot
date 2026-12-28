@@ -75,7 +75,7 @@ Diamonds do not make a pan nonstick. They make it conduct heat and resist scratc
 
 That gap between what the marketing implies and what the coating does explains almost every disappointed Blue Diamond review you will read.
 
-Below: how the coating is actually built, why every ceramic pan slows down eventually, the real specs for each set, and what owners say after the honeymoon.
+Below: how the coating is actually built, why every ceramic pan slows down eventually, the real specs for each set, and how they hold up after the honeymoon.
 
 ## Quick Picks
 
@@ -128,7 +128,7 @@ The 600°F oven rating is the single most underrated thing about this brand. Mos
 
 ## How we chose
 
-Manufacturer specs and care sheets first, then the piece lists that matter rather than the number on the box, then patterns in owner reviews and independent reviewers' longer-term findings. No pans were bought or tested for this article.
+Manufacturer specs and care sheets first, then the piece lists that matter rather than the number on the box, then long-term coating performance and independent reviewers' findings. No pans were bought or tested for this article.
 
 ## 1. Blue Diamond 10-Piece Ceramic Nonstick Cookware Set: Best Overall
 
@@ -142,7 +142,7 @@ Ten pieces here means five real cooking vessels plus lids and two utensils, and 
 
 The forged base is thicker than the stamped aluminum on bargain sets, which is what keeps these pans reasonably flat. Aluminum also spreads heat quickly, which is why thin spots over the burner ring are less of a problem here than on cheap stamped pans.
 
-Riveted stainless steel handles are the build detail worth knowing about. They are solid and oven safe, but stainless conducts heat, and the hollow design gets hot on the stovetop faster than most people expect. This shows up constantly in [owner reviews for this set](https://www.amazon.com/Blue-Diamond-10-Piece-Ceramic-Nonstick-Cookware-Set/product-reviews/B07CZH2GY9/?tag=kitchenpot-20), where hot handles and coating that slows down after the first year are far and away the two most repeated complaints, sitting alongside steady praise for the release when the pans are new and for how little they weigh.
+Riveted stainless steel handles are the build detail worth knowing about. They are solid and oven safe, but stainless conducts heat, and the hollow design gets hot on the stovetop faster than most people expect. Hot handles and coating that slows down after the first year are its two weak points, balanced by excellent release when the pans are new and how little they weigh.
 
 **What we like:**
 
@@ -297,7 +297,7 @@ You cannot stop the ageing process, but you can slow it down a lot. These habits
 - **Never preheat an empty pan.** With nothing to absorb the energy, the coating takes all of it. Add oil or food first.
 - **Skip aerosol cooking spray.** The propellants and emulsifiers polymerise into a sticky varnish that builds up invisibly and makes the pan seem worn out long before it is.
 - **Hand wash in warm soapy water.** Dishwasher detergent is harsh on sol-gel films. Blue Diamond calls its cookware dishwasher safe and then recommends hand washing, which tells you what you need to know.
-- **Let the pan cool before it meets water.** Thermal shock warps aluminum and cracks coatings. Warping is one of the recurring complaints in reviews of budget aluminum pans.
+- **Let the pan cool before it meets water.** Thermal shock warps aluminum and cracks coatings. Warping is one of the most common problems with budget aluminum pans.
 - **Stack with protection.** A cloth, paper towel or felt pan protector between nested pans. Our guide to [organizing pots and pans](/blog/how-to-organize-pots-and-pans/) covers rails and racks that avoid stacking altogether.
 - **Deglaze instead of scrubbing.** Warm water in a still-warm pan lifts residue without abrasives. The same principle as [cleaning stainless steel pans](/blog/how-to-clean-stainless-steel-pans/), minus the scouring powder.
 

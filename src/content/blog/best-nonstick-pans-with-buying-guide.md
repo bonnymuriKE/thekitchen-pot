@@ -211,7 +211,7 @@ The handle is cast stainless steel with three solid rivets and a removable silic
 - **Works on:** Gas, electric and induction
 - **Weight:** 2.7 pounds
 
-If your main goal is a nonstick pan without PTFE, the Caraway is the best-reviewed ceramic pan right now. Consumer Reports put the Caraway Ceramic-Coated Non-Stick pan at the top of its best nonstick frying pans list, reporting that eggs slid out easily, heating was even, the handle stayed cool and durability scored excellent.
+If your main goal is a nonstick pan without PTFE, the Caraway is the ceramic pan to get right now. Consumer Reports put the Caraway Ceramic-Coated Non-Stick pan at the top of its best nonstick frying pans list, reporting that eggs slid out easily, heating was even, the handle stayed cool and durability scored excellent.
 
 Caraway also says its cookware is third-party tested and complies with California's AB 1200 chemical disclosure law. The pan comes in a long list of colors, which is part of its appeal if it lives on your stovetop.
 

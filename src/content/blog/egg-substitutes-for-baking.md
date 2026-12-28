@@ -118,7 +118,7 @@ Blended silken tofu adds moisture and structure without much flavor. Use 1/4 cup
 
 Commercial egg replacers are blends of starches and leaveners designed to mimic eggs in baking. They're shelf-stable, easy to measure and work in most recipes.
 
-The [Bob's Red Mill Gluten Free Egg Replacer](https://www.amazon.com/Bobs-Red-Mill-Gluten-Replacer/dp/B01LZZUP98/?tag=kitchenpot-20) is a popular choice, with more than a thousand bags bought every month on Amazon. It's made from potato starch, tapioca flour, baking soda and psyllium husk, so it's vegan and gluten-free. Each 12-ounce bag replaces about 34 eggs, and it keeps in the pantry, so you'll always have a backup. Mix it with water as the bag directs and add it like a beaten egg.
+The [Bob's Red Mill Gluten Free Egg Replacer](https://www.amazon.com/Bobs-Red-Mill-Gluten-Replacer/dp/B01LZZUP98/?tag=kitchenpot-20) is the one we reach for. It's made from potato starch, tapioca flour, baking soda and psyllium husk, so it's vegan and gluten-free. Each 12-ounce bag replaces about 34 eggs, and it keeps in the pantry, so you'll always have a backup. Mix it with water as the bag directs and add it like a beaten egg.
 
 ## Which Substitute for Which Bake
 

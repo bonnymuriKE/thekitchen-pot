@@ -78,7 +78,7 @@ There are two kinds of nutrition scales. It helps to know which you want before 
 
 ## How We Chose
 
-We focused on scales with a working nutrition feature, accurate 1-gram weighing and a free app or no app needed. We compared maker specs and read verified owner reviews for patterns such as app problems, connection drops and battery life. We favored brands with a long track record and apps that are still supported.
+We focused on scales with a working nutrition feature, accurate 1-gram weighing and a free app or no app needed. We compared maker specs and looked for weak points such as app problems, connection drops and battery life. We favored brands with a long track record and apps that are still supported.
 
 ## 1. [Etekcity Smart Nutrition Scale](https://www.amazon.com/Etekcity-Digital-Kitchen-Stainless-Cooking/dp/B0CXQ5DVS1/?tag=kitchenpot-20): Best Overall
 
@@ -124,7 +124,7 @@ RENPHO is best known for its bathroom scales, and its food scale works with the 
 
 The scale weighs from 1 gram up to 22 pounds, which is double the range of most nutrition scales. That is useful for weighing a whole chicken, a big batch of soup or a heavy mixing bowl full of dough.
 
-In the app, you can look up foods, record your meals and see a nutrition breakdown. It syncs with Apple Health. Owner reviews are strong, and many mention the value for the price. A few mention that the app's food search is less polished than Etekcity's.
+In the app, you can look up foods, record your meals and see a nutrition breakdown. It syncs with Apple Health. It's excellent value for the price. A few mention that the app's food search is less polished than Etekcity's.
 
 **What we like:**
 

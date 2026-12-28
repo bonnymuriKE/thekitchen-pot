@@ -40,7 +40,7 @@ The catch is that quality varies a lot. Many "stainless" sets have only a thin d
 
 Every set below is fully clad, meaning the aluminum core runs up the sides of the pans, not just across the base. They all work on induction.
 
-**The short version:** the Tramontina Signature Tri-Ply Clad 10-Piece Set is the best overall, with even heating, a lifetime warranty and a price far below All-Clad. If you have a small kitchen, the Goldilocks 7-Piece Set gives you four pans that do almost everything. Whatever you buy, make sure it says "fully clad."
+**The short version:** the [Tramontina Signature Tri-Ply Clad 10-Piece Set](https://www.amazon.com/Tramontina-80116-248DS-Induction-Ready-NSF-Certified/dp/B00JDL0TA8/?tag=kitchenpot-20) is the best overall, with even heating, a lifetime warranty and a price far below All-Clad. If you have a small kitchen, the Goldilocks 7-Piece Set gives you four pans that do almost everything. Whatever you buy, make sure it says "fully clad."
 
 ## Our Picks at a Glance
 
@@ -72,7 +72,7 @@ Tramontina's Signature line is the set most often compared with All-Clad D3, and
 
 The pans are made in Brazil and carry NSF certification, the same food-safety standard used for commercial kitchen gear. The handles are cast stainless steel and riveted on, and the lids are polished stainless rather than glass, so the whole set goes in the oven.
 
-Owner reviews come back to the same points again and again: even heating, a solid weight in the hand and easy cleanup. You can read them yourself on the [Tramontina Signature owner reviews page](https://www.amazon.com/Tramontina-80116-248DS-Induction-Ready-NSF-Certified/product-reviews/B00JDL0TA8/?tag=kitchenpot-20).
+Its strengths are even heating, a solid weight in the hand and easy cleanup.
 
 **What we like:**
 
@@ -130,7 +130,7 @@ The construction is fully clad tri-ply with a 1050 aluminum core, a grade of alu
 - **Oven safe:** Up to 500°F
 - **Best for:** Families and anyone who wants the most pieces for the money
 
-The MultiClad Pro has been one of the most popular stainless sets on Amazon for years. It's fully clad tri-ply, with Cuisinart's tapered rims for drip-free pouring and handles shaped to stay cooler on the stove.
+The MultiClad Pro has been a favorite stainless set for years. It's fully clad tri-ply, with Cuisinart's tapered rims for drip-free pouring and handles shaped to stay cooler on the stove.
 
 The 12 pieces all earn their place. The sauté pan with a helper handle is easy to lift when full, and the steamer insert fits the stockpot for vegetables, dumplings and seafood. The brushed finish hides scratches and fingerprints better than mirror-polished sets.
 

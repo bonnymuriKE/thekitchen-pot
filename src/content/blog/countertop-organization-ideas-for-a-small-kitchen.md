@@ -124,7 +124,7 @@ The dish rack is the single biggest thief of counter space in most small kitchen
 
 There are three ways out of it.
 
-**Use a rack that stores flat.** A roll-up rack sits across the sink while dishes drain, then rolls up and goes in a drawer. The [Seropy roll-up dish drying rack](https://www.amazon.com/Seropy-roll-up-dish-drying-rack/dp/B091P5ND9C/?tag=kitchenpot-20) measures 17.5 by 13.7 inches and rests on the sink rim. Measure your rim before you order. Racks in this style need a flat edge on both sides, and fit on sinks with a raised or rounded lip is the complaint that comes up most in [owner reviews](https://www.amazon.com/Seropy-roll-up-dish-drying-rack/product-reviews/B091P5ND9C/?tag=kitchenpot-20).
+**Use a rack that stores flat.** A roll-up rack sits across the sink while dishes drain, then rolls up and goes in a drawer. The [Seropy roll-up dish drying rack](https://www.amazon.com/Seropy-roll-up-dish-drying-rack/dp/B091P5ND9C/?tag=kitchenpot-20) measures 17.5 by 13.7 inches and rests on the sink rim. Measure your rim before you order. Racks in this style need a flat edge on both sides, and sinks with a raised or rounded lip are where they struggle.
 
 **Dry on a mat you can fold.** A thick absorbent mat does the same job and disappears into a drawer afterwards. It suits a [drainboard sink](/blog/best-porcelain-kitchen-sink-with-drainboard/) especially well, since the board already handles the dripping.
 

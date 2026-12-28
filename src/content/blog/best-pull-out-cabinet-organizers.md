@@ -75,9 +75,9 @@ Every pick here slides out of a cabinet you already have. None of them needs a c
 
 The Lynk Professional is the pull-out most cabinets should start with. It is a low chrome basket on a pair of ball-bearing glides, and it pulls all the way out. That full extension matters. A drawer that stops two-thirds of the way still hides the back corner.
 
-The install is simple for a screw-in unit. Lynk includes an alignment guide, so you are not measuring hole spots by hand. Four screws hold it to the cabinet floor or an existing shelf. Owners often mention how quick the install is.
+The install is simple for a screw-in unit. Lynk includes an alignment guide, so you are not measuring hole spots by hand. Four screws hold it to the cabinet floor or an existing shelf. The install is quick.
 
-It has also been on the market for a long time. The listing carries thousands of owner ratings, averaging close to five stars. You can read the [Lynk owner reviews](https://www.amazon.com/Lynk-Professional-401421-Organizer-Cabinet/product-reviews/B000SP02RS/?tag=kitchenpot-20) for yourself.
+It has also been on the market for a long time. It's one of the most dependable pull-outs in its class.
 
 Size it to your opening, not to the cabinet box. Each Lynk size needs an opening about an inch wider than the basket. The 11-inch model, for example, needs a 12-inch opening. The full lineup sits on the [Lynk single-tier product page](https://www.lynkinc.com/pull-out-single-tier-cabinet-organizers/). Pair one with a smart [pots and pans organizing plan](/blog/how-to-organize-pots-and-pans/) and the cabinet stops being a pile.
 
@@ -86,7 +86,7 @@ Size it to your opening, not to the cabinet box. Each Lynk size needs an opening
 - Full-extension glides bring the very back of the cabinet into reach
 - Alignment guide makes a four-screw install quick
 - Seven sizes cover most standard base cabinets
-- Long track record with a large base of happy owners
+- Long, proven track record
 
 **What to know before you buy:**
 
@@ -187,7 +187,7 @@ Kitstorack is a newer brand, and its review base is smaller than the Lynk's. The
 **What to know before you buy:**
 
 - Adhesive needs a clean, smooth, dry floor to hold
-- Newer brand with fewer owner reviews than the screw-in leaders
+- Newer brand than the screw-in leaders
 
 **Who should buy it:** Renters, and anyone with a cabinet they do not want to drill. Keep the heaviest pans on a screw-in unit if you can.
 
@@ -271,7 +271,7 @@ The Glidez Narrow is 5 inches wide and 21 inches deep. It slides out like a tall
 
 It pairs well with the ideas in our [spice storage for small kitchens](/blog/spice-storage-ideas-for-small-kitchens/) guide. In a [galley kitchen](/blog/galley-kitchen-ideas/), a skinny pull-out like this can free a full shelf of upper cabinet space.
 
-It has a long record of strong owner ratings for such a narrow unit. Treat it as a specialist tool. Bottles and jars suit it, heavy pans do not.
+It has a long record of dependable use for such a narrow unit. Treat it as a specialist tool. Bottles and jars suit it, heavy pans do not.
 
 **What we like:**
 

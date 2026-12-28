@@ -237,7 +237,7 @@ It only juices citrus. For greens and vegetables, you still need a masticating j
 
 A garbage disposal uses water and electricity to grind food scraps into the sewer. A compost bin keeps those scraps out of the drain and the trash.
 
-We like the OXO bin because it gets the everyday details right. It weighs only about 4 pounds when full, the wide opening makes scraping a plate into it easy, and the lid comes off completely for emptying. It is also America's Test Kitchen's top-rated countertop compost bin.
+We like the OXO bin because it gets the everyday details right. It weighs only about 4 pounds when full, the wide opening makes scraping a plate into it easy, and the lid comes off completely for emptying.
 
 At 1.75 gallons, it holds several days of scraps for a couple. For one person, that usually means emptying it once a week.
 

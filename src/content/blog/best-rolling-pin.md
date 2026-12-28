@@ -64,7 +64,7 @@ This is the rolling pin we'd hand to almost any baker. The tapered ends let you 
 
 It's made from one piece of sustainably harvested maple. The wood holds a light dusting of flour well, so dough sticks less. At just over 20 inches, it's long enough for pizza and large cookie sheets but light enough to use for a long time without tired arms.
 
-It's one of the best-rated rolling pins on Amazon, with thousands of ratings and a very high average.
+It's one of the finest rolling pins you can buy.
 
 **What we like:**
 
@@ -120,7 +120,7 @@ Uneven dough means some cookies burn while others stay raw. This pin fixes that.
 
 The rings are etched with measurements, and the barrel has handy guides for measuring the width of your dough. Remove the rings and it works as a normal rolling pin.
 
-It has over 20,000 Amazon ratings and an excellent average, making it one of the most popular pins on the site.
+It's a classic for good reason.
 
 **What we like:**
 

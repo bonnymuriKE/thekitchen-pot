@@ -37,7 +37,7 @@ Tortoise shell glassware has a way of making a table feel warm and collected. Th
 
 The look works in almost any kitchen, from vintage and boho to modern and minimal.
 
-**The short version:** the Joseph Sedgh Collection Tortoise Shell Highball Glasses are our top pick: tough, dishwasher-safe borosilicate glass with a warm amber pattern. The matching Joseph Sedgh stemless set is best for wine, and the Honeydak rocks glasses suit whiskey and cocktails. The Segunda Vida set is hand-blown from recycled glass, SIPBYSOP's martini glasses add drama, and SIPBYSOP's handmade tumblers suit lovers of a bold pattern.
+**The short version:** the [Joseph Sedgh Collection Tortoise Shell Highball Glasses](https://www.amazon.com/Joseph-Sedgh-Collection-Tortoise-Highball/dp/B0FKL83YFJ/?tag=kitchenpot-20) are our top pick: tough, dishwasher-safe borosilicate glass with a warm amber pattern. The matching Joseph Sedgh stemless set is best for wine, and the Honeydak rocks glasses suit whiskey and cocktails. The Segunda Vida set is hand-blown from recycled glass, SIPBYSOP's martini glasses add drama, and SIPBYSOP's handmade tumblers suit lovers of a bold pattern.
 
 ## Our Picks at a Glance
 
@@ -68,13 +68,12 @@ The Joseph Sedgh highball glasses are the best all-round tortoise glasses for mo
 
 That makes them practical as well as pretty. They go in the dishwasher, they handle ice-cold drinks straight from the freezer, and they hold up to daily use. The tall, slim shape is made for long drinks like iced lattes, mojitos, iced tea and sparkling water, and it looks elegant on the table.
 
-They have a solid 4.4-star rating from over 100 buyers, and they arrive in gift packaging. Joseph Sedgh also makes matching stemless, lowball and pitcher pieces, so you can build a full set over time.
+They arrive in gift packaging. Joseph Sedgh also makes matching stemless, lowball and pitcher pieces, so you can build a full set over time.
 
 **What we like:**
 
 - Tough, dishwasher-safe borosilicate glass
 - Tall shape suits iced drinks and cocktails
-- Strong ratings
 - Gift packaging
 - Matching pieces available
 
@@ -94,7 +93,7 @@ They have a solid 4.4-star rating from over 100 buyers, and they arrive in gift 
 
 If you prefer a wider stemless shape, this Joseph Sedgh set is the one. It's made from borosilicate glass, the same tough, heat-resistant glass used in lab equipment and quality teapots. It handles temperature changes and daily knocks far better than ordinary glass.
 
-The 16.9-ounce size is generous for water, iced drinks or a relaxed pour of wine. The pattern is crisp and even, and the set arrives in a gift box, which makes it an easy present. It's one of the best-selling tortoise sets on Amazon and an Amazon's Choice pick.
+The 16.9-ounce size is generous for water, iced drinks or a relaxed pour of wine. The pattern is crisp and even, and the set arrives in a gift box, which makes it an easy present. It's a popular tortoise set.
 
 It pairs perfectly with the highball glasses above for a matching wine and water set.
 

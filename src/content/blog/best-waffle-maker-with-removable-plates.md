@@ -136,7 +136,7 @@ The controls are better than the price suggests. A six-step browning dial plus a
 
 Cleanup is the reason you came. Both plates release with a catch and go in the dishwasher, so set batter never gets a chance to harden in the pockets. Cuisinart also sells replacement plates, which is worth knowing years from now when the coating finally gives up.
 
-Cuisinart lists this model as the WAF-300P1 and, in its newer listing, the WAF-300NAS. The hardware is the same waffle maker. Owner reviews on the [product reviews page](https://www.amazon.com/Cuisinart-WAF-300P1-Belgian-Waffle-Maker-with-Pancake-Plates/product-reviews/B00EQT6EBU/?tag=kitchenpot-20) most often mention the beep and the plate swap, with the usual grumbles about batter overflow on the first try.
+Cuisinart lists this model as the WAF-300P1 and, in its newer listing, the WAF-300NAS. The hardware is the same waffle maker. The beep and the plate swap are its best features, and batter can overflow on the first try until you learn the right amount.
 
 **What we like:**
 

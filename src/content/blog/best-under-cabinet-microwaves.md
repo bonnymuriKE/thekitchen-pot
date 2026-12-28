@@ -248,7 +248,7 @@ Microwaves are among the most efficient ways to heat small amounts of food, beca
 
 ## How We Chose
 
-We focused on microwaves and mounting options that really free counter space in small kitchens. We compared depth, weight, capacity, wattage, installation requirements and whether each option works for renters. For our best overall pick, we looked for a model that's regularly bought and well rated, with at least 4.3 stars from at least 500 owners. We also included one built-in drawer for remodels and one mounting option for people who want to keep the microwave they already own.
+We focused on microwaves and mounting options that really free counter space in small kitchens. We compared depth, weight, capacity, wattage, installation requirements and whether each option works for renters. For our best overall pick, we chose a model with a long, proven track record. We also included one built-in drawer for remodels and one mounting option for people who want to keep the microwave they already own.
 
 ## Which Under-Cabinet Microwave Should You Buy?
 

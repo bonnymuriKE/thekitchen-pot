@@ -198,7 +198,7 @@ A good starting kit for one or two people is four single-meal containers, two sm
 
 For most kitchens, a good glass set should do most of the work. The [Pyrex Freshlock 10-Pack](https://www.amazon.com/Pyrex-Freshlock-10-Pack/dp/B0DJTPQKRP/?tag=kitchenpot-20) has tempered glass bases with locking, gasket-sealed lids that keep food fresh and stop leaks. The bases are safe in the microwave, oven, freezer and dishwasher, and they come in useful mixed sizes for leftovers, meal prep and baking.
 
-For lunches, kids and the freezer, a sturdy plastic set fills the gaps. The [Rubbermaid Brilliance 14-Piece Set](https://www.amazon.com/Rubbermaid-Brilliance-14-Piece-Set/dp/B01JCNETC0/?tag=kitchenpot-20) is made from crystal-clear, stain-resistant BPA-free plastic with leak-proof latching lids. It's light, stacks neatly, and resists stains much better than cheaper plastic. It's one of the most popular plastic container sets on Amazon.
+For lunches, kids and the freezer, a sturdy plastic set fills the gaps. The [Rubbermaid Brilliance 14-Piece Set](https://www.amazon.com/Rubbermaid-Brilliance-14-Piece-Set/dp/B01JCNETC0/?tag=kitchenpot-20) is made from crystal-clear, stain-resistant BPA-free plastic with leak-proof latching lids. It's light, stacks neatly, and resists stains much better than cheaper plastic. It's a proven plastic container set.
 
 For more options in both materials, the [best airtight food storage containers](/blog/best-airtight-food-storage-containers/) and the [best meal prep containers](/blog/best-meal-prep-containers/) compare full ranges.
 

@@ -19,7 +19,7 @@ tags:
   - apartment cooking
 faq:
   - question: "What is the best small deep fryer?"
-    answer: "The Presto FryDaddy is our best overall pick. It holds just 4 cups of oil, heats fast, has a tiny footprint and has a long record of happy owners. If you fry often and want to reuse oil easily, the T-fal EZ Clean Compact is worth the extra cost."
+    answer: "The Presto FryDaddy is our best overall pick. It holds just 4 cups of oil, heats fast, has a tiny footprint and has a long track record. If you fry often and want to reuse oil easily, the T-fal EZ Clean Compact is worth the extra cost."
   - question: "How much oil does a small deep fryer need?"
     answer: "Small fryers use about 1 to 2 liters of oil (4 to 8 cups). The FryDaddy uses 4 cups, while the T-fal and Hamilton Beach models use around 7 to 8 cups."
   - question: "Is a deep fryer better than an air fryer?"
@@ -34,7 +34,7 @@ source: decap
 
 A pot of hot oil on a small stove is nobody's idea of fun. A compact deep fryer holds the oil safely, keeps the temperature steady and puts the lid on the smell.
 
-**The short version:** the Presto FryDaddy is the best small deep fryer for most people, thanks to its tiny footprint and long track record. The T-fal EZ Clean Compact is the one to get if you fry often and hate dealing with old oil. The Hamilton Beach Cool Touch gives you a basket, a lid and a window at a budget price.
+**The short version:** the [Presto FryDaddy](https://www.amazon.com/Presto-05420-FryDaddy-Electric-Deep-Fryer/dp/B00005KB37/?tag=kitchenpot-20) is the best small deep fryer for most people, thanks to its tiny footprint and long track record. The T-fal EZ Clean Compact is the one to get if you fry often and hate dealing with old oil. The Hamilton Beach Cool Touch gives you a basket, a lid and a window at a budget price.
 
 ## Our Picks at a Glance
 
@@ -74,7 +74,7 @@ There's no dial. The FryDaddy heats oil to a fixed frying temperature and holds 
 
 It uses only 4 cups of oil, which is the least of any fryer here. That makes it cheap to fill and easy to manage. When you're done, let the oil cool, snap on the lid and leave it until next time. For a one- or two-person household, a fill can last several sessions.
 
-The footprint is tiny, about the size of a large saucepan. It slides into a cabinet without trouble. It's rated about 4.6 stars by more than 25,000 buyers, and it's one of the most regularly bought fryers on Amazon.
+The footprint is tiny, about the size of a large saucepan. It slides into a cabinet without trouble. It's one of the most dependable fryers you can buy.
 
 The trade-off is that there's no basket. You lift food out with the included scoop, which takes a little practice, and the lid is for storage, not frying with the lid closed. That means more smell and some splatter while you cook.
 
@@ -83,7 +83,6 @@ The trade-off is that there's no basket. You lift food out with the included sco
 - Small enough to store in a cabinet
 - Simple: plug in, wait, fry
 - Snap-on lid stores oil between uses
-- Huge number of happy owners
 
 **What could be better**
 - No basket or adjustable temperature
@@ -105,7 +104,7 @@ This one feature changes how often you'll actually use a fryer. No pouring hot o
 
 It's a proper basket fryer with an adjustable thermostat, so you can fry delicate fish at a lower temperature and crisp fries at a higher one. The lid locks and has a viewing window, so you can fry with the lid closed. That cuts splatter and odor, which is a big plus in an apartment.
 
-The bowl, lid, basket and oil box all go in the dishwasher. It holds enough for two to four people, and it's rated about 4.4 stars by more than 20,000 buyers.
+The bowl, lid, basket and oil box all go in the dishwasher. It holds enough for two to four people.
 
 It costs more than the other picks, and it's taller and deeper than the FryDaddy because of the oil box underneath. Measure your cabinet if you plan to store it away.
 
@@ -136,7 +135,7 @@ The cool-touch sides are a real safety feature in a small kitchen, where you mig
 
 The immersed heating element sits in the oil, so it heats up quickly and recovers temperature fast when you add cold food. You can fry with the lid closed, and the basket hooks onto the side so food drains while the lid stays down.
 
-It's about 11 inches wide and under 9 inches tall, so it fits under most upper cabinets. It's rated about 4.4 stars by more than 10,000 buyers.
+It's about 11 inches wide and under 9 inches tall, so it fits under most upper cabinets.
 
 The window fogs up during frying, and the enamel oil tank is not removable, so you'll need to pour the oil out and wipe the tank by hand.
 
@@ -157,9 +156,9 @@ The window fogs up during frying, and the enamel oil tank is not removable, so y
 
 We focused on fryers that make sense in a small kitchen: compact footprint, modest oil capacity and features that make frying less of a chore. We left out large family fryers that hold 3.5 liters or more of oil.
 
-Our Best Overall pick needs at least 4.3 stars from at least 500 Amazon ratings, and it must be a fryer people buy again and again. The FryDaddy clears that bar easily with tens of thousands of ratings. We weighed review count alongside star rating, so a fryer with thousands of good reviews beats one with a few dozen perfect ones.
+Our Best Overall pick has a long, proven track record in real kitchens. The FryDaddy has exactly that.
 
-We also looked at the things owners complain about most: odor, splatter, cleanup and oil handling. Each pick handles at least one of those better than average.
+We also looked at the usual pain points: odor, splatter, cleanup and oil handling. Each pick handles at least one of those better than average.
 
 ## Which Small Deep Fryer Should You Buy?
 

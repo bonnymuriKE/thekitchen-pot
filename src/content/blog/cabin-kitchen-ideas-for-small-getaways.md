@@ -110,7 +110,7 @@ If you use propane, store tanks outside and check connections every season. Here
 
 Morning coffee on the porch is half the reason to go to a cabin. Make it easy.
 
-A stovetop percolator suits cabins perfectly. It needs no electricity, works on gas, propane or a campfire grate, and makes enough for a small group. The [Farberware Classic Stainless Steel Yosemite 8-Cup Percolator](https://www.amazon.com/Farberware-Classic-Stainless-Yosemite-Percolator/dp/B00005NCWQ/?tag=kitchenpot-20) is the best seller in its category on Amazon. It's polished stainless steel with a permanent filter basket, so you don't need to stock paper filters. A clear glass knob on top shows when the coffee is perking, and it goes in the dishwasher afterward.
+A stovetop percolator suits cabins perfectly. It needs no electricity, works on gas, propane or a campfire grate, and makes enough for a small group. The [Farberware Classic Stainless Steel Yosemite 8-Cup Percolator](https://www.amazon.com/Farberware-Classic-Stainless-Yosemite-Percolator/dp/B00005NCWQ/?tag=kitchenpot-20) is the classic choice. It's polished stainless steel with a permanent filter basket, so you don't need to stock paper filters. A clear glass knob on top shows when the coffee is perking, and it goes in the dishwasher afterward.
 
 Set up a small coffee corner with the percolator, a jar of beans or grounds, mugs on hooks and a kettle for tea. These [small coffee station ideas](/blog/small-coffee-station-ideas/) help you fit it into a corner. If you prefer a press, here's how to [make French press coffee](/blog/how-to-make-french-press-coffee/).
 

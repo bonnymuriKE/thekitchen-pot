@@ -39,8 +39,8 @@ faq:
       it rise into the room. A drip tray underneath catches grease before it
       sits on hot metal long enough to smoke on its own.
   - question: Does the ceramic nonstick coating on the Gotham Steel grill wear out?
-    answer: Yes, over time. Loss of slickness is the most common complaint in owner
-      reviews of ceramic nonstick surfaces generally. The coating performs best
+    answer: Yes, over time. All ceramic nonstick surfaces slowly lose their
+      slickness. The coating performs best
       when new and needs more oil after months of regular use. Metal tools and
       very high heat both speed that up, so wooden or silicone tools help.
   - question: What is the best smokeless indoor grill you can buy now?
@@ -78,7 +78,7 @@ Search its store for "smokeless grill" and you get four results: a stovetop doub
 
 That matters for two reasons. Replacement grill plates and drip pans can get scarce once a maker stops promoting a line, and a scratched plate is the part that usually fails first. Warranty support also thins out.
 
-You can still buy the grill on Amazon. If you want to see what owners say, the [Amazon customer reviews page](https://www.amazon.com/Is-the-Gotham-Steel-Smokeless-Grill-Still-Sold/product-reviews/B075X25LN2/?tag=kitchenpot-20) is worth ten minutes. Just know the maker's own site no longer lists it, so support may be thinner.
+You can still buy the grill on Amazon. Just know the maker's own site no longer lists it, so support may be thinner.
 
 ## Our Picks at a Glance
 
@@ -233,7 +233,7 @@ It also stored flat, which is more than you can say for the Ninja Foodi grill. I
 
 Ceramic nonstick is a thin, glass-like layer applied over metal. It is slick when new and it does not need oil to release food, which is why so many indoor grills use it.
 
-It also wears out. The layer is thin, and both heat cycling and scratching thin it further. Loss of slickness over months of use is the most common complaint in owner reviews of ceramic nonstick surfaces. That applies to a grill grate just as much as to a pan.
+It also wears out. The layer is thin, and both heat cycling and scratching thin it further. Loss of slickness over months of use is the most common weakness of ceramic nonstick surfaces. That applies to a grill grate just as much as to a pan.
 
 Three habits slow it down. Use wood or silicone tools rather than metal, even on a plate marked metal-safe. Keep the dial below maximum for everyday cooking. Let the plate cool before washing, because cold water on a hot coating causes micro-cracks.
 
@@ -259,13 +259,13 @@ Skip abrasives entirely. The manual warns against steel wool and harsh scouring 
 
 Let the plate cool first. The same rule applies to [hard-anodized cookware](/blog/how-to-clean-hard-anodized-cookware/) and to any [ceramic pan](/blog/how-to-clean-ceramic-pan/): thermal shock does more damage than dirt.
 
-## What Owners Report Over Time
+## How It Holds Up Over Time
 
-Owner reviews of this grill fall into a clear pattern, and it matches the mechanism. Easy cleanup and fast heating get praised while the grill is new. Coating wear and sticking come up once a grill has some age on it.
+This grill follows a clear pattern, and it matches how the coating works. Cleanup is easy and heating is fast while the grill is new. Coating wear and sticking start once it has some age on it.
 
-Smoke feedback splits by menu. People grilling chicken and vegetables report very little smoke. People cooking bacon and fattier cuts report plenty, fan or no fan.
+Smoke depends on the menu. Chicken and vegetables make very little. Bacon and fattier cuts make plenty, fan or no fan.
 
-That split is the most useful thing in those reviews. It tells you the grill is not broken when it smokes with bacon. It is doing what physics allows.
+That split is the most useful thing to know. It tells you the grill is not broken when it smokes with bacon. It is doing what physics allows.
 
 None of that is a reason to avoid indoor grilling. It is a reason to buy for the food you actually cook, and to keep a window open.
 

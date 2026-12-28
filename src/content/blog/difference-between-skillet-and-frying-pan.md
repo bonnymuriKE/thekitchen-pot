@@ -132,7 +132,7 @@ Burner size is the other limit. A pan much wider than the burner heats in a bull
 
 You do not need a set. Two pans of the same shape, in different materials, cover almost everything.
 
-The first is a **cast iron skillet**. A [10.25-inch Lodge](https://www.amazon.com/Lodge-Pre-Seasoned-Cast-Iron-Skillet-10-25-Inches/dp/B00006JSUA/?tag=kitchenpot-20) is the standard answer because it costs little, lasts for decades and comes pre-seasoned. Owner reviews for it consistently split along one line: people who keep it dry and oiled love it, and people who leave it in the sink complain about rust. That is the whole learning curve. The surface is rougher than a machined pan, so it takes a few cooks before it releases eggs cleanly.
+The first is a **cast iron skillet**. A [10.25-inch Lodge](https://www.amazon.com/Lodge-Pre-Seasoned-Cast-Iron-Skillet-10-25-Inches/dp/B00006JSUA/?tag=kitchenpot-20) is the standard answer because it costs little, lasts for decades and comes pre-seasoned. It splits along one line: keep it dry and oiled and it lasts for years, but leave it in the sink and it rusts. That is the whole learning curve. The surface is rougher than a machined pan, so it takes a few cooks before it releases eggs cleanly.
 
 [Check Price on Amazon](https://www.amazon.com/Lodge-Pre-Seasoned-Cast-Iron-Skillet-10-25-Inches/dp/B00006JSUA/?tag=kitchenpot-20)
 

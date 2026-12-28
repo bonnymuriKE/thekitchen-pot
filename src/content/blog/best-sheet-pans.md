@@ -35,7 +35,7 @@ source: decap
 
 A sheet pan is probably the hardest-working pan in the kitchen. It bakes cookies, roasts vegetables and chicken, toasts nuts, holds sheet-pan dinners and catches drips under pies.
 
-**The short version:** the Nordic Ware Naturals Half Sheet is the best sheet pan for most kitchens. It's bare aluminum, browns evenly, resists warping and is the top-selling sheet pan on Amazon. Choose the Nordic Ware Quarter Sheet for small ovens, USA Pan for nonstick, and the commercial Winco pans from BakeDeco for great value.
+**The short version:** the [Nordic Ware Naturals Half Sheet](https://www.amazon.com/Nordic-Ware-Natural-Aluminum-Commercial/dp/B0049C2S32/?tag=kitchenpot-20) is the best sheet pan for most kitchens. It's bare aluminum, browns evenly and resists warping. Choose the Nordic Ware Quarter Sheet for small ovens, USA Pan for nonstick, and the commercial Winco pans from BakeDeco for great value.
 
 ## Our Picks at a Glance
 
@@ -64,7 +64,7 @@ The Nordic Ware Naturals Half Sheet is the sheet pan most cooks should start wit
 
 A galvanized steel rod is sealed inside the rolled rim. That reinforcement is what stops the pan from twisting and popping in a hot oven, a common problem with thin pans. Because it's uncoated, there's nothing to scratch or peel, and it handles high-heat roasting and broiling without worry.
 
-It's the best-selling sheet pan on Amazon, with more than 10,000 sold every month and a 4.7-star rating from over 35,000 buyers. The 2-pack is worth it; you'll use both.
+It's the sheet pan professional and home bakers rely on. The 2-pack is worth it; you'll use both.
 
 **What we like:**
 
@@ -91,7 +91,7 @@ A quarter sheet is half the size of a half sheet, and it's one of the most usefu
 
 These Nordic Ware quarter sheets use the same pure aluminum and reinforced rim as the half sheet, so they bake just as evenly. They're also handy for prep: hold chopped ingredients, marinate meat or carry tools to the grill.
 
-They're Amazon's Overall Pick for quarter sheets, with thousands sold every month.
+They're the smart choice for quarter sheets.
 
 **What we like:**
 

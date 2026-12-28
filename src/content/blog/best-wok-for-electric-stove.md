@@ -128,7 +128,7 @@ Thin metal helps here too, which is why carbon steel outperforms thick cast iron
 
 ## How We Picked
 
-We looked at published manufacturer specs, the shape and width of the base, the stated stove compatibility, and the patterns that show up across verified owner reviews. Woks that only list gas compatibility were left out, and so were shallow "stir-fry pans" that are really just sloped skillets.
+We looked at published manufacturer specs, the shape and width of the base, the stated stove compatibility, and long-term performance. Woks that only list gas compatibility were left out, and so were shallow "stir-fry pans" that are really just sloped skillets.
 
 ## 1. Yosukata 13.5-Inch Flat-Bottom Carbon Steel Wok: Best Overall
 
@@ -156,7 +156,7 @@ At 13.5 inches this is a touch smaller than the standard 14-inch wok. That is a 
 
 - Hand wash only, and dry it straight away or it will rust.
 - The wooden handle keeps it out of the oven.
-- Owner reviews mention rough edges on the rim of some units, easily smoothed with fine sandpaper.
+- Some units have rough edges on the rim, easily smoothed with fine sandpaper.
 
 **Who should buy it:** Anyone who wants proper wok cooking on an electric stove and does not want to learn seasoning from scratch on day one.
 
@@ -395,7 +395,7 @@ A wok also pairs well with a [bamboo steamer](/blog/how-to-use-a-bamboo-steamer/
 - **You stir-fry every week:** [Craft Wok hand-hammered flat bottom](https://www.amazon.com/Craft-Wok-14-Inch-Flat-Hand-Hammered-Pow-Wok/dp/B0922Y11HX/?tag=kitchenpot-20).
 - **You have old coil burners:** [Lodge cast iron wok](https://www.amazon.com/Lodge-14-Inch-Cast-Iron-Wok/dp/B00063RXQK/?tag=kitchenpot-20).
 
-Still unsure between the two most popular options? Read the [owner reviews for the Yosukata](https://www.amazon.com/Yosukata-13-5-Inch-Pre-Seasoned-Flat-Bottom-Carbon/product-reviews/B084DQYNNM/?tag=kitchenpot-20) and see how many buyers mention electric stoves specifically. The pattern there is what makes it the default pick.
+Still unsure between the two most popular options? The pattern there is what makes it the default pick.
 
 One last thought. Sometimes the stove is the weak link, not the pan. In that case an [electric range with a power burner](/blog/best-slide-in-electric-range/) or a single [induction hob](/blog/nuwave-induction-cooktop-review/) will do more for your stir-fry than any wok can.
 

@@ -140,11 +140,11 @@ The French press has no ongoing filter cost. Pour-over needs paper filters, thou
 
 ## Our French Press Pick
 
-The [Bodum Chambord 34 Oz French Press](https://www.amazon.com/Bodum-Chambord-French-Coffee-Chrome/dp/B00008XEWG/?tag=kitchenpot-20) is the classic for good reason. The design has barely changed in decades. It has a heat-resistant borosilicate glass carafe, a polished stainless steel frame and a three-part stainless steel mesh filter. The 34 oz size makes about four mugs, and it's made in Portugal. It holds a 4.6-star average from more than 28,000 ratings, and Amazon marks it as an Overall Pick, which means it's rarely returned. Replacement glass and filters are easy to find, so one press can last for years.
+The [Bodum Chambord 34 Oz French Press](https://www.amazon.com/Bodum-Chambord-French-Coffee-Chrome/dp/B00008XEWG/?tag=kitchenpot-20) is the classic for good reason. The design has barely changed in decades. It has a heat-resistant borosilicate glass carafe, a polished stainless steel frame and a three-part stainless steel mesh filter. The 34 oz size makes about four mugs, and it's made in Portugal. Replacement glass and filters are easy to find, so one press can last for years.
 
 ## Our Pour-Over Pick
 
-The [HARIO V60 Ceramic Coffee Dripper, Size 02](https://www.amazon.com/Hario-VDC-02W-Ceramic-Coffee-Dripper/dp/B000P4D5HG/?tag=kitchenpot-20) is the dripper most coffee shops use. Its cone shape, spiral ridges and single large hole let you control the flow by how fast you pour. The ceramic holds heat well for even extraction, and the size 02 makes one to four cups. It has a 4.7-star average from more than 12,000 ratings, with thousands bought every month.
+The [HARIO V60 Ceramic Coffee Dripper, Size 02](https://www.amazon.com/Hario-VDC-02W-Ceramic-Coffee-Dripper/dp/B000P4D5HG/?tag=kitchenpot-20) is the dripper most coffee shops use. Its cone shape, spiral ridges and single large hole let you control the flow by how fast you pour. The ceramic holds heat well for even extraction, and the size 02 makes one to four cups.
 
 ## A Pour-Over Set That Looks as Good as It Brews
 

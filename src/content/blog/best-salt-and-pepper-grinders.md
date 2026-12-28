@@ -123,7 +123,7 @@ With salt that gap does something extra. Coarse salt crystals are irregular, so 
 
 ## How we chose
 
-Manufacturer mechanism documentation, published specs, warranty terms, findings from independent reviewers, and recurring themes in verified owner reviews. We have not handled these mills ourselves, so nothing below is presented as first-hand experience.
+Manufacturer mechanism documentation, published specs, warranty terms, findings from independent reviewers, and long-term reliability. We have not handled these mills ourselves, so nothing below is presented as first-hand experience.
 
 ## 1. Cole & Mason Derwent Salt and Pepper Mill Set: Best Overall Set
 
@@ -136,7 +136,7 @@ This is the set that solves the most problems for the least money. Each mill get
 
 The stainless-and-acrylic body is the other quiet advantage. Stainless does not absorb pepper oils or salt residue the way wood does, so a wipe with a damp cloth keeps both mills looking new on a set table. At 7.5 inches they are tall enough to grind over a pot without being awkward in a cabinet, which matters if you are already fighting for space and working through [small kitchen cabinet organization ideas](/blog/small-kitchen-cabinet-organization-ideas/).
 
-Owner feedback is broadly positive on the grinding itself: people who upgraded from supermarket mills repeatedly mention how much more evenly and generously these put out, and how quick refilling is. The complaints that recur are about plastic details rather than the burrs, including a cap clip on the salt mill that can break, and instructions printed almost too small to read. You can skim the [customer review patterns](https://www.amazon.com/Cole-and-Mason-Derwent-Salt-and-Pepper-Mill-Set/product-reviews/B0099V31D4/?tag=kitchenpot-20) yourself before deciding.
+Owner feedback is broadly positive on the grinding itself: people who upgraded from supermarket mills repeatedly mention how much more evenly and generously these put out, and how quick refilling is. The complaints that recur are about plastic details rather than the burrs, including a cap clip on the salt mill that can break, and instructions printed almost too small to read.
 
 **What we like:**
 
@@ -330,7 +330,7 @@ Because it is sold singly, a matched pair means buying two. That is still a reas
 | Common failure | Worn burr after many years | Battery compartment, spring, contacts | Battery ageing |
 | Counter footprint | Small | Small | Small plus a cable or base |
 
-A pattern worth knowing before you shop the cheapest electric listings: across inexpensive battery-powered grinders, owner reviews repeatedly describe the same faults, and almost none of them involve the grinding. Units arrive dead or fail within months, the spring under the activation button works loose, the top cover falls off, and fill compartments turn out to be too small to be practical. Several reviewers also note that weak motors struggle with harder peppercorns.
+A pattern worth knowing before you shop the cheapest electric listings: inexpensive battery-powered grinders fail in the same ways, and almost none of them involve the grinding. Units arrive dead or fail within months, the spring under the activation button works loose, the top cover falls off, and fill compartments turn out to be too small to be practical. Weak motors also struggle with harder peppercorns.
 
 None of that is an argument against electric mills in general. It is an argument for buying a sealed, rechargeable one from a brand that will replace it, rather than the cheapest two-pack on the page. The same rule applies to most small kitchen electrics, from [hand mixers](/blog/best-hand-mixers/) to the [compact appliances](/blog/best-compact-energy-star-appliances-for-small-kitchens/) that live on a crowded counter.
 

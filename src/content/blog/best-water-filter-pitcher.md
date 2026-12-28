@@ -39,7 +39,7 @@ A filter pitcher is the simplest fix. No plumbing, no installation, just fill it
 
 Not all pitchers filter the same things, though, and the differences in filter life and flow speed matter as much as the price.
 
-**The short version:** the Brita Large 10-Cup Elite Pitcher is the best overall, with a six-month filter certified to reduce lead, microplastics and dozens of other contaminants. Choose ZeroWater if you want water with almost no dissolved solids, or Clearly Filtered for the broadest contaminant removal, including fluoride. The LifeStraw Home is a beautiful glass option, and the Brita XL 27-cup dispenser suits big households.
+**The short version:** the [Brita Large 10-Cup Elite Pitcher](https://www.amazon.com/Brita-Large-10-Cup-Elite-Filter-Pitcher/dp/B0B3GK9RW6/?tag=kitchenpot-20) is the best overall, with a six-month filter certified to reduce lead, microplastics and dozens of other contaminants. Choose ZeroWater if you want water with almost no dissolved solids, or Clearly Filtered for the broadest contaminant removal, including fluoride. The LifeStraw Home is a beautiful glass option, and the Brita XL 27-cup dispenser suits big households.
 
 ## Our Picks at a Glance
 

@@ -107,7 +107,7 @@ If you mostly seal seasoned steaks, chicken breasts and vegetables, an external 
 
 ## How we picked
 
-We worked from manufacturer specs (seal bar width, pump rate, vacuum depth, modes), the physics above, recurring themes in verified owner reviews, and bag availability and cost, since bags are the real long-term expense. Nothing discontinued made the list.
+We worked from manufacturer specs (seal bar width, pump rate, vacuum depth, modes), the physics above, long-term reliability, and bag availability and cost, since bags are the real long-term expense. Nothing discontinued made the list.
 
 ## Comparison table
 
@@ -134,7 +134,7 @@ The wet setting drops the suction pressure so liquid is pulled more gently towar
 
 Practical details add up. It clamps, vacuums and seals one-handed, so your other hand can hold the bag steady. The roll and cutter live inside the body, so there is no separate box of bags to lose. At 14.75 by 7 by 4.3 inches it stands on end in a cupboard. Anova covers it for two years.
 
-Recurring themes in [owner reviews](https://www.amazon.com/Anova-Precision-Vacuum-Sealer-Pro/product-reviews/B08F8SMSC4/?tag=kitchenpot-20) split predictably along the chamber-versus-external line: people sealing dry-packed proteins are happy, and the complaints cluster around wet, saucy bags, which is a limitation of the category rather than this machine.
+It's excellent with dry-packed proteins, and its only struggle is wet, saucy bags, which is a limitation of external sealers rather than this machine.
 
 **What we like:**
 

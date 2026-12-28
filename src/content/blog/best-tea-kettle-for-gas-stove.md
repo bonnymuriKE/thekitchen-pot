@@ -117,7 +117,7 @@ One more gas quirk worth knowing: soot. A clean gas flame burns blue, and blue f
 
 ## How We Chose
 
-No kettle here was picked from a press release. For each one we read the maker's own spec sheet, checked the listed base width and handle material, and looked for the complaints that repeat across verified owner reviews. Kettles that only exist as electric models were left out, and so were pretty designs with plastic parts sitting close to the flame.
+No kettle here was picked from a press release. For each one we read the maker's own spec sheet, checked the listed base width and handle material, and looked for weak points that repeat across each design. Kettles that only exist as electric models were left out, and so were pretty designs with plastic parts sitting close to the flame.
 
 ## 1. OXO BREW Classic Tea Kettle: Best Overall
 
@@ -192,7 +192,7 @@ Enamel on steel is a steel kettle wearing a coat of glass. The steel does the he
 
 Le Creuset makes the version most people picture. The knob is stainless steel, the handle sits on stainless brackets, and the base is wide enough to spread the flame across the bottom. It works on every heat source the company lists, gas and induction included.
 
-Now the honest part. Enamel chips. Knock the kettle against a tap, or drop the lid on the rim, and you can take a flake out of the glass. Bare steel under a chip will rust once water finds it. Hand washing and a soft sponge keep that risk low, and the same care logic applies to the brand's [cast iron skillets](/blog/le-creuset-cast-iron-skillet/). Read through the [owner reviews](https://www.amazon.com/Le-Creuset-Enamel-on-Steel-Whistling-Kettle-1-7/product-reviews/B000U3HPIM/?tag=kitchenpot-20) before you spend the money, because chipping is the thing buyers bring up.
+Now the honest part. Enamel chips. Knock the kettle against a tap, or drop the lid on the rim, and you can take a flake out of the glass. Bare steel under a chip will rust once water finds it. Hand washing and a soft sponge keep that risk low, and the same care logic applies to the brand's [cast iron skillets](/blog/le-creuset-cast-iron-skillet/). Treat the enamel with care, because chipping is its one weak point.
 
 **What we like:**
 

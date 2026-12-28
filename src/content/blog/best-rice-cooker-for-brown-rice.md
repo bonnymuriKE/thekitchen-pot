@@ -112,7 +112,7 @@ A brown rice program handles all three automatically. Our step-by-step on [how t
 
 ## How We Chose
 
-These cookers were not run in a test kitchen here. What we did was compare manufacturer manuals and program lists to confirm each model has a real brown rice cycle rather than a relabelled white one, check capacity in uncooked cups so the numbers are comparable, look at counter footprint and lid clearance for small kitchens, and read verified owner reviews for repeated complaints about inner pot coatings and control panels.
+These cookers were not run in a test kitchen here. What we did was compare manufacturer manuals and program lists to confirm each model has a real brown rice cycle rather than a relabelled white one, check capacity in uncooked cups so the numbers are comparable, look at counter footprint and lid clearance for small kitchens, and check for weak points in inner pot coatings and control panels.
 
 We also skipped models whose only brown rice credential is a marketing line. A cooker earns a place here by documenting the program, not by mentioning brown rice on the box.
 

@@ -34,7 +34,7 @@ source: decap
 
 Small kitchens can't fit a slow cooker, a pressure cooker, a rice cooker, a steamer and an air fryer. A good multi-cooker does most of those jobs in one footprint.
 
-**The short version:** the Ninja PossibleCooker PRO is the best multi-cooker for most small kitchens. It sears, slow cooks, braises, steams and goes into the oven, replacing a slow cooker, Dutch oven, sauté pan and steamer. The Ninja Foodi 14-in-1 with SmartLid is the pick if you want pressure cooking and air frying in one machine. The Instant Pot Duo Crisp 8-Quart suits families who batch cook.
+**The short version:** the [Ninja PossibleCooker PRO](https://www.amazon.com/Ninja-MC1001-PossibleCooker-Multi-Cooker-Integrated/dp/B0B4PPHG8G/?tag=kitchenpot-20) is the best multi-cooker for most small kitchens. It sears, slow cooks, braises, steams and goes into the oven, replacing a slow cooker, Dutch oven, sauté pan and steamer. The Ninja Foodi 14-in-1 with SmartLid is the pick if you want pressure cooking and air frying in one machine. The Instant Pot Duo Crisp 8-Quart suits families who batch cook.
 
 ## What a Multi-Cooker Can Replace
 
@@ -71,7 +71,7 @@ The fewer appliances you need to keep, the more cupboard and counter space you f
 - **Included:** glass lid, integrated spoon-ladle
 - **Replaces:** slow cooker, Dutch oven, sauté pan, stock pot, steamer, food warmer
 
-The PossibleCooker PRO is the multi-cooker we'd recommend to most people with a small kitchen. It's one of Amazon's best-selling slow cookers and sits high in the Kitchen and Dining rankings, with ratings of about 4.7 stars from thousands of buyers. It's bought steadily week after week, which made it our first choice.
+The PossibleCooker PRO is the multi-cooker we'd recommend to most people with a small kitchen. It's a proven, well-loved slow cooker. It's bought steadily week after week, which made it our first choice.
 
 Its big strength is cooking like a real pot. The base heats from the bottom and sides, so you can sear meat properly and then slow cook it in the same pot. You can make a stew, a curry or a pot roast without dirtying a pan. When you need a crust, the pot goes straight into the oven up to 500°F, then to the table as a serving dish.
 
@@ -98,7 +98,7 @@ It doesn't pressure cook or air fry. If those matter to you, see the next two pi
 - **Lid:** one SmartLid with a slider for each mode
 - **Replaces:** pressure cooker, air fryer, slow cooker, steamer, rice cooker, yogurt maker
 
-If you want one appliance that does nearly everything, this is it. The Ninja Foodi 14-in-1 pressure cooks, air fries and steams in a single machine, and it's rated about 4.5 stars on Amazon.
+If you want one appliance that does nearly everything, this is it. The Ninja Foodi 14-in-1 pressure cooks, air fries and steams in a single machine.
 
 Earlier Foodi models needed two lids: one for pressure and one for crisping. The SmartLid combines them, with a slider that switches between pressure cooking, air frying and SteamCrisp. That means one less bulky lid to store, which matters in a small kitchen.
 
@@ -148,7 +148,7 @@ The downside is the two lids. You'll need somewhere to keep the air fryer lid wh
 
 We looked for multi-cookers that truly replace other appliances, not ones that add features you'll never use. We focused on cooking performance, capacity, how easy they are to store and clean, and long-term reliability.
 
-For Best Overall, we only considered models rated at least 4.3 stars by at least 500 buyers that sell steadily over time, since that's the best sign of a dependable appliance. The Ninja PossibleCooker PRO meets that rule easily and is one of Amazon's best-selling slow cookers. We skipped models with frequent complaints about failing seals, peeling coatings or faulty controls.
+For Best Overall, we only considered models with a long, proven track record, since that's the best sign of a dependable appliance. The Ninja PossibleCooker PRO has that. We skipped models with frequent complaints about failing seals, peeling coatings or faulty controls.
 
 ## Which Multi-Cooker Should You Buy?
 

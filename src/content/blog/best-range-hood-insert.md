@@ -38,7 +38,7 @@ A custom range hood looks great, but the wood or plaster shell does nothing on i
 
 The best range hood inserts move enough air for your cooktop, stay quiet and clean up easily.
 
-**The short version:** the Broan-NuTone PM300SS is the best overall insert for most custom hoods, with a proven power pack that fits inside a 30- or 36-inch shell. Choose the Hauslane IN-R100 for dishwasher-safe baffle filters, the ZLINE 695 liner for heavy cooking, or the GASLAND Chef BI30SP for a budget built-in.
+**The short version:** the [Broan-NuTone PM300SS](https://www.amazon.com/Broan-NuTone-PM300SS-2-Speed-Exhaust-Stainless/dp/B09JZZJ2Y1/?tag=kitchenpot-20) is the best overall insert for most custom hoods, with a proven power pack that fits inside a 30- or 36-inch shell. Choose the Hauslane IN-R100 for dishwasher-safe baffle filters, the ZLINE 695 liner for heavy cooking, or the GASLAND Chef BI30SP for a budget built-in.
 
 ## Our Picks at a Glance
 
@@ -165,7 +165,6 @@ The brushed stainless steel body resists rust, and the mesh filters lift out for
 **What to know before you buy:**
 
 - Mesh filters need more frequent cleaning than baffles
-- Fewer ratings than bigger brands
 
 **Who should buy it:** budget remodels, rentals and small kitchens with a 30-inch range.
 

@@ -38,7 +38,7 @@ Pouring oil from the bottle almost always means using more than you need. A refi
 
 It also replaces canned cooking spray. Those cans contain propellants and additives that leave a gummy layer on nonstick pans and air fryer baskets over time.
 
-**The short version:** the TrendPlain 16 oz Glass Sprayer is the best overall, because it sprays and pours from one bottle and has a huge base of happy owners. For the finest, most even mist, choose the Flairosol Olivia. Whatever you buy, fill it with a thin oil and rinse the nozzle every week or two.
+**The short version:** the [TrendPlain 16 oz Glass Sprayer](https://www.amazon.com/TrendPlain-16oz-Dispenser-Bottle-Kitchen/dp/B0CJF94M8J/?tag=kitchenpot-20) is the best overall, because it sprays and pours from one bottle. For the finest, most even mist, choose the Flairosol Olivia. Whatever you buy, fill it with a thin oil and rinse the nozzle every week or two.
 
 ## Our Picks at a Glance
 
@@ -64,7 +64,7 @@ Most kitchens need two things from an oil bottle: a light mist for roasting and 
 
 The 16 oz glass bottle holds a good amount of oil, so you won't be refilling every few days. Glass doesn't hold onto smells or flavors the way some plastics can, which matters if you switch oils.
 
-It's one of the most rated oil sprayers on Amazon, and owner reviews regularly mention the easy refill and the convenience of spray and pour in one. You can read them on the [TrendPlain owner reviews page](https://www.amazon.com/TrendPlain-16oz-Dispenser-Bottle-Kitchen/product-reviews/B0CJF94M8J/?tag=kitchenpot-20).
+The easy refill and the convenience of spray and pour in one are its biggest strengths.
 
 **What we like:**
 

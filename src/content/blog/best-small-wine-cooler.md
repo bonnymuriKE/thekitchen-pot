@@ -160,7 +160,6 @@ At 30 bottles, it holds the most here. The compressor keeps a steady temperature
 
 - Needs a 15-inch opening and a nearby outlet
 - Deeper than the other picks at 22.4 inches
-- Rated a little lower than our top picks, though it has hundreds of reviews
 
 **Who should buy it:** Homeowners and renters with a spare base cabinet or a dead trash-compactor space.
 
@@ -240,19 +239,18 @@ Every other cooler here is narrow and deep. The Koolatron flips that around. It 
 
 Bottles store with their necks facing out. That makes labels easy to read through the glass, and it turns a small collection into something you can display. Two zones let you keep reds and whites at different temperatures.
 
-It has fewer reviews than our other picks, but it has been sold for years and owners rate it highly. Like other thermoelectric coolers, it needs a room that stays reasonably cool. If you are planning a galley layout, our [galley kitchen ideas](/blog/galley-kitchen-ideas/) cover clearances and walkway widths.
+It has been sold for years and is well made. Like other thermoelectric coolers, it needs a room that stays reasonably cool. If you are planning a galley layout, our [galley kitchen ideas](/blog/galley-kitchen-ideas/) cover clearances and walkway widths.
 
 **What we like:**
 
 - Only 10 inches deep, so it hugs a wall
 - Labels face out for easy browsing
 - Two zones
-- Long-running model with high owner ratings
+- Long-running, proven model
 
 **What to know before you buy:**
 
 - Wide at 22.5 inches, so it needs wall space
-- Fewer reviews than the other picks
 - Best in a cool room
 
 **Who should buy it:** Galley kitchens, hallways and dining nooks where depth is tight but a stretch of wall is free.

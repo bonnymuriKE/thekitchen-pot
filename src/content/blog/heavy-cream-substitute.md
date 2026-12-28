@@ -115,7 +115,7 @@ A powerful blender makes tofu and cashew creams much smoother. [The best blender
 
 Powdered heavy cream keeps in the pantry for months and can be mixed with water whenever you need it. It's handy if you only use cream occasionally and hate pouring half a carton away.
 
-The [Hoosier Hill Farm Heavy Cream Powder](https://www.amazon.com/Hoosier-Hill-Farm-Heavy-Powder/dp/B00OCV3QRW/?tag=kitchenpot-20) is an Amazon's Choice pick with thousands bought every month. It's made from real cream and nonfat dry milk. Stir it into coffee, soups and pasta sauces, use it dry in baking, or mix it with water for cooking. Reconstituted cream powder doesn't whip as well as fresh cream, so keep coconut cream for toppings.
+The [Hoosier Hill Farm Heavy Cream Powder](https://www.amazon.com/Hoosier-Hill-Farm-Heavy-Powder/dp/B00OCV3QRW/?tag=kitchenpot-20) is the one we keep in the pantry. It's made from real cream and nonfat dry milk. Stir it into coffee, soups and pasta sauces, use it dry in baking, or mix it with water for cooking. Reconstituted cream powder doesn't whip as well as fresh cream, so keep coconut cream for toppings.
 
 ## Which Substitute for Which Recipe
 

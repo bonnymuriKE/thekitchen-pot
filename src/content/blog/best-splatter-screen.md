@@ -39,7 +39,7 @@ A splatter screen is a simple fix. It sits over the pan, stops the oil and lets 
 
 The trick is choosing one that fits your pans, is easy to clean and doesn't trap so much steam that your food goes soft.
 
-**The short version:** the OXO Good Grips Stainless Steel Splatter Screen is the best overall, with a perforated steel face that won't clog and cleans in seconds. Get the U.S. Kitchen Supply 3-piece set if you cook in several pan sizes, or the HexClad folding screen for silicone that stores flat. The Frywall gives you full access to the pan, and the RSVP Endurance is a sturdy budget mesh screen.
+**The short version:** the [OXO Good Grips Stainless Steel Splatter Screen](https://www.amazon.com/OXO-Stainless-Splatter-Screen-Folding/dp/B0007VO0DU/?tag=kitchenpot-20) is the best overall, with a perforated steel face that won't clog and cleans in seconds. Get the U.S. Kitchen Supply 3-piece set if you cook in several pan sizes, or the HexClad folding screen for silicone that stores flat. The Frywall gives you full access to the pan, and the RSVP Endurance is a sturdy budget mesh screen.
 
 ## Our Picks at a Glance
 
@@ -68,7 +68,6 @@ Most splatter screens use woven mesh, which catches grease in every tiny gap. Th
 
 The raised rings on the face help it sit steadily on pans of different sizes. The soft handle stays comfortable and rests over the pan's own handle, then folds flat so the screen slides into a drawer. Because there's no fine mesh to burn or tear, it holds up for years.
 
-It has thousands of ratings and a 4.4-star average on Amazon.
 
 **What we like:**
 
@@ -98,7 +97,7 @@ A screen that's too big slides around, and one that's too small leaves gaps. Thi
 
 The fine, double-thick mesh catches tiny droplets while letting steam out freely, so fried food stays crisp. Three small feet on each screen let you set it down on the counter without the greasy side touching anything. The screens also work as strainers or for dusting powdered sugar.
 
-U.S. Kitchen Supply screens are among the highest-rated on Amazon, with thousands of reviews.
+U.S. Kitchen Supply screens are simple and well made.
 
 **What we like:**
 
@@ -189,7 +188,6 @@ The RSVP Endurance is a simple, well-made mesh screen at a low price. Two layers
 
 The long handle keeps your hand away from the heat. It's a no-frills screen that does the job and lasts.
 
-It holds a 4.4-star average from well over a thousand ratings.
 
 **What we like:**
 

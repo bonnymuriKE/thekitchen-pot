@@ -141,7 +141,7 @@ Because the inner pot tapers slightly towards the base, a basket that is a close
 
 ## How We Chose
 
-Manufacturer and retailer specs for dimensions and materials, matched against published Instant Pot inner-pot measurements so the fit claims are real. After that: recurring themes in verified owner reviews, and whether each basket solves a problem the included trivet does not. None of these were tested in our kitchen.
+Manufacturer and retailer specs for dimensions and materials, matched against published Instant Pot inner-pot measurements so the fit claims are real. After that: long-term performance, and whether each basket solves a problem the included trivet does not. None of these were tested in our kitchen.
 
 ## 1. Salbree Steamer Basket, 6-Quart: Best Overall
 
@@ -224,7 +224,7 @@ This official set gives you two mesh baskets in different sizes that nest inside
 
 The dual-purpose angle is real too. A fine mesh basket is a perfectly good colander, so it earns its shelf space twice over, and it comes straight out of the dishwasher.
 
-Owner reviews of the large basket are strongly positive, and the recurring praise is specific: people single out the raised feet keeping food out of the water and the handle making it easy to lift a hot load out. The one complaint that comes up more than once is minor, that water tends to sit under the top rim and needs a shake out before you put it away. You can read the [customer reviews here](https://www.amazon.com/Instant-Pot-Official-Mesh-Steamer-Basket-Set/product-reviews/B07WSRLD95/?tag=kitchenpot-20) and judge for yourself.
+The large basket's raised feet keep food out of the water, and the handle makes it easy to lift a hot load out. The one complaint that comes up more than once is minor, that water tends to sit under the top rim and needs a shake out before you put it away.
 
 **What we like:**
 

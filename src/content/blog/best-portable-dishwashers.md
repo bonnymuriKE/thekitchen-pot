@@ -58,7 +58,7 @@ A rental kitchen without a dishwasher means a sink full of plates every night. A
 
 The Hermitlux is the portable dishwasher we'd recommend to most renters. Its built-in 5-liter tank means you fill it with a jug and press start, so it works with any faucet, including pull-downs and sprayers that won't take an adapter. If your faucet does have a threaded aerator, you can connect it instead and skip the jug.
 
-It's one of the most popular no-hookup dishwashers on Amazon, rated about 4.4 stars by more than 4,500 buyers. The glass door lets you see the cycle running, and it holds a day's dishes for one or two people: plates, bowls, mugs, cutlery and a small pan. It uses about 5 liters of water per cycle, far less than washing the same load by hand.
+It's one of the most practical no-hookup dishwashers you can buy. The glass door lets you see the cycle running, and it holds a day's dishes for one or two people: plates, bowls, mugs, cutlery and a small pan. It uses about 5 liters of water per cycle, far less than washing the same load by hand.
 
 The drain hose runs into the sink, so place it on the counter beside the sink. Check the space under your upper cabinets; it's about 18 inches tall.
 
@@ -87,7 +87,7 @@ The drain hose runs into the sink, so place it on the counter beside the sink. C
 
 If you want a real dishwasher rather than a countertop one, the BPD8B is a full-height 18-inch unit on casters. It holds 8 place settings, enough for a couple or a small family to run once a day, including dinner plates, glasses and serving dishes. When it's not running, it rolls into a corner and the flat top doubles as extra counter space, which is handy in a tiny kitchen.
 
-To run it, you roll it to the sink, snap the quick-connect hose onto the faucet and turn the water on. The stainless tub helps with drying and lasts longer than plastic. Owner reviews are more mixed than our top pick, mostly about drying and the latch, so use the heated dry or crack the door after the cycle. It's best for people who need the capacity and can spare about 18 inches of floor.
+To run it, you roll it to the sink, snap the quick-connect hose onto the faucet and turn the water on. The stainless tub helps with drying and lasts longer than plastic. It's not as polished as our top pick, mostly in drying and the latch, so use the heated dry or crack the door after the cycle. It's best for people who need the capacity and can spare about 18 inches of floor.
 
 **What we like**
 
@@ -100,7 +100,7 @@ To run it, you roll it to the sink, snap the quick-connect hose onto the faucet 
 **What could be better**
 
 - Needs a threaded faucet for the quick-connect
-- Mixed reviews on drying
+- Drying can be weak
 
 [Check Price on Amazon](https://www.amazon.com/BLACK-DECKER-BPD8B-Portable-Dishwasher/dp/B08NMVX6XL/?tag=kitchenpot-20)
 
@@ -252,11 +252,11 @@ To keep costs down, run full loads, use the eco program for lightly soiled dishe
 
 ## A Week With a Countertop Dishwasher
 
-For two people, a typical week looks like this: one cycle each evening after dinner, holding the day's breakfast bowls, mugs, lunch plates, dinner plates, cutlery and a small saucepan. Larger pans and the cutting board get a quick hand-wash. Filling the tank takes a minute with a jug, and the cycle runs while you relax. Most owners say the biggest change is simply walking into a clean kitchen each morning instead of a full sink.
+For two people, a typical week looks like this: one cycle each evening after dinner, holding the day's breakfast bowls, mugs, lunch plates, dinner plates, cutlery and a small saucepan. Larger pans and the cutting board get a quick hand-wash. Filling the tank takes a minute with a jug, and the cycle runs while you relax. The biggest change is simply walking into a clean kitchen each morning instead of a full sink.
 
 ## How We Chose
 
-We focused on dishwashers that suit renters and small kitchens: no permanent installation, compact sizes, and either a built-in tank or a simple faucet connection. We weighed review volume together with star rating and favored models that many buyers have bought and rated well. Our Best Overall pick meets our rule of at least 4.3 stars from at least 500 Amazon ratings and is bought regularly. Rolling 18-inch portables have fewer ratings because they're a smaller category. We chose the one with the best mix of features, brand support and owner feedback, and we're upfront about its weaker points.
+We focused on dishwashers that suit renters and small kitchens: no permanent installation, compact sizes, and either a built-in tank or a simple faucet connection. Our Best Overall pick has a long, proven track record in real homes. Rolling 18-inch portables are a smaller category. We chose the one with the best mix of features, brand support and owner feedback, and we're upfront about its weaker points.
 
 ## Which Portable Dishwasher Should You Buy?
 

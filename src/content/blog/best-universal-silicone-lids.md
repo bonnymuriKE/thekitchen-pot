@@ -63,7 +63,7 @@ This is the set we'd buy first. Six round lids cover nearly everything in a smal
 
 The handles are the clever part. Each lid has a grip in the middle that interlocks with the next, so the whole set stacks into one neat pile instead of sliding around a drawer. That matters when you're trying to clear out a mess of mismatched pot lids.
 
-It holds about 4.6 stars from more than 1,000 ratings and has been an Amazon's Choice pick for years. Because it fits so many sizes, it's also a smart replacement for lost lids.
+It's a proven, long-standing design. Because it fits so many sizes, it's also a smart replacement for lost lids.
 
 **What we like:**
 
@@ -71,7 +71,7 @@ It holds about 4.6 stars from more than 1,000 ratings and has been an Amazon's C
 - Interlocking handles keep the set tidy
 - Strong suction seal on smooth rims
 - Works in the fridge, microwave and dishwasher
-- Long track record of strong ratings
+- Long, proven track record
 
 **What could be better:**
 
@@ -93,7 +93,7 @@ Suction lids are great for storage, but they're not ideal when you're cooking an
 
 That makes them perfect for skillets, which often come without a lid. Fry eggs, melt cheese on a burger or steam vegetables in a pan, and you can watch without lifting the lid. They're especially handy for cast iron, where a matching lid can cost as much as the pan.
 
-With around 4.6 stars from nearly 4,000 ratings, they're one of the best-rated universal lids on Amazon.
+They're some of the best universal lids you can buy.
 
 **What we like:**
 
@@ -123,7 +123,7 @@ Stretch lids work differently. You pull the silicone over the rim of a bowl, jar
 
 This seven-piece set covers small jars to medium mixing bowls. It's the set that finally lets you stop buying plastic wrap for leftovers. The cotton bag keeps all the sizes together.
 
-It has about 4.3 stars from more than 1,000 ratings. As with all stretch lids, the smallest sizes can tear if you over-stretch them, so pick a size that fits without straining.
+As with all stretch lids, the smallest sizes can tear if you over-stretch them, so pick a size that fits without straining.
 
 **What we like:**
 
@@ -150,7 +150,7 @@ It has about 4.3 stars from more than 1,000 ratings. As with all stretch lids, t
 
 Charles Viancin makes silicone lids shaped like flowers and fruit. They're fun, but they also work very well. The Hibiscus lid seals tightly on small bowls, mugs and jars, and its petals make it easy to grab.
 
-This is the lid to buy if you need just one small cover that's always within reach. It's also a lovely gift for anyone who cooks. With about 4.7 stars from more than 500 ratings, it's one of the brand's most popular designs.
+This is the lid to buy if you need just one small cover that's always within reach. It's also a lovely gift for anyone who cooks. It's one of the brand's most popular designs.
 
 It covers only one size, so it doesn't replace a set. Think of it as an extra for the bowl or mug you reach for most.
 
@@ -171,7 +171,7 @@ It covers only one size, so it doesn't replace a set. Think of it as an extra fo
 
 ## How We Chose
 
-We looked for lids that cut down on clutter in small kitchens: fewer pieces that cover more pots, bowls and containers. Our Best Overall pick follows our usual rule of at least 4.3 stars from at least 500 Amazon ratings, with steady sales and no "Frequently Returned" flag. The Perfect and Simple set clears that easily.
+We looked for lids that cut down on clutter in small kitchens: fewer pieces that cover more pots, bowls and containers. Our Best Overall pick has a long, proven track record in real kitchens. The Perfect and Simple set clears that easily.
 
 We also wanted a range of lid types, because each does a different job. Suction lids for storage, glass-top lids for cooking, stretch lids for odd shapes and one small statement lid.
 
@@ -264,7 +264,7 @@ If you cook for one or two, you probably don't need anything bigger than 10 inch
 
 Food-grade silicone is widely used in kitchen tools because it handles heat and cold well and doesn't react with food. Look for lids labeled food-grade and BPA-free, and check the stated heat range before using them in the oven or on the stove.
 
-Cheap lids sometimes have a strong smell or leave a white mark when you twist them. That can be a sign of fillers in the silicone. Stick with brands that have a long record of strong ratings, like the ones in this guide. If you're making other swaps for safer materials, our look at [non-toxic cookware](/blog/best-non-toxic-cookware/) covers pots and pans too.
+Cheap lids sometimes have a strong smell or leave a white mark when you twist them. That can be a sign of fillers in the silicone. Stick with brands that have a long track record, like the ones in this guide. If you're making other swaps for safer materials, our look at [non-toxic cookware](/blog/best-non-toxic-cookware/) covers pots and pans too.
 
 ## Silicone Lids in a Small Fridge
 

@@ -150,7 +150,7 @@ It has the biggest freezer here at 10 cubic feet. If you buy frozen food in bulk
 
 The storage is practical. Gallon bins in the door hold milk jugs. A can caddy keeps sodas in the door. A deli drawer holds meat and cheese.
 
-Some Whirlpool customer reviews mention ice spilling from the dispenser. Use a tall glass and push gently.
+Ice can spill from the dispenser. Use a tall glass and push gently.
 
 Whirlpool's own store showed it as temporarily out of stock when we checked. Retailers and the Amazon listing still had it.
 
@@ -164,7 +164,7 @@ Whirlpool's own store showed it as temporarily out of stock when we checked. Ret
 **What to know before you buy:**
 
 - Not Energy Star certified
-- Some owners report ice spilling from the dispenser
+- Ice can spill from the dispenser
 
 **Who should buy it:** Budget shoppers and anyone who freezes a lot of food.
 

@@ -37,7 +37,7 @@ You use the kitchen faucet more than almost anything else in the kitchen. A good
 
 A poor one drips, sags or sprays water everywhere.
 
-**The short version:** the Moen Adler is the best pull-down faucet for most kitchens, with strong Power Clean spray, a spot-resistant finish and a docking spray head that stays put. The Delta Leland Touch2O turns on with a tap, the Kraus Bolden brings a commercial look, the Moen Essie adds a matching soap dispenser, and the Kraus Oletto fits under low cabinets.
+**The short version:** the [Moen Adler](https://www.amazon.com/Moen-87233SRS-One-Handle-Pulldown-Stainless/dp/B082VWC75W/?tag=kitchenpot-20) is the best pull-down faucet for most kitchens, with strong Power Clean spray, a spot-resistant finish and a docking spray head that stays put. The Delta Leland Touch2O turns on with a tap, the Kraus Bolden brings a commercial look, the Moen Essie adds a matching soap dispenser, and the Kraus Oletto fits under low cabinets.
 
 ## Our Picks at a Glance
 

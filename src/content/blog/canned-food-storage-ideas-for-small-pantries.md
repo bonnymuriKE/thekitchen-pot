@@ -46,7 +46,7 @@ The fix is to store cans so you can see every label and reach the oldest first. 
 
 A rolling or gravity-fed can rack is the best single upgrade for canned food storage. Cans lie on their side on a slight slope; when you take one from the front, the next rolls forward. It turns a deep shelf into a self-rotating system.
 
-The [Simple Houseware 3-Tier Stackable Can Organizer Rack](https://www.amazon.com/SimpleHouseware-Stackable-Rack-Organizer-Chrome/dp/B01IIXR2II/?tag=kitchenpot-20) is the one we'd start with. It holds up to 36 standard cans across three tiers, and the dividers adjust for different can sizes. It measures about 17 inches wide, 11.5 inches deep and 13.75 inches tall, so it fits most pantry shelves and base cabinets. You can stack two units for 72 cans in the same footprint. It's a long-time favorite, rated about 4.6 stars by more than 30,000 buyers.
+The [Simple Houseware 3-Tier Stackable Can Organizer Rack](https://www.amazon.com/SimpleHouseware-Stackable-Rack-Organizer-Chrome/dp/B01IIXR2II/?tag=kitchenpot-20) is the one we'd start with. It holds up to 36 standard cans across three tiers, and the dividers adjust for different can sizes. It measures about 17 inches wide, 11.5 inches deep and 13.75 inches tall, so it fits most pantry shelves and base cabinets. You can stack two units for 72 cans in the same footprint. It's a long-time favorite.
 
 Load new cans at the back of each tier, and the oldest roll forward automatically. Group by type so beans, tomatoes and soups each have their own lane.
 

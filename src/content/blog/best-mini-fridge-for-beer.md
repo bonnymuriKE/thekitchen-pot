@@ -213,7 +213,7 @@ EUHOMY undercuts the name brands and still gives you the two things that matter.
 
 That 34°F floor is the lowest here. It is colder than beer needs, but the headroom is useful. A fridge that can reach 34°F will hold 38°F comfortably even when the room warms up, because it is not working at its limit. A unit that barely scrapes 40°F on a cool day will struggle in July.
 
-The shelves are removable, so the same bottle arithmetic applies. Pull one out for longnecks. Leave them all in and you get the full can count. Buyers most often mention the digital display and the low price together, and you can read the pattern yourself on the [EUHOMY reviews page](https://www.amazon.com/EUHOMY-128-Can-Beverage-Refrigerator/product-reviews/B099F4321V/?tag=kitchenpot-20).
+The shelves are removable, so the same bottle arithmetic applies. Pull one out for longnecks. Leave them all in and you get the full can count. The digital display and low price are its biggest strengths.
 
 **What we like:**
 
@@ -391,7 +391,7 @@ Frost is the other garage problem. Damp air plus a cold cabinet equals ice on th
 
 ## How We Chose
 
-These picks come from manufacturer spec sheets, published temperature ranges, noise ratings and dimensions, plus patterns in verified owner reviews. We did not test them ourselves.
+These picks come from manufacturer spec sheets, published temperature ranges, noise ratings and dimensions, plus long-term reliability. We did not test them ourselves.
 
 Three filters did most of the work. Every full-size pick had to publish a real temperature range, not just the word "cold". Every pick had to state its cooling type, so nobody buys a thermoelectric cooler expecting compressor performance. And each one had to differ from the rest in size, door style or price. That way the list is a set of real choices, not six versions of the same fridge.
 

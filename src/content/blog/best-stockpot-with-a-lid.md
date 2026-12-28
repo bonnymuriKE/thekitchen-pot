@@ -102,7 +102,7 @@ Nobody on this site has boiled stock in all six of these pots. The shortlist cam
 
 - **Manufacturer specs first.** Capacity, base construction, oven rating and lid material all came from the brands' own product pages.
 - **Base construction stated plainly.** Some of these pots are fully clad and some have an encapsulated disc. Both are fine; the listings rarely tell you which you are getting, so we do.
-- **Owner reports over time.** Warped bases, loose rivets and handles that heat up show up in three-year reviews, not three-week ones.
+- **Long-term performance.** Warped bases, loose rivets and handles that heat up show up after three years, not three weeks.
 - **Fit for the job.** A canner is judged on depth and rack, a pasta pot on its drain, a soup pot on how evenly it simmers.
 - **Still in production.** Every pot here is currently sold, not a discontinued model with leftover stock.
 

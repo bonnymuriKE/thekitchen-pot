@@ -117,7 +117,7 @@ Everyone misses a night or two. When the kitchen gets ahead of you, don't try to
 
 You don't need much, and keeping it together in one spot saves time.
 
-- **Microfiber cloths:** these grab crumbs and grease better than cotton and dry quickly. A pack of [MR.SIGA Microfiber Cleaning Cloths](https://www.amazon.com/MR-SIGA-Microfiber-Cleaning-Cloth-Pack/dp/B07HRCDDL1/?tag=kitchenpot-20) gives you 12 color-coded cloths, so you can use one color for counters, one for the stove and one for the sink. They're rated 4.7 stars by more than 80,000 buyers.
+- **Microfiber cloths:** these grab crumbs and grease better than cotton and dry quickly. A pack of [MR.SIGA Microfiber Cleaning Cloths](https://www.amazon.com/MR-SIGA-Microfiber-Cleaning-Cloth-Pack/dp/B07HRCDDL1/?tag=kitchenpot-20) gives you 12 color-coded cloths, so you can use one color for counters, one for the stove and one for the sink.
 - **An all-purpose spray** safe for your counters
 - **Dish soap and a dish brush**
 - **A small broom and dustpan,** or a cordless stick vacuum

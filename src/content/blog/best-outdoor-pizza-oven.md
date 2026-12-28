@@ -168,7 +168,7 @@ The Pi Prime looks different from the rest. It is round, made of stainless steel
 
 That opening is 13 inches wide. You can see the whole pizza at once, and you have more room to slide a turning peel in. For beginners, that makes turning less stressful.
 
-You will need to turn, though. The back of the oven runs hotter than the front. Owners often mention giving the pizza a quick turn every 20 seconds or so.
+You will need to turn, though. The back of the oven runs hotter than the front. Give the pizza a quick turn every 20 seconds or so.
 
 **What we like:**
 

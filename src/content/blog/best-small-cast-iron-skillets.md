@@ -7,7 +7,7 @@ modDate: 2026-12-31
 author: Boniface Muriuki
 image: "/images/blog/best-small-cast-iron-skillets-cover.webp"
 coverAlt: "Small cast iron skillet with fried eggs and tomatoes"
-excerpt: "A 6 to 8-inch cast iron skillet fries a couple of eggs, sears one steak, bakes a mini cornbread and fits in a crowded cabinet. These five picks cover the best-selling Lodge 8-inch, a 6.5-inch mini, a smooth Lancaster No. 6, Lodge's Chef Collection and Victoria's long-handled pan."
+excerpt: "A 6 to 8-inch cast iron skillet fries a couple of eggs, sears one steak, bakes a mini cornbread and fits in a crowded cabinet. These five picks cover the classic Lodge 8-inch, a 6.5-inch mini, a smooth Lancaster No. 6, Lodge's Chef Collection and Victoria's long-handled pan."
 description: "The best small cast iron skillets from 6 to 8 inches: Lodge 8-inch and 6.5-inch, Lancaster No. 6, Lodge Chef Collection and Victoria, plus sizing and care."
 seo: "The best small cast iron skillets from 6 to 8 inches: Lodge 8-inch and 6.5-inch, Lancaster No. 6, Lodge Chef Collection 8-inch and Victoria 8-inch, plus sizing and care."
 category: Pans And Pots
@@ -36,7 +36,7 @@ A 12-inch cast iron skillet is wonderful until you're cooking two eggs in it. Th
 
 A small 6 to 8-inch skillet does daily jobs better. It heats quickly, lifts easily and fits in a crowded cabinet, which makes it ideal for one or two people and small kitchens.
 
-**The short version:** the Lodge 8-Inch Pre-Seasoned Skillet is the best small cast iron skillet for most people. It's cheap, made in the USA and one of the best-selling pans on Amazon, rated 4.6 stars by well over 100,000 buyers. For single eggs and desserts, add the Lodge 6.5-inch. If you want a smoother, lighter heirloom pan, the Lancaster No. 6 is worth the splurge.
+**The short version:** the [Lodge 8-Inch Pre-Seasoned Skillet](https://www.amazon.com/Lodge-Skillet-Pre-Seasoned-Skillet-Stovetop/dp/B00008GKDG/?tag=kitchenpot-20) is the best small cast iron skillet for most people. It's cheap and made in the USA. For single eggs and desserts, add the Lodge 6.5-inch. If you want a smoother, lighter heirloom pan, the Lancaster No. 6 is worth the splurge.
 
 ## Our Picks at a Glance
 
@@ -60,9 +60,8 @@ A small 6 to 8-inch skillet does daily jobs better. It heats quickly, lifts easi
 - **Seasoning:** 100% natural vegetable oil
 - **Handle:** Signature teardrop handle with hanging hole
 - **Heat sources:** Stove, oven, grill and campfire, including induction
-- **Rating:** 4.6 stars from more than 160,000 ratings
 
-Lodge's 8-inch skillet has been a kitchen staple for decades, and its numbers show it. It's one of the most-reviewed pans on Amazon, and most owners keep it for years. It's cast in South Pittsburg, Tennessee.
+Lodge's 8-inch skillet has been a kitchen staple for decades. Most owners keep it for years. It's cast in South Pittsburg, Tennessee.
 
 The 8-inch size is the sweet spot for small households. It fits two eggs with room to flip, one steak or chicken breast, a grilled cheese, or a small cornbread. It heats in a few minutes and holds that heat steadily, which is what gives cast iron its crisp sear.
 
@@ -148,11 +147,10 @@ It costs several times more than a Lodge. You're paying for the smooth finish, t
 - **Design:** Sloped, spatula-friendly sidewalls and generous pour spouts
 - **Handles:** Longer ergonomic main handle and helper handle
 - **Heat sources:** All stoves, including induction, plus oven and grill
-- **Rating:** 4.6 stars from more than 1,200 ratings
 
 Lodge's Chef Collection is a modern redesign of its classic skillet. The sides slope outward, so a spatula slides under eggs and pancakes more easily. The surface is smoother than the classic line, and the handles are shaped for a firmer grip.
 
-It's still made by Lodge in the USA and comes pre-seasoned. It's an Amazon's Choice pick.
+It's still made by Lodge in the USA and comes pre-seasoned.
 
 The sloped walls make it a little better for flipping and sautéing than the straight-sided classic. If you mostly cook eggs, omelets and quick stir-fries for one, this design makes daily use easier.
 
@@ -298,11 +296,11 @@ Short on burners? Small cast iron skillets also work in a [small toaster oven](/
 
 ## How We Chose
 
-We compared small cast iron skillets on Amazon and from American foundries. We looked at size, weight, cooking surface, handle design, where they're made, and verified owner ratings. We favored pans with long track records and steady sales, and left out brands with patterns of complaints about cracking, warping or rough castings.
+We compared small cast iron skillets on Amazon and from American foundries. We looked at size, weight, cooking surface, handle design, where they're made and how well they hold up over time. We favored pans with long track records and steady sales, and left out brands with patterns of complaints about cracking, warping or rough castings.
 
 ## Which Small Cast Iron Skillet Should You Buy?
 
-For most small kitchens, the [Lodge 8-Inch Skillet](https://www.amazon.com/Lodge-Skillet-Pre-Seasoned-Skillet-Stovetop/dp/B00008GKDG/?tag=kitchenpot-20) is the best buy. It's inexpensive, proven by more than 160,000 owners, and right-sized for one or two people. Add the Lodge 6.5-inch for single eggs and desserts. Choose the Lancaster No. 6 for a smooth, lighter heirloom pan, the Lodge Chef Collection for easier flipping, or the Victoria for a longer, cooler handle.
+For most small kitchens, the [Lodge 8-Inch Skillet](https://www.amazon.com/Lodge-Skillet-Pre-Seasoned-Skillet-Stovetop/dp/B00008GKDG/?tag=kitchenpot-20) is the best buy. It's inexpensive, proven and right-sized for one or two people. Add the Lodge 6.5-inch for single eggs and desserts. Choose the Lancaster No. 6 for a smooth, lighter heirloom pan, the Lodge Chef Collection for easier flipping, or the Victoria for a longer, cooler handle.
 
 Looking for a bigger pan too? [The best lightweight cast iron skillets](/blog/best-lightweight-cast-iron-skillet/) covers 10-inch options, and our [Lodge cast iron skillet review](/blog/lodge-cast-iron-skillet-review/) and [Lancaster cast iron review](/blog/lancaster-cast-iron-review/) go deeper on each brand.
 

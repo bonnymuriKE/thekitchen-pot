@@ -67,7 +67,7 @@ So the best stand mixer for you depends on what you bake and where it will live.
 
 ## How We Chose
 
-Every mixer here is a current model, with specs taken from the maker's own pages. We weighed batch size, bread dough handling, the space each one needs and common patterns in owner reviews. Each pick suits a different baker, from twice-a-year cookie makers to people who bake [sourdough in a proofing basket](/blog/best-bread-proofing-basket-reviews/) every weekend.
+Every mixer here is a current model, with specs taken from the maker's own pages. We weighed batch size, bread dough handling, the space each one needs and long-term reliability. Each pick suits a different baker, from twice-a-year cookie makers to people who bake [sourdough in a proofing basket](/blog/best-bread-proofing-basket-reviews/) every weekend.
 
 ## 1. [KitchenAid Artisan Series 5 Quart Tilt-Head Stand Mixer](https://www.amazon.com/KitchenAid-Artisan-Tilt-Head-Stand-Mixer-KSM150PS/dp/B076B1VM3W/?tag=kitchenpot-20): Best Overall
 
@@ -94,7 +94,7 @@ The front of the head has a power hub for KitchenAid's attachments, such as a pa
 **What to know before you buy:**
 
 - The tilting head needs headroom. Measure the space under your upper cabinets with the head raised, not lowered.
-- Owners often mention the head rocking with very stiff dough, like bagels. Knead those on speed 2.
+- The head can rock with very stiff dough, like bagels. Knead those on speed 2.
 - It is heavy enough that you will not want to lift it in and out of a cabinet every day.
 
 **Who should buy it:** Anyone who bakes cookies, cakes and the odd loaf of bread a few times a month and wants one mixer that does it all.
@@ -152,7 +152,7 @@ It has a carry handle on top and nonslip feet. The 4 quart bowl suits cookies, m
 **What to know before you buy:**
 
 - There is no attachment hub, so it only mixes.
-- It is built for light to medium work. Owners often mention that it labors with stiff bread dough or double batches.
+- It is built for light to medium work. It labors with stiff bread dough or double batches.
 - The housing is mostly plastic, so it is less steady than a heavy die-cast mixer on high speed.
 
 **Who should buy it:** Occasional bakers who want hands-free mixing for cookies and cakes without paying KitchenAid money. If you only bake a few times a year, a hand mixer may be enough.
@@ -332,7 +332,7 @@ Real mixing power depends on three things:
 
 That is why bowl-lift models are rated by "power in the bowl" rather than by watts. It is also why a 300 watt budget mixer and a 325 watt KitchenAid do not perform the same with bread dough, even though the numbers look close.
 
-Use wattage to compare models within one brand. Across brands, look at bowl design, build weight and what owners say about stiff dough. Our guide to [how many watts an Instant Pot uses](/blog/how-many-watts-does-an-instant-pot-use/) shows the same label problem in another appliance.
+Use wattage to compare models within one brand. Across brands, look at bowl design, build weight and how it handles stiff dough. Our guide to [how many watts an Instant Pot uses](/blog/how-many-watts-does-an-instant-pot-use/) shows the same label problem in another appliance.
 
 ## Attachments: Is a Power Hub Worth Having?
 

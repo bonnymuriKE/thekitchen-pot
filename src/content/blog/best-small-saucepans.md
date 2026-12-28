@@ -36,7 +36,7 @@ Ask any cook which pan they use most and the answer is often a small saucepan. O
 
 In a small kitchen, it matters even more, because you probably only have room for a few pans.
 
-**The short version:** the [Cuisinart Chef's Classic 1.5-Quart Saucepan](https://www.amazon.com/Cuisinart-Classic-Stainless-Saucepan-719-16/dp/B00008CM69/?tag=kitchenpot-20) is the best small saucepan for most people. It's affordable stainless steel with an aluminum base for even heating, and it holds a 4.6-star rating from more than 10,000 buyers. For a premium pan that lasts a lifetime, choose the All-Clad D3.
+**The short version:** the [Cuisinart Chef's Classic 1.5-Quart Saucepan](https://www.amazon.com/Cuisinart-Classic-Stainless-Saucepan-719-16/dp/B00008CM69/?tag=kitchenpot-20) is the best small saucepan for most people. It's affordable stainless steel with an aluminum base for even heating. For a premium pan that lasts a lifetime, choose the All-Clad D3.
 
 ## Our Picks at a Glance
 
@@ -56,7 +56,6 @@ In a small kitchen, it matters even more, because you probably only have room fo
 - **Material:** Stainless steel with an aluminum-encapsulated base
 - **Lid:** Stainless steel, tight-fitting
 - **Oven safe:** Up to 550°F
-- **Rating:** 4.6 stars from more than 10,000 ratings
 
 This is the small saucepan we'd recommend to almost anyone. It's inexpensive, well made and the right size for one or two people.
 
@@ -281,7 +280,7 @@ If storage is very tight, choose pieces that nest inside one another, and store 
 
 ## How We Chose
 
-We compared small saucepans on heating, build quality, lid fit, handle comfort, cooktop compatibility, ease of cleaning and verified owner ratings. We favored pans that are regularly bought and well reviewed, and covered a value stainless pan, a premium tri-ply pan and a nonstick option. For the best overall pick, we required at least 4.3 stars from at least 500 ratings.
+We compared small saucepans on heating, build quality, lid fit, handle comfort, cooktop compatibility, ease of cleaning and how well they hold up over time. We covered a value stainless pan, a premium tri-ply pan and a nonstick option.
 
 ## Which Small Saucepan Should You Buy?
 
