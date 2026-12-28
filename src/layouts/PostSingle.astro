@@ -39,7 +39,7 @@ interface Author {
 
 // End of Author Import
 
-const { frontmatter, entry, headings = [], coverProduct = null } = Astro.props;
+const { frontmatter, entry, headings = [], coverProduct = null, showAds = false } = Astro.props;
 
 // Share image for Facebook, Pinterest and other link previews: the article's own
 // cover photo, then the product photo, then the category cover.
@@ -134,7 +134,7 @@ const faqSchema = frontmatter.faq && frontmatter.faq.length > 0 ? {
 const { tags } = frontmatter; // Assuming you're using frontmatter to get article data
 ---
 
-<Layout title={frontmatter.title} article={article} description={frontmatter.description} image={socialImage}>
+<Layout title={frontmatter.title} article={article} description={frontmatter.description} image={socialImage} ads={showAds}>
   <script
         type="application/ld+json"
         set:html={JSON.stringify(articleSchema)}

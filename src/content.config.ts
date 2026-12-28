@@ -29,6 +29,9 @@ const blog = defineCollection({
     seo: z.string().optional().default(description),
     image: z.string().optional(),
     coverAsin: z.string().optional(),
+    // Optional: force display ads on (true) or off (false) for this article.
+    // Left out, ads show only on informational articles.
+    ads: z.boolean().optional(),
     faq: z.array(z.object({
       question: z.string(),
       answer: z.string(),

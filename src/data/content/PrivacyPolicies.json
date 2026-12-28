@@ -8,7 +8,7 @@
   {
     "title": "What We Collect",
     "icon": "mdi:database-lock",
-    "content": "<div class='space-y-4'><p>We collect a limited amount of information from visitors to our site:</p><ul><li><strong>Contact form submissions:</strong> if you reach out to us through our contact form, we collect the name, email address, and message you provide.</li><li><strong>Newsletter sign-ups:</strong> if you subscribe to our newsletter, we collect your email address so we can send you updates.</li><li><strong>Analytics usage data:</strong> like most websites, we use analytics tools to understand how visitors use our site, such as which pages are viewed and how long visitors stay.</li><li><strong>Cookies:</strong> small files stored in your browser that support site functionality, analytics, and affiliate tracking (see below).</li></ul></div>",
+    "content": "<div class='space-y-4'><p>We collect a limited amount of information from visitors to our site:</p><ul><li><strong>Contact form submissions:</strong> if you reach out to us through our contact form, we collect the name, email address, and message you provide.</li><li><strong>Newsletter sign-ups:</strong> if you subscribe to our newsletter, we collect your email address so we can send you updates.</li><li><strong>Analytics usage data:</strong> like most websites, we use analytics tools to understand how visitors use our site, such as which pages are viewed and how long visitors stay.</li><li><strong>Cookies:</strong> small files stored in your browser that support site functionality, analytics, advertising, and affiliate tracking (see below).</li></ul></div>",
     "slug": "what-we-collect"
   },
   {
@@ -22,6 +22,12 @@
     "icon": "mdi:link-variant",
     "content": "<div class='space-y-4'><p>The Kitchen Pot participates in the Amazon Associates Program and other affiliate marketing programs. This means we may earn a commission if you click a link on our site and make a purchase, at no additional cost to you.</p><p>When you click an affiliate link, the retailer (such as Amazon) may set a cookie in your browser to track that the referral came from our site. These third-party cookies are governed by the privacy policies of the respective retailers, not by us. We do not control how these companies use the data collected through their cookies.</p></div>",
     "slug": "affiliate-links-cookies"
+  },
+  {
+    "title": "Advertising",
+    "icon": "mdi:bullhorn",
+    "slug": "advertising",
+    "content": "<p>Some of our informational articles show ads served by Google AdSense. Google and its partners use cookies to serve ads based on your visits to this site and other sites on the internet.</p><p>You can turn off personalized advertising from Google at any time in <a href='https://adssettings.google.com' target='_blank' rel='noopener'>Google Ads Settings</a>. You can also opt out of personalized ads from many other ad companies at <a href='https://www.aboutads.info/choices' target='_blank' rel='noopener'>www.aboutads.info</a>.</p><p>Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent before any advertising cookies are set. To learn more, see <a href='https://policies.google.com/technologies/partner-sites' target='_blank' rel='noopener'>how Google uses information from sites that use its services</a>.</p>"
   },
   {
     "title": "Sharing Your Information",

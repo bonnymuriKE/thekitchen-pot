@@ -14,18 +14,22 @@ interface Props {
     image?: string;
     article?: boolean;
     robots?: string;
+    ads?: boolean;
 }
 
 const {
   title,
   image = "/images/default-cover.jpg",
     article = false,
+    ads = false,
   description = "The Kitchen Pot - Your ultimate guide to modernizing your kitchen on a budget. Expert reviews, latest cookware, and interesting discoveries."
 } = Astro.props;
 
 // Base URL for canonical links and OG images
 // Base URL for canonical links and OG images
 const baseUrl = import.meta.env.SITE;
+const adsenseClient = siteConfig.adsenseClient;
+const showAds = ads && !!adsenseClient;
 const canonicalURL = new URL(Astro.url.pathname, baseUrl).href;
 const socialImageURL = new URL(image, baseUrl).href;
 
@@ -88,6 +92,14 @@ const websiteSchema = {
     <!-- SEO and Social Media Meta Tags -->
     <meta name="robots" content="index, follow" />
 <meta name="p:domain_verify" content="974a0dbd80f901ad506c225e40c70e90"/>
+    {adsenseClient && <meta name="google-adsense-account" content={adsenseClient} />}
+    {showAds && (
+      <script
+        async
+        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+        crossorigin="anonymous"
+      ></script>
+    )}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={article ? "article" : "website"} />

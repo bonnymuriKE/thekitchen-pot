@@ -45,8 +45,23 @@ if (coverAsin) {
     };
   }
 }
+
+// Display ads run only on informational articles. Reviews, product roundups
+// and articles built around three or more "Check Price" products stay
+// ad-free so nothing competes with the affiliate links. How-to articles keep
+// their one or two inline product boxes and still show ads. Set `ads: true`
+// or `ads: false` in an article's frontmatter to override.
+const body = entry.body || '';
+// Count products, not buttons: one product can have an Amazon and a merchant button on the same line.
+const checkPriceButtons = body.split('\n').filter((line) => line.includes('Check Price')).length;
+const isBuyingPage =
+  /review/.test(entry.id) ||
+  /^## (Top Picks|Our Picks|Our Top Picks|How They Compare|.*at a Glance)/im.test(body) ||
+  /^## \d+\. .+: Best /m.test(body) ||
+  checkPriceButtons >= 3;
+const showAds = entry.data.ads ?? !isBuyingPage;
 ---
 
-<PostLayout frontmatter={entry.data} headings={headings} coverProduct={coverProduct}>
+<PostLayout frontmatter={entry.data} headings={headings} coverProduct={coverProduct} showAds={showAds}>
   <Content />
 </PostLayout>
