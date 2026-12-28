@@ -64,7 +64,7 @@ The full method for each type is in [how to cook rice on the stove](/blog/how-to
 
 Uncooked rice is coated in fine, loose starch from milling and handling. When it hits hot water, that starch turns into a sticky paste that glues grains together.
 
-Rinsing washes it off. Put the rice in a fine-mesh strainer and run cold water over it, shaking and rubbing the grains gently with your fingers, until the water runs mostly clear. This usually takes about a minute. The [Cuisinart Fine Mesh Strainer Set](https://www.amazon.com/Cuisinart-Fine-Stainless-Steel-Strainers/dp/B007TUQF9O/?tag=kitchenpot-20) is a good tool for the job. The large 7.9-inch strainer holds a few cups of rice without letting any grains slip through. The two smaller sizes are handy for quinoa, sifting flour or straining sauces. All three are stainless steel and dishwasher safe. It's one of the best-selling kitchen tools on Amazon, with a 4.8-star average from more than 26,000 ratings.
+Rinsing washes it off. Put the rice in a fine-mesh strainer and run cold water over it, shaking and rubbing the grains gently with your fingers, until the water runs mostly clear. This usually takes about a minute. The [Cuisinart Fine Mesh Strainer Set](https://www.amazon.com/Cuisinart-Fine-Stainless-Steel-Strainers/dp/B007TUQF9O/?tag=kitchenpot-20) is a good tool for the job. The large 7.9-inch strainer holds a few cups of rice without letting any grains slip through. The two smaller sizes are handy for quinoa, sifting flour or straining sauces. All three are stainless steel and dishwasher safe. It's a proven kitchen staple.
 
 Some rice shouldn't be rinsed. Arborio for risotto and short-grain rice for rice pudding rely on that surface starch to turn creamy.
 

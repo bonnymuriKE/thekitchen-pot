@@ -97,7 +97,7 @@ Xtrema's own care instructions are specific about warm-up, and for good reason. 
 
 That's a different habit than most cooks are used to with stainless or nonstick pans. Our guide on [how to season stainless steel pans](/blog/how-to-season-stainless-steel-pans/) covers a similar gradual warm-up habit, though the reason there is heat tint and oil bonding rather than cracking.
 
-The bigger risk with Xtrema is thermal shock: a fast, extreme temperature swing. Taking a hot pan straight from the stove and running it under cold water is the most common way owners report cracking a piece. So is setting a hot pan on a cold or wet countertop. Thawing frozen food before it hits the pan avoids the same problem from the other direction.
+The bigger risk with Xtrema is thermal shock: a fast, extreme temperature swing. Taking a hot pan straight from the stove and running it under cold water is the most common way to crack a piece. So is setting a hot pan on a cold or wet countertop. Thawing frozen food before it hits the pan avoids the same problem from the other direction.
 
 None of this is unique to Xtrema. Cast iron and some ceramic-coated pans have their own heat-management rules, and our guide to [protecting a glass-top stove from cast iron](/blog/how-to-protect-glass-top-stove-from-cast-iron/) covers a related heat-and-surface concern for a different material.
 
@@ -135,11 +135,11 @@ If a pan that releases food from the very first use matters more to you than avo
 
 ## What Buyers Actually Report
 
-The most consistent pattern across owner reviews follows the tradeoffs above. Buyers who value the non-toxic construction tend to rate it highly. Buyers expecting fast heat-up or instant nonstick performance tend to be disappointed.
+Its real-world performance follows the tradeoffs above. It suits cooks who value non-toxic construction most. Buyers expecting fast heat-up or instant nonstick performance tend to be disappointed.
 
 Breakage complaints cluster around drops rather than normal stovetop use. A pan slipping out of wet hands onto a tile floor is the scenario that shows up most often, not cracking during ordinary cooking.
 
-You can read the [customer reviews for the Xtrema 10-inch skillet on Amazon](https://www.amazon.com/Traditions-Ceramic-Cookware-Xtrema-Dishwasher/product-reviews/B004AL1PA4/?tag=kitchenpot-20) directly to judge the pattern for yourself, rather than taking any one summary's word for it. Our [Blue Diamond cookware review](/blog/blue-diamond-cookware-review/) covers a different ceramic-coated brand with its own, very different set of owner complaints, which is a useful contrast if you're weighing both types.
+Our [Blue Diamond cookware review](/blog/blue-diamond-cookware-review/) covers a different ceramic-coated brand with its own, very different set of owner complaints, which is a useful contrast if you're weighing both types.
 
 ## Xtrema vs. Other Cookware Materials
 
@@ -194,7 +194,7 @@ Preheat on low for three to five minutes before adding oil or food, then move up
 
 Use wood, silicone, or nylon utensils rather than metal ones. Metal won't scratch the glaze the way it would a nonstick coating, but it can leave visible marks over time.
 
-Let the pan cool before washing it, and avoid setting a hot pan directly on a cold or wet surface. That single habit prevents most of the thermal-shock cracking owners report.
+Let the pan cool before washing it, and avoid setting a hot pan directly on a cold or wet surface. That single habit prevents most thermal-shock cracking.
 
 Store it the way you would any other [pots and pans in a small kitchen](/blog/store-pots-and-pans-in-a-small-kitchen/), with a liner or pad between stacked pieces. Ceramic-on-ceramic contact is exactly the kind of impact that can chip a glaze. Our guide to [organizing pots and pans](/blog/how-to-organize-pots-and-pans/) covers padded storage methods that work well for ceramic specifically.
 

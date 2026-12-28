@@ -376,7 +376,7 @@ Price is a poor proxy for any of this. Kohler lists a 16 gauge Strive 32-inch un
 
 If you have a 36 inch cabinet and want to be done thinking about it, buy the [Kraus Standart PRO 32-Inch](https://www.amazon.com/Kraus-Standart-PRO-KHU100-32-Undermount/dp/B0032C5YGI/?tag=kitchenpot-20). Sixteen gauge, 10 inches deep, pads and undercoating.
 
-If the budget is tight, the [Kraus Premier KBU44](https://www.amazon.com/Kraus-Premier-KBU44-32-inch-Undermount/dp/B0D139S6MQ/?tag=kitchenpot-20) gives you the same alloy and the same sound treatment in 18 gauge for roughly $150 less. Owner reviews for these sinks are worth a scan before you commit, and you can read them on the [Standart PRO reviews page](https://www.amazon.com/Kraus-Standart-PRO-KHU100-32/product-reviews/B0032C5YGI/?tag=kitchenpot-20).
+If the budget is tight, the [Kraus Premier KBU44](https://www.amazon.com/Kraus-Premier-KBU44-32-inch-Undermount/dp/B0D139S6MQ/?tag=kitchenpot-20) gives you the same alloy and the same sound treatment in 18 gauge for roughly $150 less.
 
 Got a 33 inch cabinet? The [Ruvati RVM4250](https://www.amazon.com/Ruvati-RVM4250-30-inch-Undermount-Kitchen/dp/B00PU0C46I/?tag=kitchenpot-20) is the 16 gauge sink that fits it. Short on counter space? The [Ruvati Roma RVH8300](https://www.amazon.com/Ruvati-Roma-RVH8300-32-inch-Workstation/dp/B007DQ1Z12/?tag=kitchenpot-20) adds a work surface over the bowl. Redoing the kitchen? The [Kraus Kore KWF410-33](https://www.amazon.com/Kraus-Kore-KWF410-33-Farmhouse-Workstation/dp/B07SBHNT2R/?tag=kitchenpot-20) is the apron front to get. Adding a second sink? Take the [Ruvati RVH8118](https://www.amazon.com/Ruvati-RVH8118-18-inch-Drop-Topmount/dp/B09NV54P6T/?tag=kitchenpot-20).
 

@@ -147,7 +147,7 @@ The safest everyday containers are:
 - **Plastic** marked microwave-safe, used for short reheating
 - **Silicone** cookware and covers made for heat
 
-Covering food stops splatters, keeps moisture in and heats food more evenly. A reusable cover is the easiest way to do it. The [Tovolo Collapsible Microwave Splatter Cover](https://www.amazon.com/Microwave-Splatter-Cover-Food-Collapsible-Silicone-Guard-Lid/dp/B07GTC4NCV/?tag=kitchenpot-20) is a vented silicone dome that pops up over plates and bowls, then folds flat to under an inch for storage. It's one of Amazon's best-selling microwave accessories, it's BPA-free and dishwasher-safe, and it doubles as a small colander for rinsing fruit.
+Covering food stops splatters, keeps moisture in and heats food more evenly. A reusable cover is the easiest way to do it. The [Tovolo Collapsible Microwave Splatter Cover](https://www.amazon.com/Microwave-Splatter-Cover-Food-Collapsible-Silicone-Guard-Lid/dp/B07GTC4NCV/?tag=kitchenpot-20) is a vented silicone dome that pops up over plates and bowls, then folds flat to under an inch for storage. It's BPA-free and dishwasher-safe, and it doubles as a small colander for rinsing fruit.
 
 ## How to Check If Something Is Microwave-Safe
 

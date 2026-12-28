@@ -148,7 +148,7 @@ For more ideas without a full oven, see [how to bake without an oven](/blog/how-
 
 Bagged microwave popcorn is convenient but costly and full of additives. Loose kernels pop just as well in the right container.
 
-The [Ecolution Micro-Pop Microwave Popcorn Popper (3-Quart)](https://www.amazon.com/Ecolution-Micro-Pop-Microwave-Popcorn-Popper/dp/B019CXRMI8/?tag=kitchenpot-20) is the one we'd use. It's a borosilicate glass bowl with a silicone lid that measures the kernels and melts butter as the corn pops. You add a few tablespoons of kernels, no oil needed, and cook for about 2½ to 3 minutes until the popping slows. It's one of the best-selling popcorn makers on Amazon, with tens of thousands of ratings, and it goes in the dishwasher. Stay close the first time to learn your microwave's timing; stop as soon as pops are 2 seconds apart to avoid scorching.
+The [Ecolution Micro-Pop Microwave Popcorn Popper (3-Quart)](https://www.amazon.com/Ecolution-Micro-Pop-Microwave-Popcorn-Popper/dp/B019CXRMI8/?tag=kitchenpot-20) is the one we'd use. It's a borosilicate glass bowl with a silicone lid that measures the kernels and melts butter as the corn pops. You add a few tablespoons of kernels, no oil needed, and cook for about 2½ to 3 minutes until the popping slows. It goes in the dishwasher. Stay close the first time to learn your microwave's timing; stop as soon as pops are 2 seconds apart to avoid scorching.
 
 Homemade popcorn costs a fraction of bagged and lets you choose your own seasoning.
 

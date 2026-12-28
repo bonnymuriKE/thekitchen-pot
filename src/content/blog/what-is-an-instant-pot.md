@@ -134,7 +134,7 @@ Rice is the one preset that divides people. It works fine on white rice, but bro
 
 Steam needs a rack or a basket, because food sitting in the water is boiling, not steaming. A wire trivet comes in the box, but a proper basket holds far more. There are options in our roundup of the [best steamer basket for an Instant Pot](/blog/best-steamer-basket-for-instant-pot/), and the same rules apply to a [bamboo steamer](/blog/how-to-use-a-bamboo-steamer/).
 
-Slow Cook is the weakest program on the machine. The element heats from the base only, while a real crock pot heats from the sides too. Owner reviews regularly mention that dishes take longer than the original recipe says. Treat the setting as a backup, not a reason to sell your slow cooker.
+Slow Cook is the weakest program on the machine. The element heats from the base only, while a real crock pot heats from the sides too. Dishes often take longer than the original recipe says. Treat the setting as a backup, not a reason to sell your slow cooker.
 
 ## The Model Lines, Sorted Out
 
@@ -149,7 +149,7 @@ The naming has changed more than once, which is why shopping for one is confusin
 | Duo Crisp / Pro Crisp | 11-in-1 | A second lid that air fries, roasts and dehydrates | 6, 8 quart |
 | Duo Crisp Ultimate | 13-in-1 | One hinged lid that does both jobs, no lid swapping | 6.5 quart |
 
-The [Instant Pot Duo](https://www.amazon.com/Instant-Pot-Duo-6-Qt-7-in-1/dp/B00FLYWNYQ/?tag=kitchenpot-20) and its newer [RIO](https://www.amazon.com/Instant-Pot-Rio-6-Qt-7-in-1/dp/B0B4PQDFCL/?tag=kitchenpot-20) badge are the same idea: seven functions, no sous vide, no air frying. Owner reviews for both run long and mostly positive, and you can read them on the [Duo reviews page](https://www.amazon.com/Instant-Pot-Duo-6-Qt-7-in-1/product-reviews/B00FLYWNYQ/?tag=kitchenpot-20) if you want the unfiltered version.
+The [Instant Pot Duo](https://www.amazon.com/Instant-Pot-Duo-6-Qt-7-in-1/dp/B00FLYWNYQ/?tag=kitchenpot-20) and its newer [RIO](https://www.amazon.com/Instant-Pot-Rio-6-Qt-7-in-1/dp/B0B4PQDFCL/?tag=kitchenpot-20) badge are the same idea: seven functions, no sous vide, no air frying. Both have long, solid track records.
 
 Step up to the [Duo Plus](https://www.amazon.com/Duo-Plus/dp/B01NBKTPTS/?tag=kitchenpot-20) and you gain sous vide plus a screen that tells you which stage the pot is in. The [Instant Pot Pro](https://www.amazon.com/Instant-Pot-Pro/dp/B08PQ2KWHS/?tag=kitchenpot-20) swaps the plastic lid for stainless steel and lets you save your own programs. Its steam release is also quieter, which matters more in a studio than it sounds.
 

@@ -132,7 +132,7 @@ Look for a model with an all-metal drive coupling rather than plastic, since met
 
 Built-in overheat protection, found on many mid-range and premium blenders, automatically shuts the motor down before damage occurs, which is worth prioritizing if you blend thick or frozen ingredients often.
 
-The [Ninja Professional Blender BL610](https://www.amazon.com/Ninja-BL610-1000-watt-Professional-Blender/dp/B01L6UJRC4/?tag=kitchenpot-20) is a common, well-reviewed example of a motor built for this kind of regular heavy use, with a 1,000-watt motor designed specifically around crushing ice and blending frozen fruit without the strain that causes smaller, underpowered blenders to overheat.
+The [Ninja Professional Blender BL610](https://www.amazon.com/Ninja-BL610-1000-watt-Professional-Blender/dp/B01L6UJRC4/?tag=kitchenpot-20) is a good example of a motor built for this kind of regular heavy use, with a 1,000-watt motor designed specifically around crushing ice and blending frozen fruit without the strain that causes smaller, underpowered blenders to overheat.
 
 ## Preventing This Going Forward
 

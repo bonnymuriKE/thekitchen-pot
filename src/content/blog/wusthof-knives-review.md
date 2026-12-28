@@ -197,7 +197,7 @@ That last point is easy to overlook. A wooden handle looks better in photographs
 
 [Check Price on Amazon](https://www.amazon.com/8-inch-Classic-chefs-knife/dp/B00009ZK08/?tag=kitchenpot-20) [Check Price at Misen](https://www.awin1.com/cread.php?awinmid=92257&awinaffid=1956629&clickref=wusthof-knives-review&ued=https%3A%2F%2Fmisen.com%2Fcollections%2Fknives)
 
-A fair reading of owner feedback backs this up. Look at the [customer reviews for the Classic chef's knife](https://www.amazon.com/8-inch-Classic-chefs-knife/product-reviews/B00009ZK08/?tag=kitchenpot-20) and the recurring praise is for how long the edge holds. The recurring complaint is weight, followed by people surprised that a premium knife still needs sharpening.
+A fair reading of owner feedback backs this up. The Classic chef's knife is known for how long its edge holds. The recurring complaint is weight, followed by people surprised that a premium knife still needs sharpening.
 
 ## How Wusthof Compares With Its Rivals
 

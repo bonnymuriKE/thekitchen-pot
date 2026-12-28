@@ -62,7 +62,7 @@ This is the most common reason for dense bread. Scooping flour with a measuring 
 - **If you must use cups,** spoon flour into the cup and level it with a knife.
 - **Add flour gradually while kneading.** A slightly sticky dough is better than a dry one.
 
-A digital scale is the single best tool for better bread. The [Escali Primo Digital Kitchen Scale](https://www.amazon.com/Escali-Primo-Digital-Kitchen-Scale/dp/B0007GAWNW/?tag=kitchenpot-20) is accurate to the gram, switches easily between grams and ounces, and has a tare button for weighing straight into the mixing bowl. It's compact enough for a small kitchen and one of the most popular kitchen scales on Amazon. If you'd like a scale that also tracks nutrition, the [best smart food scales](/blog/best-smart-food-scale/) compare the options.
+A digital scale is the single best tool for better bread. The [Escali Primo Digital Kitchen Scale](https://www.amazon.com/Escali-Primo-Digital-Kitchen-Scale/dp/B0007GAWNW/?tag=kitchenpot-20) is accurate to the gram, switches easily between grams and ounces, and has a tare button for weighing straight into the mixing bowl. It's compact enough for a small kitchen. If you'd like a scale that also tracks nutrition, the [best smart food scales](/blog/best-smart-food-scale/) compare the options.
 
 ## Cause 2: Not Enough Kneading
 

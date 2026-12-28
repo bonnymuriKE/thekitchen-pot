@@ -122,7 +122,7 @@ The secret is applying oil so thinly that the pan almost looks dry.
 6. **Let it cool** in the oven.
 7. **Repeat** three to five times for a strong base.
 
-A solid seasoning bar makes the thin-coat step much easier. The [Crisbee Stik Cast Iron Seasoning](https://www.amazon.com/Crisbee-Stik-Original-Seasoning-Conditioner/dp/B01E2SFV9A/?tag=kitchenpot-20) is a blend of plant-based oils and beeswax in a twist-up stick, like a giant lip balm. You rub a small amount onto a warm pan and buff it in, so it's hard to overdo it. It's also handy for quick touch-ups after cleaning. It holds a 4.6-star rating from thousands of buyers and sells steadily every month.
+A solid seasoning bar makes the thin-coat step much easier. The [Crisbee Stik Cast Iron Seasoning](https://www.amazon.com/Crisbee-Stik-Original-Seasoning-Conditioner/dp/B01E2SFV9A/?tag=kitchenpot-20) is a blend of plant-based oils and beeswax in a twist-up stick, like a giant lip balm. You rub a small amount onto a warm pan and buff it in, so it's hard to overdo it. It's also handy for quick touch-ups after cleaning.
 
 If you prefer bottled oil, choose a neutral, high smoke point oil such as vegetable, canola, sunflower or grapeseed. Shortening works well too. The oil you use matters far less than how thin you apply it.
 

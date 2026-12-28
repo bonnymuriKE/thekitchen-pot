@@ -242,10 +242,10 @@ Marketing language is vague on purpose. These five checks tell you more than any
 1. **Find the word "clad".** Fully clad or tri-ply clad means layers through the walls. A pan sold only on its "encapsulated base" is a disc pan.
 2. **Check the interior marking.** 18/10 or 18/8 on the cooking surface is what you want. Grade 304 means the same thing.
 3. **Test the magnet.** If you cook on induction, the base must grab a magnet firmly.
-4. **Heft it.** A 10-inch clad skillet that feels feather-light is thin. Thin clad pans warp on high heat, which is the most common complaint in owner reviews of budget sets.
+4. **Heft it.** A 10-inch clad skillet that feels feather-light is thin. Thin clad pans warp on high heat, which is the most common weakness of budget sets.
 5. **Look at the handle join.** Rivets last longer than spot welds. Rivets inside the pan do collect food, so a smooth-sided design is easier to clean.
 
-Two sets show what the money buys. The [Cuisinart MultiClad Pro 12-piece set](https://www.amazon.com/Cuisinart-MultiClad-Pro-12-Piece-Stainless-Steel-Set/dp/B009JXPS6U/?tag=kitchenpot-20) is tri-ply through the walls, induction ready and oven safe to 500°F, and it sits near the bottom of the clad price range. Owner reviews for it return again and again to sticking on the fry pans, which is a preheating issue rather than a fault, and you can read [what buyers report](https://www.amazon.com/Cuisinart-MultiClad-Pro-12-Piece-Stainless-Steel-Set/product-reviews/B009JXPS6U/?tag=kitchenpot-20) for yourself.
+Two sets show what the money buys. The [Cuisinart MultiClad Pro 12-piece set](https://www.amazon.com/Cuisinart-MultiClad-Pro-12-Piece-Stainless-Steel-Set/dp/B009JXPS6U/?tag=kitchenpot-20) is tri-ply through the walls, induction ready and oven safe to 500°F, and it sits near the bottom of the clad price range. If food sticks on the fry pans, it's a preheating issue rather than a fault.
 
 At the other end, an [All-Clad D3 10-inch fry pan](https://www.amazon.com/All-Clad-D3-10-inch-fry-pan/dp/B004T6PRWM/?tag=kitchenpot-20) is a single pan for the price of a cheap set. It is made in the USA, oven and broiler safe to 600°F, and thicker than most. Buying one good skillet beats buying a twelve-piece set you use three pieces of. Our [skillet and frying pan explainer](/blog/difference-between-skillet-and-frying-pan/) helps if you are not sure which shape you need.
 

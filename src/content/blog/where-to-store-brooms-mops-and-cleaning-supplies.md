@@ -55,7 +55,7 @@ Combine half-empty bottles of the same product, and give away or safely dispose 
 
 The single most useful item for cleaning storage is a wall holder for long-handled tools. Brooms, mops, dusters and dustpans hang off the floor, take up only a few inches of depth and don't fall over.
 
-The [HOME IT Mop and Broom Holder](https://www.amazon.com/Home-Mounted-Organization-General-3-Position/dp/B00JFG44PC/?tag=kitchenpot-20) is the one we'd fit. It has five spring-loaded slots with rubber grips that clamp onto handles of different widths, plus six hooks for dustpans, cloths and gloves. Each slot holds up to 7.5 pounds, and it mounts with screws and wall anchors included. It's rated 4.5 stars by more than 40,000 buyers, and it's one of the most bought holders of its kind. It needs a wall at least 16 inches wide, so measure inside your closet or pantry before buying.
+The [HOME IT Mop and Broom Holder](https://www.amazon.com/Home-Mounted-Organization-General-3-Position/dp/B00JFG44PC/?tag=kitchenpot-20) is the one we'd fit. It has five spring-loaded slots with rubber grips that clamp onto handles of different widths, plus six hooks for dustpans, cloths and gloves. Each slot holds up to 7.5 pounds, and it mounts with screws and wall anchors included. It's a proven holder of its kind. It needs a wall at least 16 inches wide, so measure inside your closet or pantry before buying.
 
 Hanging also keeps broom bristles straight and lets mop heads dry with air all around them.
 

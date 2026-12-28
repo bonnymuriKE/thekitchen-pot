@@ -50,7 +50,7 @@ Ceramic coatings are slightly harder but can still chip or lose their slickness 
 
 Silicone is the top choice for most cooks. It's soft enough not to scratch, flexible enough to slide under eggs and pancakes, and heat-resistant up to around 450 to 600°F depending on the brand. It doesn't stain much, it won't hold smells, and it goes in the dishwasher. Look for one-piece designs or utensils with a steel core inside the silicone, so the head doesn't come loose.
 
-A set covers every job in one go. The [Umite Chef 8-Piece Silicone Cooking Utensil Set](https://www.amazon.com/Umite-Chef-Silicone-Food-Grade-Heads-Silicone/dp/B08VD2CH39/?tag=kitchenpot-20) has food-grade silicone heads on natural acacia wood handles: a slotted turner, solid turner, spatula, spoons, ladle and more. The silicone is safe on nonstick, and the compact set is just right for a small kitchen drawer or crock. It's one of the best-selling utensil sets on Amazon.
+A set covers every job in one go. The [Umite Chef 8-Piece Silicone Cooking Utensil Set](https://www.amazon.com/Umite-Chef-Silicone-Food-Grade-Heads-Silicone/dp/B08VD2CH39/?tag=kitchenpot-20) has food-grade silicone heads on natural acacia wood handles: a slotted turner, solid turner, spatula, spoons, ladle and more. The silicone is safe on nonstick, and the compact set is just right for a small kitchen drawer or crock. It's a proven utensil set.
 
 ### Wood
 

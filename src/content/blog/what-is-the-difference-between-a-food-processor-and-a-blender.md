@@ -171,7 +171,7 @@ Start with what you actually made last month, not what you plan to make.
 
 A useful test: open your fridge. If it holds fruit, yogurt and greens, buy the blender. If it holds onions, carrots, cheese and butter, buy the processor.
 
-For a full-size processor, the [Cuisinart DFP-14BCNY](https://www.amazon.com/Cuisinart-DFP-14BCNY/dp/B01AXM4WV2/?tag=kitchenpot-20) is the model most home cooks end up with. It runs a 720-watt motor, holds 14 cups, and comes with the S-blade plus slicing and shredding discs. The common theme in [owner reviews](https://www.amazon.com/Cuisinart-DFP-14BCNY/product-reviews/B01AXM4WV2/?tag=kitchenpot-20) is that it lasts for years, and that the bowl and lid take up real cupboard space. Both of those are fair.
+For a full-size processor, the [Cuisinart DFP-14BCNY](https://www.amazon.com/Cuisinart-DFP-14BCNY/dp/B01AXM4WV2/?tag=kitchenpot-20) is the model most home cooks end up with. It runs a 720-watt motor, holds 14 cups, and comes with the S-blade plus slicing and shredding discs. It lasts for years, though the bowl and lid take up real cupboard space. Both of those are fair.
 
 ## Can a Small Kitchen Justify Both?
 
