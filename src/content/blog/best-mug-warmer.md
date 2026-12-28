@@ -58,7 +58,7 @@ A mug warmer fixes that with almost no effort. It's a small heated plate that si
 
 ## How We Chose
 
-We compared heat settings, plate size, auto shut-off time, safety features and how easy each warmer is to keep clean. We also looked for common weak points, such as plates that run too cool or buttons that stop working.
+We compared heat settings, plate size, auto shut-off time, safety features and how easy each warmer is to keep clean. We also read owner reviews for repeat complaints, such as plates that run too cool or buttons that stop working.
 
 An auto shut-off was close to a must. A mug warmer is the kind of gadget people forget about, so one that turns itself off is much safer on a busy desk.
 
@@ -140,7 +140,7 @@ The 300 ml mug holds about 10 ounces, which suits a standard cup of coffee or te
 - **Plate:** Sealed, splash-resistant surface
 - **Best for:** People who want more temperature control on a budget
 
-VOBAGA earns its spot with sensible features at a low price. Three settings let you match the heat to the drink, from a gentle warm for milk to a hotter setting for coffee.
+VOBAGA is one of the best-selling mug warmers on Amazon, and it earns that spot with sensible features at a low price. Three settings let you match the heat to the drink, from a gentle warm for milk to a hotter setting for coffee.
 
 The sealed plate shrugs off small spills, which happen a lot on a busy desk. A wipe with a damp cloth cleans it.
 
@@ -151,7 +151,7 @@ The 4-hour shut-off is shorter than BUYDEEM's. It's safer if you're forgetful, b
 **What we like:**
 
 - Three clear temperature settings
-- Proven, long-running design
+- Very popular with a long owner record
 - Residual-heat warning light
 - Splash-resistant plate
 

@@ -243,7 +243,7 @@ Veranda is the light roast most Americans have already tasted. It's Starbucks' B
 
 To be clear, it isn't a specialty light roast like the Equator picks. It's roasted darker than they are, and it tastes of malt and milk chocolate rather than fruit. But that's exactly why it works as a gentle first step.
 
-It's easy to reorder and very forgiving in any brewer. If you love it, try the Equator Guatemala next. It has the same soft, chocolatey feel with more sweetness.
+It's one of the most bought coffees on Amazon, easy to reorder and very forgiving in any brewer. If you love it, try the Equator Guatemala next. It has the same soft, chocolatey feel with more sweetness.
 
 **What we like:**
 

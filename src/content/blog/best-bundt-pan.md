@@ -62,7 +62,7 @@ A bad pan gives you a cake stuck in the grooves, half on the plate and half in t
 
 ## How We Chose
 
-We compared material, wall thickness, nonstick coating, capacity, design detail and care. We also looked for common weak points, like cakes sticking in the ridges, coatings flaking, or pans that brown too fast.
+We compared material, wall thickness, nonstick coating, capacity, design detail and care. We also read owner reviews for repeat complaints, like cakes sticking in the ridges, coatings flaking, or pans that brown too fast.
 
 Five of our picks are Nordic Ware. That's not by accident. Nordic Ware created the Bundt pan in Minneapolis and still makes its cast pans in the USA. Their cast aluminum pans are the standard other Bundt pans get compared with.
 
@@ -245,7 +245,7 @@ Formed pans don't hold quite as much detail as cast ones, and they heat a little
 - **Made in:** USA
 - **Best for:** Big recipes and bakers who hate overflow
 
-The Anniversary is the original Bundt design. Its extra-large 15-cup capacity is the main reason to choose it.
+The Anniversary is the original Bundt design, and it's one of the best-selling Bundt pans on Amazon. Its extra-large 15-cup capacity is the main reason to choose it.
 
 Many modern recipes make more batter than older ones. A bigger pan gives that batter room to rise without spilling over the edge and burning on the oven floor.
 
@@ -275,7 +275,7 @@ The built-in handles make it easier to lift a heavy, full pan in and out of the 
 - **Care:** Dishwasher safe
 - **Best for:** Budget baking and easy cleanup
 
-The Wilton fluted tube pan is cheap, light and easy to clean. It's the pan many people start with.
+The Wilton fluted tube pan is cheap, light and easy to clean. It has a huge number of positive owner ratings, and it's the pan many people start with.
 
 Because it's steel, it heats faster than cast aluminum and can brown the outside a little more. Lower the oven by about 25°F or check the cake early if you notice dark edges.
 

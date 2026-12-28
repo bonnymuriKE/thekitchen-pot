@@ -62,7 +62,7 @@ The best alkaline filters start by removing what you don't want, such as lead, c
 
 We focused on filtration first and pH second. A filter that raises pH but leaves lead in the water isn't doing its main job. So we looked hard at what each system removes, and whether that's backed by independent certification.
 
-Then we compared installation, water speed, waste water, filter costs and day-to-day ease. We also looked for common weak points, such as slow filling, leaks or short filter life.
+Then we compared installation, water speed, waste water, filter costs and day-to-day ease. We also read owner reviews for repeat problems, such as slow filling, leaks or short filter life.
 
 ## 1. RKIN Zero Installation Purifier, AlcaPure Edition: Best Overall
 
@@ -216,7 +216,7 @@ Note that this is a pH system, not a drinking water purifier. Pair it with an RO
 - **Material:** BPA-free
 - **Best for:** Trying alkaline water on a small budget
 
-Waterdrop's alkaline pitcher is a simple, low-cost way to start. It's simple: fill the top, let it drip through the mineral filter, and pour.
+Waterdrop's alkaline pitcher is one of the best-selling alkaline pitchers on Amazon. It's simple: fill the top, let it drip through the mineral filter, and pour.
 
 The filter reduces chlorine and improves taste while adding minerals that raise the pH. At 10 cups, it fits most fridge doors and suits a small household.
 

@@ -62,7 +62,7 @@ The right hood pulls it all away before it coats your cabinets or sets off the s
 
 We matched each hood to a real 36-inch kitchen setup: under cabinets, on an open wall, over an island, or with no way to vent outside. Then we compared airflow, filters, controls, noise and ease of cleaning.
 
-We also looked for common weak points, such as rattling fans, weak lights or tricky installs. Airflow alone doesn't make a good hood. Capture area, filter design and how quiet it runs on low matter just as much day to day.
+We also read owner reviews for common problems, such as rattling fans, weak lights or tricky installs. Airflow alone doesn't make a good hood. Capture area, filter design and how quiet it runs on low matter just as much day to day.
 
 ## 1. EMPAVA 36" 500 CFM Under Cabinet Range Hood (36RH14): Best Overall
 
@@ -217,7 +217,7 @@ At 300 CFM, it's best for electric ranges and lighter gas cooking. If you sear a
 - **Extras:** Backdraft damper, LED lights
 - **Best for:** Budget kitchen updates with an open wall
 
-The COSMO COS-63190 is a proven, good-value wall hood, and it's easy to see why. You get a classic stainless chimney look, baffle filters and LED lights for far less than most wall hoods.
+The COSMO COS-63190 is one of the most popular wall hoods on Amazon, and it's easy to see why. You get a classic stainless chimney look, baffle filters and LED lights for far less than most wall hoods.
 
 At 380 CFM, it suits electric ranges and everyday gas cooking. It won't match the EMPAVA 36RH19 for heavy searing, but most households will find it plenty.
 
@@ -249,7 +249,7 @@ If you can't vent outside, COSMO sells a carbon filter kit to run it ductless. T
 - **Filter:** Replaceable combination charcoal filter
 - **Best for:** Rentals and kitchens with no way to vent outside
 
-The Broan-NuTone 413604 is the simple, cheap hood found in countless apartments. It doesn't vent outside at all. Instead, it pulls air through a charcoal filter and blows it back into the room.
+The Broan-NuTone 413604 is the simple, cheap hood found in countless apartments, and it has a huge number of positive owner reviews. It doesn't vent outside at all. Instead, it pulls air through a charcoal filter and blows it back into the room.
 
 That makes it easy to install. There's no duct to run, so it's often a one-afternoon job for a handy homeowner or landlord.
 

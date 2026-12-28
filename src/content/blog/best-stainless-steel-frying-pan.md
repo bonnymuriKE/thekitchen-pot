@@ -58,7 +58,7 @@ It also cooks better than most people expect. Stainless steel gives you a deep b
 
 ## How We Chose
 
-We looked at five things that decide how a stainless pan cooks: full cladding up the sides, thickness, weight, handle comfort and oven limit. We also looked for common weak points such as warping, loose rivets or handles that get hot.
+We looked at five things that decide how a stainless pan cooks: full cladding up the sides, thickness, weight, handle comfort and oven limit. We also read owner reviews for repeat problems such as warping, loose rivets or handles that get hot.
 
 Every pick here is fully clad. That means the aluminum core runs through the base and up the walls, not just in a disc stuck to the bottom. Fully clad pans heat evenly from edge to edge, which is what stops one side of your steak burning while the other side stays grey.
 
@@ -116,7 +116,7 @@ The flat base and flared sides make it easy to slide a spatula under a fish fill
 
 The long, grooved handle is the part people argue about. It locks into your grip well when the pan is full, but some cooks find the channel uncomfortable at first. Hold it before you decide you dislike it.
 
-All-Clad is also the safest buy for long-term support. The pan carries a lifetime warranty, and many cooks have used theirs for a decade or more. If you already own pieces from an All-Clad set, the [All-Clad D3 cookware set](/blog/all-clad-d3-cookware-set-review/) shows how the line fits together.
+All-Clad is also the safest buy for long-term support. The pan carries a lifetime warranty, and it's one of the most bought stainless pans on Amazon, with a long record of owners who've cooked on it for a decade or more. If you already own pieces from an All-Clad set, the [All-Clad D3 cookware set](/blog/all-clad-d3-cookware-set-review/) shows how the line fits together.
 
 **What we like:**
 

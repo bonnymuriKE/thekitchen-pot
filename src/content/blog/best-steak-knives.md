@@ -56,7 +56,7 @@ A proper steak knife fixes that. The blade is thin, sharp and pointed, so it sli
 
 ## How We Chose
 
-We compared edge type, steel, handle comfort, balance between blade and handle, care needs and value per knife. We also looked for common weak points, such as rusting, loose handles or edges that chip. This site hasn't tested these knives in its own kitchen.
+We compared edge type, steel, handle comfort, balance between blade and handle, care needs and value per knife. We also read owner reviews for repeat complaints, such as rusting, loose handles or edges that chip. This site hasn't tested these knives in its own kitchen.
 
 ## 1. HOSHANHO 4.5" Serrated Steak Knife Set of 6: Best Overall
 
@@ -72,7 +72,7 @@ HOSHANHO uses a Japanese high-carbon stainless steel, heat treated to a hardness
 
 The Pakkawood handles are a nice touch. Pakkawood is real wood bonded with resin, so it has the warmth of wood but resists water better. The frosted blade finish also hides fine scratches from everyday use.
 
-They stay sharp and look great on the table. The main caution is to keep them out of the dishwasher. HOSHANHO also backs its knives with a lifetime warranty against manufacturing defects.
+Owner reviews are consistently positive about sharpness and looks. The main caution is to keep them out of the dishwasher. HOSHANHO also backs its knives with a lifetime warranty against manufacturing defects.
 
 **What we like:**
 
