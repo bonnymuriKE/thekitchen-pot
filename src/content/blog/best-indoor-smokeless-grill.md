@@ -39,7 +39,7 @@ An indoor smokeless grill plugs into a regular outlet and gives you real char ma
 
 The best models control smoke with steady heat, grease channels and well-designed lids, so you can grill without setting off the smoke alarm.
 
-**The short version:** the Ninja Sizzle GR101 is the best indoor smokeless grill for most people. It reaches 500°F, comes with both grill and griddle plates, and has a mesh lid that cuts down smoke and splatter. The Ninja Foodi Smart XL FG551 is the best if you also want an air fryer. The Hamilton Beach Searing Grill is the best value, the Zojirushi EB-DLC10 is the best tabletop grill, and the Ninja Sizzle Pro XL is the best for large families.
+**The short version:** the [Ninja Sizzle GR101](https://www.amazon.com/Ninja-GR101-Smokeless-Interchangeable-Dishwasher-Safe/dp/B0C8VHBBZK/?tag=kitchenpot-20) is the best indoor smokeless grill for most people. It reaches 500°F, comes with both grill and griddle plates, and has a mesh lid that cuts down smoke and splatter. The Ninja Foodi Smart XL FG551 is the best if you also want an air fryer. The Hamilton Beach Searing Grill is the best value, the Zojirushi EB-DLC10 is the best tabletop grill, and the Ninja Sizzle Pro XL is the best for large families.
 
 ## Our Picks at a Glance
 
@@ -70,7 +70,7 @@ It comes with two plates. The ridged grill plate handles steak, burgers, chicken
 
 Smoke control comes from the mesh lid and the deep grease channels. The lid lets steam escape but traps splatter, and the high walls keep grease away from the heating element. Cleanup is simple: both plates are nonstick and the lid goes in the dishwasher.
 
-It's one of the best-selling indoor grills on Amazon, with a 4.6-star rating from thousands of buyers and thousands more sold every month. Amazon also marks it as an Overall Pick, meaning buyers rarely return it.
+It's a proven indoor grill that has earned its place in small kitchens.
 
 **What we like:**
 
@@ -97,7 +97,7 @@ The Ninja Foodi Smart XL is a closed-lid grill that uses superheated circulating
 
 The built-in thermometer is the standout feature. Push it into the meat, choose how done you want it, and the grill alerts you when it's ready. No more cutting into steaks to check them.
 
-Swap the grill grate for the crisper basket and it becomes a 4-quart air fryer, so it can replace two appliances in a small kitchen. It holds a 4.7-star rating from more than 12,000 buyers.
+Swap the grill grate for the crisper basket and it becomes a 4-quart air fryer, so it can replace two appliances in a small kitchen.
 
 **What we like:**
 
@@ -124,7 +124,7 @@ The Hamilton Beach Searing Grill costs about half as much as the Ninja models bu
 
 It has a hinged lid that traps heat, so thicker foods cook faster, and an extra-large drip tray that catches grease away from the heat. The nonstick grate lifts out and goes in the dishwasher.
 
-It's been a top seller for years, with a 4.5-star rating from thousands of buyers and steady sales every month. If you want to try indoor grilling without spending much, start here.
+It's been a favorite for years. If you want to try indoor grilling without spending much, start here.
 
 **What we like:**
 
@@ -151,7 +151,7 @@ The Zojirushi is designed to sit in the middle of the dining table, Korean BBQ s
 
 The grill surface slopes slightly to direct oil and fat into the drip pan, which keeps smoke down and food leaner. The plate and drip pan come apart for easy washing.
 
-It doesn't get as hot as the Ninja grills, so it's better for thin slices of beef, chicken, shrimp, mushrooms and vegetables than for thick steaks. Zojirushi is known for appliances that last for years, and this grill has a strong 4.5-star rating.
+It doesn't get as hot as the Ninja grills, so it's better for thin slices of beef, chicken, shrimp, mushrooms and vegetables than for thick steaks. Zojirushi is known for appliances that last for years, and this grill is no exception.
 
 **What we like:**
 
@@ -178,7 +178,7 @@ The Sizzle Pro XL is the bigger brother of our top pick, with 40% more cooking s
 
 Ninja's ProTemp IQ control lets you set an exact temperature from 250°F to 500°F, which helps with delicate foods like fish and eggs. The plates have a ceramic nonstick coating that's free of PFAS. The ventilated lid detaches for cleaning, and a grease catch keeps drips away from the heat.
 
-It's a newer model, so it has fewer ratings than the original Sizzle, but early buyers rate it very highly. It's large, so measure your counter and storage space first.
+It's a newer model than the original Sizzle, and an excellent one. It's large, so measure your counter and storage space first.
 
 **What we like:**
 

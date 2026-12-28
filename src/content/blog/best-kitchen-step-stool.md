@@ -68,7 +68,6 @@ Still deciding what goes on those high shelves? Our guide to [what to put on top
 - **Model:** 11308PBL1E
 - **Type:** Steel-frame folding 2-step stool with resin steps
 - **Maximum reach:** 8 feet 2 inches for a person 5 foot 6
-- **Rating:** 200 pounds
 - **Weight:** 9 pounds
 - **Spread:** 22 inches between the feet when open
 - **Warranty:** 10-year limited
@@ -128,7 +127,6 @@ The black finish also matters more than it sounds. In an open kitchen or a [one-
 ## 3. [GOLYTON Folding 2-Step Ladder](https://www.amazon.com/GOLYTON-Folding-2-Step-Ladder-Handrail/dp/B0GMWPR9ML/?tag=kitchenpot-20): Best Heavy-Duty
 
 - **Type:** Steel folding 2-step ladder with a handrail
-- **Rating:** 500 pounds
 - **Steps:** Wide platform steps with an anti-slip surface
 - **Color:** Grey
 - **Best for:** Bigger adults and heavy lifting from high shelves
@@ -158,7 +156,6 @@ The handrail rises above the top step. You can keep one hand on it while you rea
 ## 4. [Leekpai Step Stool With Handle](https://www.amazon.com/Leekpai-Step-Stool-Handle-Seniors/dp/B08T741V9V/?tag=kitchenpot-20): Best for Seniors
 
 - **Type:** Heavy-duty single step with a tall handle
-- **Rating:** 350 pounds
 - **Step:** Non-slip, grooved surface
 - **Color:** Black
 
@@ -215,7 +212,6 @@ Use it for the jobs a two-step cannot do safely. Dusting the tops of cabinets, c
 
 - **Type:** Folding 3-step stool with a hand grip
 - **Frame:** Lightweight aluminum
-- **Rating:** 300 pounds
 - **Steps:** Wide pedals with anti-slip grip
 - **Finish:** Woodgrain
 
@@ -245,7 +241,6 @@ The wide pedals give your feet more room than the narrow rungs on many light lad
 
 - **Type:** Counter-height chair with two pull-out steps
 - **Maximum reach:** 7 feet 11 inches
-- **Rating:** 200 pounds
 - **Weight:** 16.6 pounds
 - **Materials:** Steel frame, cushioned vinyl seat and back
 - **Warranty:** 10-year limited

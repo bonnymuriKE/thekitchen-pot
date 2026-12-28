@@ -100,7 +100,7 @@ Because the cooking chamber is tiny compared with a full oven, it reaches temper
 
 ## How we picked these
 
-We compared manufacturer specs (wattage, temperature range, basket dimensions, oven-safe parts), looked at what independent testers have measured about usable capacity, and read through patterns in verified owner reviews for recurring complaints. Anything discontinued or only sold refurbished was left out.
+We compared manufacturer specs (wattage, temperature range, basket dimensions, oven-safe parts), looked at what independent testers have measured about usable capacity, and checked for recurring long-term weak points. Anything discontinued or only sold refurbished was left out.
 
 ## Comparison table
 
@@ -127,7 +127,7 @@ The AF101 has been the default recommendation in this price band for years, and 
 
 The 105°F floor is unusual at this price. It is low enough to actually dehydrate apple slices or make jerky overnight, which most budget air fryers cannot do because they stop at 175°F or so. At the other end, 400°F is enough for wings, frozen fries and roasted vegetables. It is not enough for the very hardest sear, but nothing in this price range is.
 
-Cleanup is the other strength. Basket and crisper plate are dishwasher safe, and the ceramic coating releases cleanly if you wipe it while it is still warm. Most of the recurring complaints in [owner reviews on Amazon](https://www.amazon.com/Ninja-Air-Fryer-AF101-4-quart/product-reviews/B07FDJMC9Q/?tag=kitchenpot-20) are about the coating over the long haul rather than cooking performance, which is the usual trade-off with any nonstick surface. Our guide to [cleaning an air fryer basket](/blog/how-to-clean-an-air-fryer-basket/) covers the habits that stretch it out.
+Cleanup is the other strength. Basket and crisper plate are dishwasher safe, and the ceramic coating releases cleanly if you wipe it while it is still warm. Its one long-term weak point is the coating rather than cooking performance, which is the usual trade-off with any nonstick surface. Our guide to [cleaning an air fryer basket](/blog/how-to-clean-an-air-fryer-basket/) covers the habits that stretch it out.
 
 **What we like:**
 

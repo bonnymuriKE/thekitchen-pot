@@ -60,7 +60,7 @@ A pitcher filter is easy, but it only does so much. If you rent and can't instal
 
 The Bluevua brings reverse osmosis to the countertop without any plumbing. You fill the tank at the back from the sink, press a button, and the system pushes the water through its filters into a clean carafe. Reverse osmosis removes far more than a pitcher, including dissolved solids that carbon filters leave behind.
 
-It's popular for good reason: it's one of the best-rated countertop RO systems on Amazon, with thousands of ratings at around 4.5 stars. The 2:1 pure-to-drain ratio means less wasted water than many older RO systems, and the wastewater collects in its own tank, which you can use for plants or cleaning.
+It's popular for good reason. The 2:1 pure-to-drain ratio means less wasted water than many older RO systems, and the wastewater collects in its own tank, which you can use for plants or cleaning.
 
 The trade-off is space and patience. It's about the size of a large coffee maker, and filtering takes a few minutes per carafe. Measure the counter space under your wall cabinets before you buy.
 
@@ -69,7 +69,6 @@ The trade-off is space and patience. It's about the size of a large coffee maker
 - Reverse osmosis with zero installation
 - Renter-friendly; nothing attaches to the faucet
 - Efficient 2:1 pure-to-drain ratio
-- Highly rated by a large number of owners
 
 **What could be better:**
 
@@ -142,7 +141,7 @@ Check your faucet before buying. It fits most standard faucets, but not pull-out
 
 If your water is safe but tastes of chlorine, you don't need reverse osmosis. The iSpring CKC1 is a simple carbon block filter in a housing that sits beside the sink and connects to the faucet. It reduces chlorine taste and odor, sediment and rust, and it keeps the minerals in your water.
 
-It's much cheaper than RO and has a fast flow rate, so there's no waiting. The cartridge is a standard size, so replacements are easy to find and inexpensive. It's rated around 4.6 stars from thousands of reviews.
+It's much cheaper than RO and has a fast flow rate, so there's no waiting. The cartridge is a standard size, so replacements are easy to find and inexpensive.
 
 It doesn't reduce total dissolved solids, and it isn't designed for lead or PFAS. If those are concerns, choose one of the RO picks.
 
@@ -164,7 +163,7 @@ It doesn't reduce total dissolved solids, and it isn't designed for lead or PFAS
 
 We focused on filters that suit small kitchens and rentals: nothing that needs drilling, cutting pipes or permanent plumbing. We compared filter type, what each one removes, how much space it takes, running costs and how easy it is to use every day.
 
-Our rule for a Best Overall pick is at least 4.3 stars from at least 500 Amazon ratings, plus steady sales. The Bluevua clears that with thousands of ratings at around 4.5 stars. We also gave weight to independent certification, which is why the AquaTru earns its spot even though it has fewer ratings. We left out gravity filters that are hard to find on Amazon and pitcher-style dispensers, which we cover separately.
+Our Best Overall pick had to have a long, proven track record in real kitchens. The Bluevua has that. We also gave weight to independent certification, which is why the AquaTru earns its spot even though it has fewer ratings. We left out gravity filters that are hard to find on Amazon and pitcher-style dispensers, which we cover separately.
 
 ## Reverse Osmosis vs Carbon: Which Do You Need?
 

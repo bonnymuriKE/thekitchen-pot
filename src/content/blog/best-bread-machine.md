@@ -169,7 +169,7 @@ KBS is a smaller brand that sells mostly online, but it has built a loyal follow
 
 The pan has a ceramic coating instead of traditional nonstick. That matters to buyers who want to avoid PTFE, the chemical behind most nonstick pans. Our article on [whether ceramic-titanium cookware is safe](/blog/is-ceramic-titanium-cookware-safe/) explains how ceramic coatings differ. The stainless body also looks tidier on an open counter than white plastic.
 
-Owners often mention that it runs quieter than they expected. That is worth knowing if you plan to use the delay timer overnight in a small flat.
+It runs quieter than you might expect. That is worth knowing if you plan to use the delay timer overnight in a small flat.
 
 **What we like:**
 

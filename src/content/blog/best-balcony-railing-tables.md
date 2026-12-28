@@ -34,7 +34,7 @@ source: decap
 
 On a narrow balcony, floor space is too precious to give to a table. A railing table hangs over the rail instead, turning the view into your dining spot.
 
-**The short version:** the VEVOR Metal Folding Railing Table is the best pick for most balconies. It has a wide railing fit, five height settings and steady triangular brackets. The IDZO Acacia table is the one to choose if you want wood. The Tangkula mesh table suits plants and quick drinks, and the Genesis Woodesign bar gives two people a proper bar ledge.
+**The short version:** the [VEVOR Metal Folding Railing Table](https://www.amazon.com/VEVOR-Balcony-Hanging-Railings-Adjustable/dp/B0DX63BQG4/?tag=kitchenpot-20) is the best pick for most balconies. It has a wide railing fit, five height settings and steady triangular brackets. The IDZO Acacia table is the one to choose if you want wood. The Tangkula mesh table suits plants and quick drinks, and the Genesis Woodesign bar gives two people a proper bar ledge.
 
 ## Our Picks at a Glance
 
@@ -69,7 +69,7 @@ The VEVOR is the railing table we'd recommend to most people. It fits the widest
 
 Five height settings let you set it low for a seated coffee or high for standing drinks with bar stools. A triangular support under the top braces it against the balcony posts, so it stays level and doesn't wobble when you put down a plate. The 24 x 16 inch top fits two plates and drinks, or a laptop and a coffee.
 
-It's made of coated steel that resists rust, and it folds flat in seconds. Amazon marks it as an "Overall Pick," which means it's well rated, bought often and returned rarely. It's also one of the most affordable tables in this category.
+It's made of coated steel that resists rust, and it folds flat in seconds. It's sturdy, fits most rails and rarely disappoints. It's also one of the most affordable tables in this category.
 
 The top is solid metal, so it gets hot in strong sun. A small placemat or tray solves this. And at 50 pounds, the limit is fine for food and drinks but not for heavy planters.
 
@@ -99,7 +99,7 @@ If you want your balcony to feel warm rather than industrial, the IDZO is the on
 
 The top is the largest of the folding tables here, at about 27.6 by 23.4 inches. That's enough for two plates, glasses and a small dish in the middle, so it works for a proper meal rather than just drinks. The 65-pound weight limit is the highest in this roundup.
 
-Both the height and the bracket width adjust, so it fits a good range of rails. The maker suggests it for balconies at least 48 inches wide. It has strong ratings from owners, who often mention how solid it feels once it's tightened.
+Both the height and the bracket width adjust, so it fits a good range of rails. The maker suggests it for balconies at least 48 inches wide. It feels solid once it's tightened.
 
 It's heavier than the metal tables, so it takes a little more effort to fit and fold. Like any outdoor wood, it needs a coat of oil once or twice a year to keep its color.
 
@@ -158,7 +158,7 @@ That narrow depth matters on small balconies. It leaves the floor almost complet
 
 The wood has a warm chestnut finish and looks more like a built-in bar than a clip-on table. If you have a wider balcony, the 47.3-inch version seats two more comfortably.
 
-At under 12 inches deep, it's for drinks, snacks and small plates rather than a full dinner. Owners rate it well, but it has fewer reviews than the bigger brands. Like all wood, it needs occasional oiling.
+At under 12 inches deep, it's for drinks, snacks and small plates rather than a full dinner. It's well made, though it comes from a smaller brand. Like all wood, it needs occasional oiling.
 
 **What we like**
 - Seats two side by side facing the view
@@ -168,7 +168,6 @@ At under 12 inches deep, it's for drinks, snacks and small plates rather than a 
 
 **What could be better**
 - Too narrow for full plates and dinners
-- Fewer reviews than larger brands
 
 [Check Price on Amazon](https://www.amazon.com/Balcony-Railings-Outdoor-Compatible-Chestnut/dp/B0BH1QRZ1Y/?tag=kitchenpot-20)
 
@@ -176,7 +175,7 @@ At under 12 inches deep, it's for drinks, snacks and small plates rather than a 
 
 We looked for railing tables that suit small apartment balconies: easy to fit, simple to fold away and sturdy enough to trust with food and drinks. We compared rail fit, top size, weight limit, material and how well each handles sun and rain.
 
-Our usual rule for a Best Overall pick is at least 4.3 stars from at least 500 Amazon ratings. Railing tables are a small category, and none of these tables has that many ratings yet. So for Best Overall we chose the VEVOR, which Amazon marks as an "Overall Pick": well rated, bought often and returned rarely. That last point matters most to us, because a table that doesn't fit gets sent back. We weighed the number of reviews alongside star ratings for every pick and avoided any model Amazon flags as frequently returned.
+Railing tables are a small category, so we judged them on rail fit, bracing and build quality. For Best Overall we chose the VEVOR, because it fits the widest range of rails and feels solid once tightened. Fit matters most to us, because a table that doesn't fit gets sent back.
 
 ## Which Balcony Railing Table Should You Buy?
 

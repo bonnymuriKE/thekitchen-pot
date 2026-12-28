@@ -38,7 +38,7 @@ Pre-shredded cheese is coated in powder so it doesn't clump in the bag, and that
 
 It also handles hash browns, carrot salads and zucchini bread. The best box graters are sharp, stable and easy to clean, and they earn a spot on any [first apartment kitchen essentials list](/blog/first-apartment-kitchen-essentials-list/).
 
-**The short version:** the Cuisipro 4-Sided Box Grater is the best overall, with very sharp etched blades that grate with little effort. The Spring Chef XL is the best value. If you want a container that catches everything, choose the KitchenAid Gourmet or the OXO Good Grips with its removable zester.
+**The short version:** the [Cuisipro 4-Sided Box Grater](https://www.amazon.com/Cuisipro-746850-4-Sided-Box-Grater/dp/B003ZHU8M0/?tag=kitchenpot-20) is the best overall, with very sharp etched blades that grate with little effort. The Spring Chef XL is the best value. If you want a container that catches everything, choose the KitchenAid Gourmet or the OXO Good Grips with its removable zester.
 
 ## Our Picks at a Glance
 
@@ -65,7 +65,7 @@ Cuisipro's etched blades are noticeably sharper than ordinary stamped graters. A
 
 The removable base is a clever bonus. It catches nothing, but flipped over it becomes a small grater for ginger and garlic. The handle and base are non-slip, so the grater stays planted on the board.
 
-Owner reviews keep praising the same two things: how sharp it stays and how little effort it takes. You can read them on the [Cuisipro owner reviews page](https://www.amazon.com/Cuisipro-746850-4-Sided-Box-Grater/product-reviews/B003ZHU8M0/?tag=kitchenpot-20).
+It stays sharp and takes very little effort.
 
 **What we like:**
 
@@ -91,7 +91,7 @@ Owner reviews keep praising the same two things: how sharp it stays and how litt
 - **Sides:** Coarse, medium, fine and slicing
 - **Best for:** Big batches and budget buyers
 
-The Spring Chef is one of the most reviewed box graters on Amazon, and its strength is size. The grating surfaces are extra wide, so you can grate a whole block of cheese or a pile of potatoes for hash browns with fewer strokes.
+The Spring Chef's strength is size. The grating surfaces are extra wide, so you can grate a whole block of cheese or a pile of potatoes for hash browns with fewer strokes.
 
 A rubber ring around the base keeps it from sliding, and the soft handle is comfortable for long grating jobs. It's dishwasher safe.
 

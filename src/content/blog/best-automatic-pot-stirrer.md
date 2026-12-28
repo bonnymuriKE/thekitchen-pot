@@ -36,7 +36,7 @@ Some recipes need constant stirring: risotto, gravy, polenta, custard, caramel. 
 
 An automatic pot stirrer does that slow, steady stirring for you, so your hands are free to chop, plate or deal with the next pan.
 
-**The short version:** the StirMATE Gen 4 is the best automatic pot stirrer for most cooks. It has a strong motor, variable speed, auto-reverse and a self-adjusting wand that reaches the sides and bottom of the pot. The StirMATE Gen 3 is the value pick for soups and sauces, and the Gen 3 with the OMNI-XL stainless attachment handles big stock pots and high-heat candy. We skipped cheap three-legged stirrers, which often stall in thick food.
+**The short version:** the [StirMATE Gen 4](https://www.amazon.com/Hands-free-Auto-Reverse-self-adjusting-rechargeable-dishwasher-safe/dp/B0HKTG98CS/?tag=kitchenpot-20) is the best automatic pot stirrer for most cooks. It has a strong motor, variable speed, auto-reverse and a self-adjusting wand that reaches the sides and bottom of the pot. The StirMATE Gen 3 is the value pick for soups and sauces, and the Gen 3 with the OMNI-XL stainless attachment handles big stock pots and high-heat candy. We skipped cheap three-legged stirrers, which often stall in thick food.
 
 ## Our Picks at a Glance
 
@@ -57,7 +57,7 @@ An automatic pot stirrer does that slow, steady stirring for you, so your hands 
 - **Power:** Cordless and rechargeable
 - **Wand:** Stainless steel with silicone foot and adjustable wire paddles
 
-StirMATE is the brand that makes automatic stirrers worth buying. Its stirrers clamp to the side of the pot and drive a wand that sweeps the bottom and sides, rather than walking around on little legs. The Gen 4 is the newest version and the most popular automatic pot stirrer on Amazon right now.
+StirMATE is the brand that makes automatic stirrers worth buying. Its stirrers clamp to the side of the pot and drive a wand that sweeps the bottom and sides, rather than walking around on little legs. The Gen 4 is the newest version and the one to buy.
 
 The self-adjusting wand fits the width and depth of most straight-sided pots, so it scrapes where food tends to stick. You choose continuous stirring or auto-reverse, which changes direction every so often for better mixing in thick sauces. The battery holds about two-thirds more charge than the Gen 3, and an indicator light warns you when it's running low.
 

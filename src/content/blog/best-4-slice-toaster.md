@@ -38,7 +38,7 @@ Two slots are fine for one person. For a family, a couple with different tastes 
 
 The best ones have two independent control panels, so one side can make pale toast while the other crisps a bagel.
 
-**The short version:** the BUYDEEM DT640 is the best overall, with wide slots, a true bagel setting, retro good looks and a huge base of happy owners at a fair price. If you want smart features and a motorized lift, get the Breville Die-Cast Smart Toaster. Whatever you buy, look for slots at least 1.25 inches wide and two separate controls.
+**The short version:** the [BUYDEEM DT640](https://www.amazon.com/BUYDEEM-DT640-4-Slice-Toaster-Stainless/dp/B07S2VVHLF/?tag=kitchenpot-20) is the best overall, with wide slots, a true bagel setting and retro good looks at a fair price. If you want smart features and a motorized lift, get the Breville Die-Cast Smart Toaster. Whatever you buy, look for slots at least 1.25 inches wide and two separate controls.
 
 ## Our Picks at a Glance
 
@@ -65,7 +65,7 @@ The DT640 hits the sweet spot between features, looks and price. It has four 1.4
 
 The bagel setting is a true bagel mode, toasting the cut side while only warming the outside. There's also a muffin setting, which is less common, plus defrost for frozen bread and waffles, and reheat for toast that has gone cold.
 
-The body is stainless steel with a retro shape, and it comes in several colors, including a soft green, cream and a classic silver. A cord wrap underneath keeps the counter tidy. It's one of the most rated 4-slice toasters on Amazon, and the [DT640 owner reviews](https://www.amazon.com/BUYDEEM-DT640-4-Slice-Toaster-Stainless/product-reviews/B07S2VVHLF/?tag=kitchenpot-20) mostly praise the even browning and the look.
+The body is stainless steel with a retro shape, and it comes in several colors, including a soft green, cream and a classic silver. A cord wrap underneath keeps the counter tidy. Its browning is even from slot to slot, and the retro look suits most kitchens.
 
 **What we like:**
 

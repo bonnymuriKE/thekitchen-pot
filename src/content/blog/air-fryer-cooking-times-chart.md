@@ -44,7 +44,7 @@ An air fryer is fast and easy, but it's hard to guess how long each food needs. 
 - **Check early.** Start checking a few minutes before the shortest time.
 - **Use a thermometer for meat.** Color isn't a reliable sign of doneness.
 
-An instant-read thermometer takes the guessing out of air frying meat. The [ThermoPro TP03 Instant Read Thermometer](https://www.amazon.com/ThermoPro-Digital-Instant-Thermometer-Kitchen/dp/B01IHHLB3W/?tag=kitchenpot-20) reads in a few seconds, has a backlit display and a folding probe, and costs very little. It's one of the best-selling kitchen thermometers on Amazon, and it's just as useful for steaks, roasts and baking.
+An instant-read thermometer takes the guessing out of air frying meat. The [ThermoPro TP03 Instant Read Thermometer](https://www.amazon.com/ThermoPro-Digital-Instant-Thermometer-Kitchen/dp/B01IHHLB3W/?tag=kitchenpot-20) reads in a few seconds, has a backlit display and a folding probe, and costs very little. It's just as useful for steaks, roasts and baking.
 
 ## Chicken and Turkey
 

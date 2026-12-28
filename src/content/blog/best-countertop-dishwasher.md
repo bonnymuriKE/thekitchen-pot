@@ -121,7 +121,7 @@ At 16.9 inches tall, it is also the shortest faucet-hookup model here.
 **What to know before you buy:**
 
 - Plates over 10 inches will not stand upright.
-- The supplied hoses are basic, and owners often mention tightening the faucet fitting to stop drips.
+- The supplied hoses are basic, and you may need to tighten the faucet fitting to stop drips.
 
 **Who should buy it:** People who want the dishwasher to run while they sleep or work, and anyone with tight clearance under the cabinets.
 

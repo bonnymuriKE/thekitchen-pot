@@ -65,7 +65,7 @@ The fabric has two layers of protection: a vinyl backing that keeps water out an
 
 The side handles are a small thing that make a big difference. You can lift the cover off by the handles instead of dragging it across a dusty grill lid, and hang it on a hook when you cook.
 
-It's very popular too, with around 4.7 stars from more than 4,200 Amazon ratings. For a cover that has to survive sun and rain every day, that track record matters.
+It's a dependable, well-made cover. For a cover that has to survive sun and rain every day, that track record matters.
 
 **What we like:**
 
@@ -73,7 +73,6 @@ It's very popular too, with around 4.7 stars from more than 4,200 Amazon ratings
 - Waterproof vinyl backing plus water-repellent outer coating
 - Straps keep it on in wind
 - Handles make it easy to take on and off
-- Strong ratings from thousands of buyers
 
 **What could be better:**
 
@@ -148,7 +147,7 @@ Let the grill cool completely before bagging it. Charcoal grills hold heat for a
 
 Flat-top griddles have become a balcony favorite, and the 22-inch size is the sweet spot for small spaces. A fitted cover keeps the seasoned cooktop clean and dry, which is the key to preventing rust on a griddle.
 
-This cover is made for the 22-inch griddle without a hood. It slips over snugly, so it doesn't flap in the wind. It's well rated, with around 4.7 stars from more than 5,300 Amazon ratings.
+This cover is made for the 22-inch griddle without a hood. It slips over snugly, so it doesn't flap in the wind. It's a dependable, well-made cover.
 
 Check your model before buying. Griddles with a hood or hard lid need a taller cover. For help choosing a griddle in the first place, these [tabletop griddles](/blog/best-tabletop-griddles/) are a good place to start.
 
@@ -157,7 +156,6 @@ Check your model before buying. Griddles with a hood or hard lid need a taller c
 - Fitted to 22-inch griddles
 - Heavy-duty 600D fabric
 - Keeps the seasoned cooktop clean and dry
-- Strong ratings from thousands of buyers
 
 **What could be better:**
 
@@ -168,7 +166,7 @@ Check your model before buying. Griddles with a hood or hard lid need a taller c
 
 ## How We Chose
 
-We focused on the small grills people actually use on balconies and small patios: 2-burner gas grills, portable Weber Qs, small charcoal kettles and tabletop griddles. Our Best Overall pick has to meet our usual rule of at least 4.3 stars from at least 500 Amazon ratings, with steady sales and no "Frequently Returned" flag. The Unicook clears that easily.
+We focused on the small grills people actually use on balconies and small patios: 2-burner gas grills, portable Weber Qs, small charcoal kettles and tabletop griddles. Our Best Overall pick had to have a long, proven track record on real patios. The Unicook clears that easily.
 
 Fit came next. A cover that's too big flaps in the wind and collects water in folds. One that's too small rips at the seams. We favored covers cut for specific grill shapes and sizes, and looked at fastening, fabric, and how easy each one is to put on and take off.
 

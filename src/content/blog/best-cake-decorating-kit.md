@@ -37,7 +37,7 @@ Decorating a cake looks hard until you have the right tools. With a turntable th
 
 The trouble is that many kits pack in hundreds of pieces, most of them filler. A good beginner kit focuses on the tools you'll use every time.
 
-**The short version:** the Kootek 35-piece kit is the best overall, built around a heavy 12-inch aluminum turntable that spins smoothly and doesn't wobble. Get the Wilton 46-piece kit for a trusted set of tips and bags, or the RFAQK 64-piece kit if you want video lessons to learn from. The Ateco 29-piece set is a pro-quality tip upgrade, and the RFAQK Russian tip set makes whole flowers in one squeeze.
+**The short version:** the [Kootek 35-piece kit](https://www.amazon.com/Kootek-Decorating-Aluminium-Revolving-Turntable/dp/B07BGV3TLC/?tag=kitchenpot-20) is the best overall, built around a heavy 12-inch aluminum turntable that spins smoothly and doesn't wobble. Get the Wilton 46-piece kit for a trusted set of tips and bags, or the RFAQK 64-piece kit if you want video lessons to learn from. The Ateco 29-piece set is a pro-quality tip upgrade, and the RFAQK Russian tip set makes whole flowers in one squeeze.
 
 ## Our Picks at a Glance
 

@@ -113,7 +113,7 @@ The practical takeaway: buy latches for anything that sloshes, buy push-button f
 
 ## How We Chose
 
-Nobody on this site filled these with soup and turned them upside down. What we did instead was compare manufacturer specs and care instructions, check the actual number of containers versus the advertised piece count, read verified owner reviews for repeated failure patterns rather than isolated complaints, and confirm every oven, freezer and dishwasher rating against the brand's own listing.
+Nobody on this site filled these with soup and turned them upside down. What we did instead was compare manufacturer specs and care instructions, check the actual number of containers versus the advertised piece count, look for repeated long-term failure points rather than isolated problems, and confirm every oven, freezer and dishwasher rating against the brand's own listing.
 
 We also weighted stacking behaviour heavily, because in a small kitchen a container that stores badly gets used less. Sets with flat lids and nesting bases beat sets with domed lids every time, the same logic that drives our advice on [storing pots and pans in a small kitchen](/blog/store-pots-and-pans-in-a-small-kitchen/).
 

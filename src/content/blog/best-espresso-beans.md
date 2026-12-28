@@ -64,7 +64,7 @@ Lavazza Super Crema is one of the most popular espresso beans in the world, and 
 
 The flavor is mild, nutty and sweet, with very little bitterness or sourness. That makes it forgiving. Even if your grind isn't perfect, shots still taste good. It works well straight, and it holds up under milk in lattes and cappuccinos.
 
-The 2.2-pound bag keeps the price per shot low. It has tens of thousands of ratings on Amazon with a high average score.
+The 2.2-pound bag keeps the price per shot low. It's a long-standing favorite for home espresso.
 
 **What we like:**
 

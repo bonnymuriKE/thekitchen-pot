@@ -38,7 +38,7 @@ The hard part is the price gap. A budget enameled pot and a French one look almo
 
 Each pick was chosen on the maker's specs, oven and knob ratings, stovetop fit and owner review patterns.
 
-**The short version:** The best Dutch oven for most kitchens is the Le Creuset Signature 5.5-quart. It heats evenly, has a light interior that shows browning, and the knob is safe to 500°F. On a budget, the Lodge 6-quart enameled pot does the same basic jobs. Whatever you buy, a 5.5- to 6-quart round pot fits most households of two to five.
+**The short version:** The best Dutch oven for most kitchens is the [Le Creuset Signature 5.5-quart](https://www.amazon.com/Le-Creuset-Signature-Enameled-Cast-Iron-Round-Dutch-Oven-5-5-Quart/dp/B0076NOGPY/?tag=kitchenpot-20). It heats evenly, has a light interior that shows browning, and the knob is safe to 500°F. On a budget, the Lodge 6-quart enameled pot does the same basic jobs. Whatever you buy, a 5.5- to 6-quart round pot fits most households of two to five.
 
 ## Quick Picks
 
@@ -108,7 +108,7 @@ Lodge is the brand behind the classic [Lodge cast iron skillet](/blog/lodge-cast
 
 The extra half quart over most 5.5-quart pots helps if you feed four or more. It also leaves room for a big pot roast or a double batch to [freeze in single portions](/blog/how-to-freeze-single-portions/). The stainless knob is metal, so it goes into a 500°F oven for bread without a swap.
 
-The main trade-off is the enamel. Owners often mention small chips around the rim after a few years of hard use. That is the most common gap between a budget pot and a premium one.
+The main trade-off is the enamel. Small chips can appear around the rim after a few years of hard use. That is the most common gap between a budget pot and a premium one.
 
 **What we like:**
 

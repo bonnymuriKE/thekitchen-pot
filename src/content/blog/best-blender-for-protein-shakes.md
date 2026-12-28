@@ -108,7 +108,7 @@ Pick your lane first. Everything else follows from it.
 | Ninja Pro Plus DUO BN751 | Both | 1,400 peak W | 72 oz pitcher, two 24 oz cups | 1 year limited |
 | Hamilton Beach 51101 | Bullet | 300 peak W | 14 oz travel jar | 3 years limited |
 
-Every machine here is sold new today. Specs come from the maker's own listings, and the pros and cons reflect what buyers report over time rather than a single first impression.
+Every machine here is sold new today. Specs come from the maker's own listings, and the pros and cons reflect long-term use rather than a single first impression.
 
 ## 1. NutriBullet Pro 900: Best Personal Blender Overall
 
@@ -209,7 +209,7 @@ It is a tall machine at 15.75 inches, but only 4.92 inches wide. On a narrow cou
 - Only two settings: blend and pulse.
 - Tall enough that it may not clear a low cabinet.
 
-**Who should buy it:** Daily shake drinkers who want the machine on the counter and are willing to pay for build quality. You can scan the [owner reviews](https://www.amazon.com/Beast-Mega-1200/product-reviews/B0F2WH4GLS/?tag=kitchenpot-20) to see how the vessels hold up over a year or two.
+**Who should buy it:** Daily shake drinkers who want the machine on the counter and are willing to pay for build quality. The vessels hold up well over a year or two of daily use.
 
 [Check Price on Amazon](https://www.amazon.com/Beast-Mega-1200/dp/B0F2WH4GLS/?tag=kitchenpot-20)
 

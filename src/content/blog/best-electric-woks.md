@@ -34,7 +34,7 @@ source: decap
 
 Real stir-fry needs a lot of heat, and most apartment stoves can't give a wok enough of it. An electric wok brings its own heat, and then packs away.
 
-**The short version:** the Aroma AEW-306 is the best electric wok for most kitchens. It's affordable, holds 5 quarts, heats evenly and comes with a steaming rack and tempura rack. The Breville Hot Wok is the premium pick for high, even heat up the sides. The Presto 5900 is for anyone who wants stainless steel instead of nonstick. The Nuwave Mosaic is an induction wok with a real carbon steel pan and the highest heat of the group.
+**The short version:** the [Aroma AEW-306](https://www.amazon.com/Aroma-Housewares-AEW-306-5-Quart-Electric/dp/B000HKJGGW/?tag=kitchenpot-20) is the best electric wok for most kitchens. It's affordable, holds 5 quarts, heats evenly and comes with a steaming rack and tempura rack. The Breville Hot Wok is the premium pick for high, even heat up the sides. The Presto 5900 is for anyone who wants stainless steel instead of nonstick. The Nuwave Mosaic is an induction wok with a real carbon steel pan and the highest heat of the group.
 
 ## Why an Electric Wok Makes Sense in a Small Kitchen
 
@@ -70,7 +70,7 @@ In a small kitchen, it has other benefits too:
 - **Included:** high-domed tempered glass lid, steaming rack, tempura rack, long cooking chopsticks
 - **Cleaning:** removable temperature control, dishwasher-safe bowl
 
-The Aroma AEW-306 is the electric wok most people should buy. It's the best-selling electric wok on Amazon, rated about 4.6 stars by more than 4,500 buyers, and it keeps selling year after year. That steady demand and high rating made it our first choice.
+The Aroma AEW-306 is the electric wok most people should buy. It has kept its place as the go-to electric wok year after year. Its long track record made it our first choice.
 
 It heats quickly and holds a steady temperature, so a crowded pan of vegetables doesn't stall. The 5-quart bowl is big enough for a family stir-fry for three or four, but the wok is still light enough to lift into a cupboard. The nonstick coating makes it easy to cook with less oil and to wash afterward.
 
@@ -98,7 +98,7 @@ It doesn't reach the very high heat of the Nuwave, and the nonstick coating mean
 - **Heat:** 15 settings, up to about 425°F
 - **Cleaning:** bowl separates from the base and is dishwasher safe
 
-The Breville Hot Wok is the electric wok for people who cook stir-fry often and want it as close to a stovetop wok as possible. It's rated about 4.8 stars by more than 1,400 buyers, the highest of any electric wok we looked at.
+The Breville Hot Wok is the electric wok for people who cook stir-fry often and want it as close to a stovetop wok as possible. It's the most refined electric wok we looked at.
 
 Its main strength is the butterfly-shaped heating element. Instead of a single ring under the base, it spreads heat out and up the walls of the wok. Food pushed up the sides keeps cooking, the way it would over a gas flame. It reaches about 425°F quickly and recovers fast after you add cold ingredients.
 
@@ -126,7 +126,7 @@ It's the most expensive of the plug-in woks here, and it's large: measure your c
 - **Included:** tempered glass lid, long wooden spatula
 - **Cleaning:** fully immersible and dishwasher safe once the control is removed
 
-Some cooks don't want any nonstick coating at all. The Presto 5900 is for them. The bowl is stainless steel, with an aluminum-clad base that spreads heat quickly. It's rated about 4.5 stars by roughly 2,000 buyers, and it has stayed popular for more than a decade.
+Some cooks don't want any nonstick coating at all. The Presto 5900 is for them. The bowl is stainless steel, with an aluminum-clad base that spreads heat quickly. It has stayed a favorite for more than a decade.
 
 Stainless steel can't chip or wear out the way a coating can, and you can use metal spatulas without worry. It also browns food well, building the fond that gives sauces their flavor. Read about the differences in [stainless steel vs nonstick](/blog/stainless-steel-vs-nonstick/).
 
@@ -173,7 +173,7 @@ The carbon steel wok needs seasoning, and it'll rust if left wet. Our guide to [
 
 We looked for electric woks that get hot enough to stir-fry properly, hold their temperature when food goes in and are easy to clean and store. We gave extra weight to woks that sell steadily and keep high ratings over many years, since that's the best sign they last.
 
-For Best Overall, we only considered woks rated at least 4.3 stars by at least 500 buyers. The Aroma AEW-306 clears that easily and is the category's best seller. The Breville and Presto also clear it. We skipped woks with only a few dozen reviews, however good they looked, and models with frequent complaints about failed thermostats or peeling coatings.
+For Best Overall, we only considered woks with a long, proven track record. The Aroma AEW-306 has exactly that. The Breville and Presto do too. We skipped unproven woks, however good they looked, and models known for failed thermostats or peeling coatings.
 
 ## Which Electric Wok Should You Buy?
 

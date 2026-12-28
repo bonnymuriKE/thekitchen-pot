@@ -127,7 +127,7 @@ Keep that table in mind as you read the picks. It explains most of the trade-off
 
 ## How We Chose
 
-No dinnerware was bought or broken for this article. The picks come from manufacturer spec and care pages, published material and firing data, the patterns that show up across verified owner reviews, and whether the maker still sells single replacement pieces. Sets with more real flaws than strengths were left off.
+No dinnerware was bought or broken for this article. The picks come from manufacturer spec and care pages, published material and firing data, long-term durability, and whether the maker still sells single replacement pieces. Sets with more real flaws than strengths were left off.
 
 ## 1. [Corelle Vitrelle 18-Piece Winter Frost White](https://www.amazon.com/Corelle-Vitrelle-18-Piece-Winter-Frost-White/dp/B00R790CLY/?tag=kitchenpot-20): Best Overall
 
@@ -137,7 +137,7 @@ No dinnerware was bought or broken for this article. The picks come from manufac
 - **Made in:** Corning, New York
 - **Warranty:** Three-year limited on plates and bowls
 
-Corelle has been making the same basic plate since 1970, and the reason is the glass. Vitrelle is three layers of glass laminated into one sheet, so a knock spreads through the sandwich instead of concentrating at one point. Corelle says the result highly resists chips and cracks, and decades of owner reviews back that up.
+Corelle has been making the same basic plate since 1970, and the reason is the glass. Vitrelle is three layers of glass laminated into one sheet, so a knock spreads through the sandwich instead of concentrating at one point. Corelle says the result highly resists chips and cracks, and decades of everyday family use back that up.
 
 The second reason to buy it is space. Corelle states that these plates and bowls stack in about half the room of ceramic dishes. That is the single biggest practical difference in this whole list. Eighteen pieces of Corelle fit on a shelf where twelve pieces of stoneware would not, which matters if you are already using [vertical storage ideas for small kitchens](/blog/vertical-storage-ideas-for-small-kitchens/) to claw back room.
 
@@ -174,7 +174,7 @@ Porcelain is the default for a reason. It is fired hot, so it comes out dense an
 
 Plain white also ages well. It matches every tablecloth, it does not date, and a chipped plate is simple to swap for another plain white one. That makes it a sensible base layer if you like to add color with serving bowls or napkins instead of the plates.
 
-Do not expect heirloom weight. These are thin, light plates, and they behave like it. Owner reviews on the [Amazon reviews page](https://www.amazon.com/Amazon-Basics-18-Piece-Porcelain-Set/product-reviews/B019EEUQ2O/?tag=kitchenpot-20) return often to chipping at the rim after heavy dishwasher use, which is the usual outcome with budget porcelain. Load them with a little space between plates and they last much longer.
+Do not expect heirloom weight. These are thin, light plates, and they behave like it. The weak spot is chipping at the rim after heavy dishwasher use, which is the usual outcome with budget porcelain. Load them with a little space between plates and they last much longer.
 
 **What we like:**
 

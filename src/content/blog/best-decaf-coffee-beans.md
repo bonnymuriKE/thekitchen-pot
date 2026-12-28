@@ -36,7 +36,7 @@ Decaf has a bad reputation, but it's often earned by stale, low-grade beans rath
 
 The trick is choosing whole beans decaffeinated with a gentle method, then grinding them right before you brew.
 
-**The short version:** Kicking Horse Decaf is the best decaf coffee bean for most people. It's an organic, Swiss Water dark roast with a rich, chocolatey cup that works in drip, French press and pour-over. Choose Equator's Swiss Water decaf for a bright single origin, or Equator Decaf Espresso for espresso and lattes. Lifeboost suits sensitive stomachs, and San Francisco Bay Decaf Gourmet Blend gives you a big bag at a fair price.
+**The short version:** Kicking Horse Decaf is the best decaf coffee bean for most people. It's an organic, Swiss Water dark roast with a rich, chocolatey cup that works in drip, French press and pour-over. Choose Equator's Swiss Water decaf for a bright single origin, or [Equator Decaf Espresso](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=best-decaf-coffee-beans&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fproducts%2Fdecaf-espresso) for espresso and lattes. Lifeboost suits sensitive stomachs, and San Francisco Bay Decaf Gourmet Blend gives you a big bag at a fair price.
 
 ## Our Picks at a Glance
 
@@ -61,7 +61,7 @@ The trick is choosing whole beans decaffeinated with a gentle method, then grind
 - **Certifications:** Organic, Fairtrade, Kosher
 - **Tasting notes:** Roasted hazelnut, chocolate, smooth finish
 
-Kicking Horse Decaf is one of the best-selling decaf coffees on Amazon, and it earns that by tasting like real coffee. The dark roast gives it a deep, chocolatey body that hides the thin, papery taste that puts people off decaf.
+Kicking Horse Decaf earns its place by tasting like real coffee. The dark roast gives it a deep, chocolatey body that hides the thin, papery taste that puts people off decaf.
 
 The beans are decaffeinated with the Swiss Water Process, which uses only water and carbon filters, with no chemical solvents. They're also certified organic and Fairtrade. The 2.2-pound bag is good value if you drink decaf every day, and it suits drip machines, French presses and pour-over.
 

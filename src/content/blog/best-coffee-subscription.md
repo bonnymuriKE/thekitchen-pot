@@ -193,7 +193,7 @@ You can choose espresso, blend or single-origin gift versions to match the perso
 
 If you already know your favorite coffee, a roaster subscription may be more than you need. Amazon's Subscribe & Save lets you schedule regular deliveries of one coffee, often at a discount, with free shipping for Prime members.
 
-Peet's Major Dickason's Blend is a great choice. It's a bold, rich dark roast with thousands of high ratings, and the 18-ounce bag lasts a single drinker about a month.
+Peet's Major Dickason's Blend is a great choice. It's a bold, rich dark roast, and the 18-ounce bag lasts a single drinker about a month.
 
 **What we like:**
 

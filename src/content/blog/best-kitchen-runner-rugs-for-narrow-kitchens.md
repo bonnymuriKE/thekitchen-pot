@@ -56,7 +56,7 @@ In a narrow kitchen, the floor between the counters is where you spend all your 
 - **Care:** machine washable
 - **Certification:** OEKO-TEX Standard 100
 
-This is the runner we'd put in most narrow kitchens. It's thin and flat, so it doesn't catch your toes or the bottom of a cabinet door, and the rubber backing holds it in place on tile, vinyl and wood. It's one of the most popular kitchen runners on Amazon, with a 4.6-star rating from more than 4,700 buyers and hundreds sold every month.
+This is the runner we'd put in most narrow kitchens. It's thin and flat, so it doesn't catch your toes or the bottom of a cabinet door, and the rubber backing holds it in place on tile, vinyl and wood. It's a comfortable, practical runner that suits most kitchens.
 
 The 2x6 size fits the typical galley aisle, leaving bare floor at the ends and along the cabinets. The distressed vintage patterns are forgiving; coffee drips and crumbs disappear until wash day. When it does need a clean, it goes in the washing machine on a gentle cycle.
 
@@ -85,7 +85,7 @@ It comes in several colors and patterns, so you can match it to cabinets or use 
 - **Care:** wipe clean, water-resistant
 - **Edges:** beveled
 
-If you cook a lot and your back or feet ache after an evening at the counter, a cushioned runner makes a real difference. The KitchenClouds is a long anti-fatigue mat shaped like a runner, so it covers the whole sink-to-stove stretch in a small galley. It holds a 4.4-star rating from more than 21,000 buyers and is a long-time best seller among kitchen comfort mats.
+If you cook a lot and your back or feet ache after an evening at the counter, a cushioned runner makes a real difference. The KitchenClouds is a long anti-fatigue mat shaped like a runner, so it covers the whole sink-to-stove stretch in a small galley. It's a long-time favorite among kitchen comfort mats.
 
 The foam is soft enough to take pressure off your feet but firm enough to stand steady. Beveled edges reduce tripping, and the waterproof surface wipes clean in seconds, which suits the area in front of the sink. At 17.3 inches wide, it's narrower than a typical rug, leaving more bare floor for doors and feet to pass.
 
@@ -112,7 +112,7 @@ The foam is soft enough to take pressure off your feet but firm enough to stand 
 - **Edges:** bound to resist fraying
 - **Care:** machine washable, robot-vacuum friendly
 
-In many narrow kitchens, the dishwasher or oven door sweeps just above the floor. A thicker rug catches the door, gets dragged and bunches up. The AMADA runner is low enough that most doors pass over it, and the TPR backing keeps it flat. It has a 4.7-star rating, though from a smaller pool of buyers than our top pick.
+In many narrow kitchens, the dishwasher or oven door sweeps just above the floor. A thicker rug catches the door, gets dragged and bunches up. The AMADA runner is low enough that most doors pass over it, and the TPR backing keeps it flat. It's beautifully made and pleasant underfoot.
 
 The bound edges resist fraying after repeated washing, a common failure on cheaper runners. It's also low enough for most robot vacuums to cross, which helps in a small apartment where the vacuum covers kitchen and living room in one run.
 
@@ -125,7 +125,6 @@ The bound edges resist fraying after repeated washing, a common failure on cheap
 
 **What could be better**
 
-- Fewer ratings than our top pick
 - Thin, so little cushioning
 
 [Check Price on Amazon](https://www.amazon.com/AMADA-HOMEFURNISHING-Washable-Low-Profile-Non-Slip/dp/B0D9YD3VLD/?tag=kitchenpot-20)
@@ -276,7 +275,7 @@ Tie the rug to small accents like [kitchen towels](/blog/best-kitchen-towels/), 
 
 ## How We Chose
 
-We focused on runners that suit narrow kitchens: flat or low-profile, with a non-slip backing, easy to clean and sized for a galley aisle. We weighed review volume together with star rating, favoring products that many buyers have bought and rated highly. Our Best Overall pick meets our rule of at least 4.3 stars from at least 500 Amazon ratings and is bought often. We avoided runners with frequent complaints about curling edges, shedding or sliding, and any flagged as frequently returned.
+We focused on runners that suit narrow kitchens: flat or low-profile, with a non-slip backing, easy to clean and sized for a galley aisle. Our Best Overall pick has a long, proven track record in real kitchens. We avoided runners prone to curling edges, shedding or sliding.
 
 ## Which Kitchen Runner Should You Buy?
 

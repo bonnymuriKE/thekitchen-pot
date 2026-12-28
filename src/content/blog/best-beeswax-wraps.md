@@ -64,7 +64,7 @@ This is the set most people should start with. The three sizes cover the jobs yo
 
 The cotton is certified organic, and the coating blends beeswax with jojoba oil and tree resin. The resin is what makes a wrap tacky. When you press the wrap with warm hands, it softens and holds its shape around food or over the rim of a bowl. As it cools, it stays put.
 
-Bee's Wrap is one of the best-known brands in the category and is a Certified B Corp. The 3-pack is one of the most popular and highly rated reusable wraps on Amazon, and it comes in several prints if you'd like something other than the classic honeycomb.
+Bee's Wrap is one of the best-known brands in the category and is a Certified B Corp. The 3-pack comes in several prints if you'd like something other than the classic honeycomb.
 
 **What we like:**
 

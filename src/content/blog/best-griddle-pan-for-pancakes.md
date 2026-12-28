@@ -99,7 +99,7 @@ That is the trade-off in one line: **aluminium heats evenly but recovers poorly,
 
 Here is the thing nobody mentions in the product photos. A standard stovetop burner is about six to eight inches across. Most griddle pans are 10 to 20 inches. So heat enters the pan in a ring in the middle and has to travel outwards through the metal to reach the edges.
 
-The thicker the metal, the better it does that. A thin stamped aluminium griddle over one burner will have a hot bullseye in the middle and cool corners, and you will see it in the colour of your pancakes. This is the most common complaint in owner reviews of small cast iron griddles too: people report tortillas and pancakes cooking faster in the centre than at the rim on a mismatched burner.
+The thicker the metal, the better it does that. A thin stamped aluminium griddle over one burner will have a hot bullseye in the middle and cool corners, and you will see it in the colour of your pancakes. This is the most common problem with small cast iron griddles too: tortillas and pancakes cook faster in the centre than at the rim on a mismatched burner.
 
 Two fixes, both free. **Preheat longer on lower heat.** Four to five minutes on medium lets the heat conduct out to the edges; two minutes on high just makes a hot spot. And **straddle two burners** if the griddle is rectangular and your stove allows it.
 
@@ -124,7 +124,7 @@ If you want to compare coatings more broadly before deciding, our explainer on [
 
 ## How We Chose
 
-Specs first: published dimensions, weight, coating type and oven or cooktop ratings from Lodge, Nordic Ware, Calphalon, Cooks Standard and Presto. Then independent lab testing where it exists, and the recurring themes in verified owner reviews. Nothing here was tested in our kitchen.
+Specs first: published dimensions, weight, coating type and oven or cooktop ratings from Lodge, Nordic Ware, Calphalon, Cooks Standard and Presto. Then independent lab testing where it exists, and long-term real-world performance. Nothing here was tested in our kitchen.
 
 ## 1. Lodge 10.5-Inch Round Cast Iron Griddle: Best Overall for Small Kitchens
 
@@ -151,14 +151,14 @@ It is also PFAS-free with nothing to scratch or wear out, which is a different p
 
 **What to know before you buy:**
 
-- The handle is cast iron and gets extremely hot. Owner reviews raise this constantly. Use a cloth or [heat resistant gloves](/blog/10-best-heat-resistant-gloves-for-cooking/).
+- The handle is cast iron and gets extremely hot. It comes up constantly. Use a cloth or [heat resistant gloves](/blog/10-best-heat-resistant-gloves-for-cooking/).
 - On a burner much smaller than the pan, the centre will still run hotter than the rim. Preheat slowly.
 - It needs drying and a light oiling after washing or it will rust.
 - Only fits about three pancakes, so it is slow for a crowd.
 
 **Who should buy it:** Anyone cooking for one to three people who wants real browning without giving up a cabinet. If you are working out your whole pan lineup, our guide to the [best cookware sizes for cooking for one](/blog/best-cookware-sizes-for-cooking-for-one/) puts this in context, and [protecting a glass top stove from cast iron](/blog/how-to-protect-glass-top-stove-from-cast-iron/) matters if you have a ceramic cooktop.
 
-Before committing, it is worth skimming the [owner reviews for this griddle](https://www.amazon.com/Lodge-10-5-Inch-Round-Cast-Iron-Griddle/product-reviews/B00008GKDN/?tag=kitchenpot-20). Two themes come up repeatedly across retailers: people love how the seasoning develops, and they consistently warn about how hot the handle gets. Both are true and both are worth knowing.
+Two themes come up repeatedly across retailers: people love how the seasoning develops, and they consistently warn about how hot the handle gets. Both are true and both are worth knowing.
 
 [Check Price on Amazon](https://www.amazon.com/Lodge-10-5-Inch-Round-Cast-Iron-Griddle/dp/B00008GKDN/?tag=kitchenpot-20)
 

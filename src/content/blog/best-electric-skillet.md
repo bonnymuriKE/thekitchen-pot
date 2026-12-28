@@ -37,7 +37,7 @@ An electric skillet is like a spare burner you can plug in anywhere. It holds a 
 
 In a small kitchen, it can handle most of your cooking on its own.
 
-**The short version:** the Presto 06857 16-inch Electric Foldaway Skillet is the best for most homes, with a large PFAS-free ceramic pan and a base that tucks inside for storage. The Zojirushi Gourmet d'Expert is the premium pick, the Elite Gourmet extra-deep skillet suits large families, the Presto 12-inch fits small kitchens, and the Dash family-size skillet is a deep round option.
+**The short version:** the [Presto 06857 16-inch Electric Foldaway Skillet](https://www.amazon.com/Presto-16-inch-Electric-Foldaway-Skillet/dp/B00591GG58/?tag=kitchenpot-20) is the best for most homes, with a large PFAS-free ceramic pan and a base that tucks inside for storage. The Zojirushi Gourmet d'Expert is the premium pick, the Elite Gourmet extra-deep skillet suits large families, the Presto 12-inch fits small kitchens, and the Dash family-size skillet is a deep round option.
 
 ## Our Picks at a Glance
 

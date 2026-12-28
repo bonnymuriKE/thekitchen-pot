@@ -61,7 +61,7 @@ Some of the biggest things in a kitchen are mostly air. A colander, a dish rack 
 
 A countertop dish rack is one of the biggest space-wasters in a small kitchen. It sits out all day and holds dishes for only an hour or two. The Ohuhu rack sits across the sink instead, and when you're done it rolls up and goes in a drawer.
 
-It's one of the best-rated over-the-sink racks on Amazon, with thousands of ratings at around 4.7 stars. The rods are solid steel wrapped in silicone, so they don't rust, sag or scratch plates. Beyond drying dishes, it works as a spot for rinsing produce, a drying area for washed herbs, or a trivet for a hot pan.
+It's a sturdy, proven over-the-sink rack. The rods are solid steel wrapped in silicone, so they don't rust, sag or scratch plates. Beyond drying dishes, it works as a spot for rinsing produce, a drying area for washed herbs, or a trivet for a hot pan.
 
 Measure your sink before you buy. The rack has to rest on both edges, so it won't bridge an extra-wide farmhouse sink.
 
@@ -166,7 +166,7 @@ Covering food in the microwave stops splatters, keeps moisture in and heats food
 
 Splatter screens usually have long, rigid handles that won't fit in a drawer. The OXO handle folds flat against the screen, so it slides into a drawer or stands in a narrow gap beside the stove.
 
-It uses a sheet of stainless steel punched with small holes rather than woven mesh, so grease wipes off instead of clogging tiny gaps. The raised rings on top help it sit steady on different pan sizes. It has thousands of Amazon ratings at around 4.4 stars, and it stops oil from spraying across a small kitchen when you fry bacon or sear meat.
+It uses a sheet of stainless steel punched with small holes rather than woven mesh, so grease wipes off instead of clogging tiny gaps. The raised rings on top help it sit steady on different pan sizes. It stops oil from spraying across a small kitchen when you fry bacon or sear meat.
 
 **What we like:**
 
@@ -185,7 +185,7 @@ It uses a sheet of stainless steel punched with small holes rather than woven me
 
 We started with the kitchen tools that take up the most room for how often they're used: dish racks, colanders, pots and covers. For each one, we looked for a collapsible version that works as well as the rigid original, not one that trades function for size.
 
-Our Best Overall rule is at least 4.3 stars from at least 500 Amazon ratings, plus a track record of steady sales. The Ohuhu rack clears that easily with thousands of ratings, as does the OXO splatter screen. We also checked materials: food-grade silicone, stainless steel and solid frames, with no thin plastic that cracks or flimsy silicone that tears. Every pick is dishwasher safe, because folding tools that are hard to clean don't get used.
+Our Best Overall pick had to have a long, proven track record in real kitchens. The Ohuhu rack and the OXO splatter screen both have that. We also checked materials: food-grade silicone, stainless steel and solid frames, with no thin plastic that cracks or flimsy silicone that tears. Every pick is dishwasher safe, because folding tools that are hard to clean don't get used.
 
 We left out collapsible tools that are novelties rather than space savers, like small funnels that already store easily, and tools that collapse but lose stability when full.
 

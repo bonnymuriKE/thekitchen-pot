@@ -36,7 +36,7 @@ A hot plate turns any outlet into a stove. It's a lifesaver in a studio with no 
 
 Not all hot plates are equal, though. Cheap ones can be slow and uneven.
 
-**The short version:** the [Cuisinart CB-30P1 Cast-Iron Single Burner](https://www.amazon.com/Cuisinart-CB-30-Cast-Iron-Single-Stainless/dp/B01IA3H8QM/?tag=kitchenpot-20) is the best electric hot plate for most people. Its 1,300-watt cast-iron plate is larger and more powerful than most single burners, and it holds a 4.4-star rating from more than 3,800 buyers. On a tight budget, the Elite Gourmet ESB-301BF is the bestselling basic burner.
+**The short version:** the [Cuisinart CB-30P1 Cast-Iron Single Burner](https://www.amazon.com/Cuisinart-CB-30-Cast-Iron-Single-Stainless/dp/B01IA3H8QM/?tag=kitchenpot-20) is the best electric hot plate for most people. Its 1,300-watt cast-iron plate is larger and more powerful than most single burners. On a tight budget, the Elite Gourmet ESB-301BF is the basic burner to get.
 
 ## Our Picks at a Glance
 
@@ -58,7 +58,6 @@ Not all hot plates are equal, though. Cheap ones can be slow and uneven.
 - **Plate:** 7.4-inch cast iron
 - **Controls:** 6 heat settings, "On" and "Ready" lights
 - **Size:** About 11.5 by 11 inches
-- **Rating:** 4.4 stars from more than 3,800 ratings
 
 The Cuisinart is a step up from basic hot plates. Its 1,300-watt plate is stronger than the 1,000 watts of most budget models, and the 7.4-inch cast-iron surface handles larger pans without leaving the edges cold.
 
@@ -86,9 +85,8 @@ Like all solid cast-iron burners, it takes a few minutes to heat up and holds he
 - **Plate:** About 6.4-inch cast iron
 - **Controls:** Adjustable dial, power indicator light
 - **Weight:** About 3 pounds
-- **Rating:** 4.3 stars from more than 10,000 ratings
 
-This is one of the bestselling hot plates on Amazon, and it's easy to see why. It's cheap, small, light and simple. For warming soup, scrambling eggs, making a cup of tea or keeping a dish warm on a buffet table, it does the job.
+This hot plate is a proven classic, and it's easy to see why. It's cheap, small, light and simple. For warming soup, scrambling eggs, making a cup of tea or keeping a dish warm on a buffet table, it does the job.
 
 Be realistic about its limits. At 1,000 watts, it's slow to boil water and not great for searing or stir-frying. The thermostat cycles on and off to protect itself, which can make high heat feel inconsistent. Use small pans that match the plate size for the best results.
 
@@ -99,7 +97,6 @@ If you need a backup burner for occasional use, it's excellent value. If it's go
 - Very affordable
 - Small and light
 - Easy to wipe clean
-- Thousands of happy owners
 
 **What could be better:**
 
@@ -310,7 +307,7 @@ A 1,500-watt hot plate running for an hour uses 1.5 kilowatt-hours of electricit
 
 ## How We Chose
 
-We compared electric hot plates on wattage, plate size, temperature control, stability, safety features, ease of cleaning and verified owner ratings. We favored models that are regularly bought and well reviewed, and chose picks that cover different needs. For the best overall pick, we required at least 4.3 stars from at least 500 ratings.
+We compared electric hot plates on wattage, plate size, temperature control, stability, safety features, ease of cleaning and how well they hold up over time. We chose picks that cover different needs.
 
 ## Which Hot Plate Should You Buy?
 

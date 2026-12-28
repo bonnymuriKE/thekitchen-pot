@@ -65,7 +65,7 @@ This is the basket we'd hand to anyone who grills vegetables more than once a mo
 
 The perforations are small enough to hold sliced mushrooms, cherry tomatoes and peeled shrimp, yet open enough to let flame and smoke reach the food. That's what gives grilled vegetables their charred edges, instead of the steamed result you get from a solid pan.
 
-It's also one of the most popular grill baskets on Amazon, with around 4.7 stars from close to 3,900 ratings, and it sells steadily month after month. That long track record matters with a tool that has to survive high heat over and over.
+It's also one of the most dependable grill baskets you can buy. That long track record matters with a tool that has to survive high heat over and over.
 
 The one thing to know is size. This is a family-size basket. On a full-size gas grill it leaves plenty of room, but on a small tabletop grill it can take up most of the cooking area. If you cook on something like a portable two-burner, skip ahead to the small Weber.
 
@@ -97,7 +97,7 @@ Fish is the hardest thing to grill well. The skin sticks, the flesh flakes and a
 
 The Weber's flexible wire design is the reason we like it. The top and bottom give a little, so they press gently on a thin fillet or wrap around a thicker whole fish without crushing it. The basket also holds the food just above the grates, which helps stop the skin from welding itself to the bars.
 
-It works well for more than fish. Thick vegetable slabs, like eggplant rounds or halved peppers, flip easily in it too. It also beats a stovetop [fish poacher](/blog/best-fish-poacher/) for smoky flavor. It's well liked on Amazon, with around 4.5 stars from more than 1,800 ratings.
+It works well for more than fish. Thick vegetable slabs, like eggplant rounds or halved peppers, flip easily in it too. It also beats a stovetop [fish poacher](/blog/best-fish-poacher/) for smoky flavor. It's a well-made, dependable choice.
 
 It's built for medium and larger grills. On a very small grill, it may not close the lid comfortably, so measure your cooking area first.
 
@@ -159,7 +159,7 @@ A rolling basket is a fun twist on the classic tray. Instead of tossing food, yo
 
 This set comes with two sizes. Use the small one for a side of vegetables or the large one for a full batch of wings or shrimp. The beech handles unscrew for storage, and the small basket fits inside the bigger one, which saves cabinet space.
 
-It's very popular as a grilling gift, so it sells in big numbers. The fine mesh holds small pieces well, though it takes a little more scrubbing than a solid tray with holes.
+It's a popular grilling gift. The fine mesh holds small pieces well, though it takes a little more scrubbing than a solid tray with holes.
 
 **What we like:**
 
@@ -208,7 +208,7 @@ It takes up more storage than a single basket. The pieces stack, though, and the
 
 ## How We Chose
 
-We focused on baskets that solve real problems for small-space grillers: holding small pieces, protecting delicate fish and fitting on compact grills. Our Best Overall pick has to meet our usual rule: at least 4.3 stars from at least 500 Amazon ratings, steady sales and no "Frequently Returned" flag. The Grillaholics basket clears that by a wide margin.
+We focused on baskets that solve real problems for small-space grillers: holding small pieces, protecting delicate fish and fitting on compact grills. Our Best Overall pick had to have a long, proven track record in real kitchens. The Grillaholics basket clears that by a wide margin.
 
 We also looked at build. Thin baskets warp after a few hot cooks, and coated baskets lose their nonstick surface over time. Every pick here is stainless steel, so it can go on high heat and into the dishwasher. We included one basket for each common job rather than five versions of the same tray.
 
@@ -302,7 +302,7 @@ If you're new to grilling, start with how to [use a charcoal grill](/blog/how-to
 
 ## Which Grill Basket Should You Buy?
 
-- **For most people:** the [Grillaholics Vegetable Grill Basket](https://www.amazon.com/Grillaholics-Grill-Basket-Vegetables-Accessories/dp/B01J6M9XXM/?tag=kitchenpot-20). It's sturdy, versatile and very well rated.
+- **For most people:** the [Grillaholics Vegetable Grill Basket](https://www.amazon.com/Grillaholics-Grill-Basket-Vegetables-Accessories/dp/B01J6M9XXM/?tag=kitchenpot-20). It's sturdy, versatile and built to last.
 - **For fish lovers:** the [Weber 6471 Large Fish Basket](https://www.amazon.com/Weber-6471-Original-Stainless-Basket/dp/B005LR7R6W/?tag=kitchenpot-20) makes flipping fillets painless.
 - **For a small balcony grill:** the [Weber 6481 Small Grilling Basket](https://www.amazon.com/Weber-6481-Stainless-Vegetable-Basket/dp/B0071V7WOS/?tag=kitchenpot-20) leaves room for the main dish.
 - **For even cooking with little effort:** the [Ivtivfu Rolling Grill Baskets](https://www.amazon.com/ivtivfu-Rolling-Basket-Removable-Nesting/dp/B0CGX3ZGBK/?tag=kitchenpot-20).

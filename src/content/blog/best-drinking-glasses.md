@@ -37,7 +37,7 @@ Drinking glasses are the kitchen item people use most and think about least. The
 
 A good set fixes that. It should survive daily washing, stack neatly and feel nice to drink from.
 
-**The short version:** the Libbey Miles 16-Piece Tumbler and Rocks Glass Set is the best everyday set for most homes, with two useful sizes and a low price. The Duralex Picardie tumblers are the toughest, and the Bormioli Rocco Rock Bar glasses stack best in a small cupboard. The KINTO HIBI tumbler is the minimalist pick, and the Joseph Sedgh tortoise shell glasses add style.
+**The short version:** the [Libbey Miles 16-Piece Tumbler and Rocks Glass Set](https://www.amazon.com/Libbey-Miles-16-Piece-Tumbler-Rocks/dp/B07BMBB9RY/?tag=kitchenpot-20) is the best everyday set for most homes, with two useful sizes and a low price. The Duralex Picardie tumblers are the toughest, and the Bormioli Rocco Rock Bar glasses stack best in a small cupboard. The KINTO HIBI tumbler is the minimalist pick, and the Joseph Sedgh tortoise shell glasses add style.
 
 ## Our Picks at a Glance
 
@@ -60,7 +60,6 @@ A good set fixes that. It should survive daily washing, stack neatly and feel ni
 - **Includes:** 8 tall tumblers and 8 rocks glasses
 - **Material:** Lead-free glass
 - **Care:** Dishwasher safe
-- **Rating:** 4.6 stars from over 30,000 ratings
 
 For most households, this Libbey set is the easiest answer. You get 16 glasses in two sizes: tall tumblers for water, iced tea and soda, and shorter rocks glasses for juice, wine and cocktails. That covers almost every drink in one purchase.
 
@@ -74,7 +73,6 @@ The only real drawback is that the tall tumblers don't stack, so they take more 
 - Heavy, stable base
 - Dishwasher safe
 - Excellent value per glass
-- Huge number of positive ratings
 
 **What could be better:**
 
@@ -116,7 +114,6 @@ The 12.6-ounce size is a good all-rounder. Duralex makes the Picardie in many si
 - **Capacity:** 16.25 oz
 - **Material:** Tempered glass, made in Italy
 - **Design:** Stackable
-- **Rating:** 4.8 stars from over 2,000 ratings
 
 If cupboard space is tight, the Bormioli Rocco Rock Bar glasses are made for you. They're designed to stack securely without sticking together, so six glasses take up the space of two.
 
@@ -129,7 +126,6 @@ They're an excellent match for small kitchens. Pair them with our ideas for [ver
 - Stacks securely, saves space
 - Tough tempered glass
 - Generous 16-ounce size
-- Excellent ratings
 
 **What could be better:**
 
@@ -145,7 +141,7 @@ They're an excellent match for small kitchens. Pair them with our ideas for [ver
 - **Colors:** Clear, brown, blue, green and purple
 - **Design:** Stackable, by designer Shin Azumi
 
-KINTO is a Japanese brand known for calm, beautifully made tableware, and the HIBI tumbler is one of its best sellers. HIBI means "day to day" in Japanese, and the glass is designed as an everyday basic that never goes out of style.
+KINTO is a Japanese brand known for calm, beautifully made tableware, and the HIBI tumbler is one of its signature designs. HIBI means "day to day" in Japanese, and the glass is designed as an everyday basic that never goes out of style.
 
 The base narrows slightly so it fits comfortably in your fingers. The glass is thin and clear, which makes water and iced tea look fresh and inviting. It's heat-resistant, so it works for hot drinks too, and it stacks neatly.
 

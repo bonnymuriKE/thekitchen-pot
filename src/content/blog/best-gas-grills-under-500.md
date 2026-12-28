@@ -48,8 +48,8 @@ faq:
       steel is the material to be wary of, not aluminum.
   - question: Why do budget gas grills take so long to assemble?
     answer: Cheap grills ship flat to cut freight cost, so the cart, cookbox,
-      shelves and burners all go together at your end. Owner reviews in this
-      price band complain about assembly more than anything else. Count the
+      shelves and burners all go together at your end. In this
+      price band, assembly is the biggest job. Count the
       parts against the manifest before you start, use two people for the
       cookbox, and set aside two hours rather than the time printed on the box.
   - question: Is a flat-top griddle better than a gas grill?
@@ -119,7 +119,7 @@ Prices in this category move constantly. Treat $500 as a band rather than a line
 
 ## How We Picked These Grills
 
-We did not cook on these grills, and no site that tells you it burned through a season on all seven is being square with you. What we did instead was compare manufacturer spec sheets, warranty terms, grate and cookbox materials, and the complaint patterns that show up again and again in verified owner reviews. Independent testers who did cook on them fed into the shortlist, and we say so where their findings shaped a pick.
+We did not cook on these grills, and no site that tells you it burned through a season on all seven is being square with you. What we did instead was compare manufacturer spec sheets, warranty terms, grate and cookbox materials, and the weak points that show up again and again in this price band. Independent testers who did cook on them fed into the shortlist, and we say so where their findings shaped a pick.
 
 ## 1. [Weber Spirit E-210](https://www.amazon.com/Weber-Spirit-E-210/dp/B0DPH7QGTP/?tag=kitchenpot-20): Best Overall
 
@@ -182,7 +182,7 @@ Monument also fits a glass panel in the lid. It is a small thing that stops you 
 - 55 inches wide and 91.5 pounds rules it out for a balcony.
 - Build quality does not match a premium brand, even though the specs beat one.
 
-**Who should buy it:** Hosts. If you cook for eight or more on a regular basis, nothing else on this list keeps up. Read the [owner reviews](https://www.amazon.com/Monument-Grills-Mesa-415BZ/product-reviews/B0CWKX5SG3/?tag=kitchenpot-20) before you buy, because assembly comes up often.
+**Who should buy it:** Hosts. If you cook for eight or more on a regular basis, nothing else on this list keeps up. Set aside time for assembly, because it takes a while.
 
 [Check Price on Amazon](https://www.amazon.com/Monument-Grills-Mesa-415BZ/dp/B0CWKX5SG3/?tag=kitchenpot-20)
 
@@ -408,7 +408,7 @@ Thin stainless is the material to watch. A 430-grade stainless panel that is bar
 
 ## The Assembly Problem Nobody Mentions
 
-Look through owner reviews of any grill in this band and one theme dominates: assembly. Grills ship flat to cut freight costs, so the cart, cookbox, shelves, wheels and burners all get bolted together in your driveway.
+With any grill in this band, one theme dominates: assembly. Grills ship flat to cut freight costs, so the cart, cookbox, shelves, wheels and burners all get bolted together in your driveway.
 
 Independent testers report the same thing. One build of the Monument Mesa took over an hour and a half despite the brand quoting about an hour.
 

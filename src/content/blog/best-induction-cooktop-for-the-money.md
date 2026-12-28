@@ -165,7 +165,7 @@ Where it doesn't improve on the 9600LS is the cooking itself. The power steps an
 
 **What to know before you buy:**
 
-- Owners report the fan runs louder than on the plastic-bodied model, the tradeoff for better cooling.
+- The fan runs louder than on the plastic-bodied model, the tradeoff for better cooling.
 - Stainless shows smudges and needs a wipe more often than you'd expect.
 - No child lock is listed for this model, so it's less suited to a house with small children than the 9600LS.
 - It costs noticeably more for the same cooking performance.

@@ -7,7 +7,7 @@ modDate: 2026-12-28
 author: Boniface Muriuki
 image: "/images/blog/best-bread-knife-cover.webp"
 coverAlt: "Serrated bread knife slicing a rye loaf on a wooden board"
-excerpt: "A good bread knife saws through a hard crust without squashing the soft crumb inside. These five picks cover a best-selling 10-inch knife, a thin Japanese slicer, an offset knife for sandwiches and two HOSHANHO knives in Japanese and Damascus steel."
+excerpt: "A good bread knife saws through a hard crust without squashing the soft crumb inside. These five picks cover a classic 10-inch knife, a thin Japanese slicer, an offset knife for sandwiches and two HOSHANHO knives in Japanese and Damascus steel."
 description: "The best bread knives: Mercer Millennia 10-inch, Tojiro Bread Slicer, Mercer offset, HOSHANHO high-carbon and Damascus knives, plus slicing and knife care."
 seo: "The best bread knives: Mercer Millennia 10-inch, Tojiro Bread Slicer, Mercer offset bread knife and HOSHANHO high-carbon and Damascus bread knives, plus a buying guide."
 category: Kitchenware
@@ -34,7 +34,7 @@ source: decap
 
 A dull or flimsy bread knife crushes a fresh loaf before it ever cuts through the crust. A good one saws through crackly sourdough and leaves the soft middle light and open.
 
-**The short version:** the Mercer Culinary Millennia 10-Inch Wide Wavy Edge Bread Knife is the best bread knife for most kitchens. It's sharp, comfortable, very affordable and the top-selling bread knife on Amazon, with nearly 20,000 ratings averaging 4.8 stars. The Tojiro Bread Slicer is a thin, light Japanese knife that glides through loaves. Choose the Mercer 9-Inch Offset for sandwiches and bagels. The HOSHANHO 8-Inch High Carbon Steel offers a premium Japanese-steel blade, and the HOSHANHO 8-Inch Damascus is a beautiful knife that comes with a sheath.
+**The short version:** the [Mercer Culinary Millennia 10-Inch Wide Wavy Edge Bread Knife](https://www.amazon.com/Mercer-Culinary-M23210-Millennia-10-Inch/dp/B000PS1HS6/?tag=kitchenpot-20) is the best bread knife for most kitchens. It's sharp, comfortable and very affordable. The Tojiro Bread Slicer is a thin, light Japanese knife that glides through loaves. Choose the Mercer 9-Inch Offset for sandwiches and bagels. The HOSHANHO 8-Inch High Carbon Steel offers a premium Japanese-steel blade, and the HOSHANHO 8-Inch Damascus is a beautiful knife that comes with a sheath.
 
 ## Our Picks at a Glance
 
@@ -58,9 +58,8 @@ A dull or flimsy bread knife crushes a fresh loaf before it ever cuts through th
 - **Steel:** One-piece high-carbon Japanese steel
 - **Edge:** Wide wavy serrations
 - **Handle:** Santoprene and polypropylene with textured finger points
-- **Rating:** 4.8 stars from nearly 20,000 ratings
 
-The Mercer Millennia is the best-selling bread knife on Amazon, with thousands bought every month. It's a restaurant knife at a home-kitchen price, and it shows. The wide wavy serrations grab a hard crust on the first stroke, then glide through the crumb without tearing.
+The Mercer Millennia is the bread knife professional kitchens reach for. It's a restaurant knife at a home-kitchen price, and it shows. The wide wavy serrations grab a hard crust on the first stroke, then glide through the crumb without tearing.
 
 The 10-inch blade is long enough for a large sourdough boule, and the wide blade keeps slices straight. The grippy handle stays secure even with wet or floury hands, and the finger guard protects your knuckles.
 
@@ -90,7 +89,7 @@ It's light, comfortable and easy to sharpen when it eventually dulls. For most h
 
 The Tojiro Bread Slicer looks plain, but it's a favorite among bakers. Its blade is very thin, so it slides through bread with almost no drag and leaves very few crumbs. Fine, sharp serrations cut thin, even slices from soft sandwich bread and dense rye alike.
 
-It's handmade in Japan and costs about the same as a mass-market knife. It's also one of the best-rated bread knives on Amazon, with over 2,000 ratings averaging 4.8 stars.
+It's handmade in Japan and costs about the same as a mass-market knife.
 
 The simple wooden handle isn't as grippy as a rubberized one, and the thin blade needs careful handling. Hand wash and dry it right away.
 
@@ -117,7 +116,7 @@ The simple wooden handle isn't as grippy as a rubberized one, and the thin blade
 
 An offset bread knife has a raised handle, so your knuckles clear the board as you slice. That makes it easy to cut all the way through a bagel, a stacked sandwich or a layer cake without the last slice hanging on.
 
-The Mercer offset uses the same steel and grippy handle as the Best Overall pick, and it's a top seller among offset knives with over a thousand bought each month. It also doubles as a deli knife for tomatoes, melons and sandwiches.
+The Mercer offset uses the same steel and grippy handle as the Best Overall pick. It also doubles as a deli knife for tomatoes, melons and sandwiches.
 
 The 9-inch blade is a little short for very large boules, so pair it with a longer knife if you bake big loaves often.
 
@@ -193,7 +192,7 @@ It's a great gift for a home baker. Like any Damascus knife, it should be hand w
 
 ## Do You Really Need a Bread Knife?
 
-A sharp chef's knife can slice soft sandwich bread, but it struggles with crusty loaves. The smooth edge slides on hard crust, so you end up pressing down and crushing the inside. A serrated blade grips the crust on the first stroke and cuts with almost no pressure. If you buy bakery loaves, bake your own bread or cut a lot of tomatoes and cakes, a bread knife earns its place quickly. It's also cheap: the best-selling bread knives cost less than a single good chef's knife.
+A sharp chef's knife can slice soft sandwich bread, but it struggles with crusty loaves. The smooth edge slides on hard crust, so you end up pressing down and crushing the inside. A serrated blade grips the crust on the first stroke and cuts with almost no pressure. If you buy bakery loaves, bake your own bread or cut a lot of tomatoes and cakes, a bread knife earns its place quickly. It's also cheap: a great bread knife costs less than a single good chef's knife.
 
 ## How Long Does a Bread Knife Last?
 

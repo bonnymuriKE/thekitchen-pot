@@ -36,7 +36,7 @@ A wall oven puts your oven at a comfortable height, so you can slide out a heavy
 
 At 30 inches, it's the standard size for family kitchens, with room for a holiday turkey and two trays of cookies at once.
 
-**The short version:** the GASLAND Chef ES710TS is the best 30-inch single wall oven for most kitchens. It has 5 cubic feet of space, convection, a self-clean cycle and a temperature probe at a fair price. Choose the Empava 30WO04 if you want air fry and steam clean, the GASLAND ES778TS for a lower price, and the ZLINE WAS-30 for a pro-style look.
+**The short version:** the [GASLAND Chef ES710TS](https://www.awin1.com/cread.php?awinmid=96677&awinaffid=1956629&clickref=best-30-inch-wall-oven&ued=https%3A%2F%2Fgaslandchef.com%2Fproducts%2F30-inch-wall-oven-electric-es710ts) is the best 30-inch single wall oven for most kitchens. It has 5 cubic feet of space, convection, a self-clean cycle and a temperature probe at a fair price. Choose the Empava 30WO04 if you want air fry and steam clean, the GASLAND ES778TS for a lower price, and the ZLINE WAS-30 for a pro-style look.
 
 ## Our Picks at a Glance
 

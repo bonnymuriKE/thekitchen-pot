@@ -294,7 +294,7 @@ This Cuisinart is a classic double hot plate in a brushed steel case. It works w
 
 The power split is built in. The large plate gets 1300 watts and the small one 500 watts. Together they stay at 1800 watts, so it never fights the outlet. The small plate is gentle, so use it for warming sauces and keeping coffee hot, not for boiling.
 
-Cast iron plates heat slowly and stay hot long after you switch off, so you cannot drop the heat fast. Owners often mention that a thick, flat-bottomed pan works best, since thin pans heat unevenly on plates. A heavy skillet like the ones in our [stainless steel vs cast iron skillet](/blog/stainless-steel-vs-cast-iron-skillet/) guide suits it well.
+Cast iron plates heat slowly and stay hot long after you switch off, so you cannot drop the heat fast. A thick, flat-bottomed pan works best, since thin pans heat unevenly on plates. A heavy skillet like the ones in our [stainless steel vs cast iron skillet](/blog/stainless-steel-vs-cast-iron-skillet/) guide suits it well.
 
 It also makes a solid backup during a remodel, or in a [cooking without a stove](/blog/how-to-cook-without-a-stove/) setup.
 

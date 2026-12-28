@@ -35,7 +35,7 @@ source: decap
 
 A big electric griddle can cook a dozen pancakes or a full pound of bacon at once. That's something no frying pan can match.
 
-**The short version:** the [Presto 07061 22-Inch Electric Ceramic Griddle](https://www.amazon.com/Presto-22-inch-Electric-Griddle-Removable/dp/B005FYF3OY/?tag=kitchenpot-20) is the best electric griddle for most homes. It's huge, affordable, fully immersible for cleaning and holds a 4.7-star rating from tens of thousands of owners. For searing steaks and smash burgers, choose the Hamilton Beach Professional Cast Iron griddle.
+**The short version:** the [Presto 07061 22-Inch Electric Ceramic Griddle](https://www.amazon.com/Presto-22-inch-Electric-Griddle-Removable/dp/B005FYF3OY/?tag=kitchenpot-20) is the best electric griddle for most homes. It's huge, affordable and fully immersible for cleaning. For searing steaks and smash burgers, choose the Hamilton Beach Professional Cast Iron griddle.
 
 ## Our Picks at a Glance
 
@@ -58,7 +58,7 @@ A big electric griddle can cook a dozen pancakes or a full pound of bacon at onc
 - **Coating:** PFAS-free ceramic nonstick
 - **Cleaning:** Fully immersible and dishwasher safe with the heat control removed
 
-This is the electric griddle most homes should buy. It's one of the best-selling griddles on Amazon and holds about 4.7 stars from more than 30,000 ratings. America's Test Kitchen has also recommended Presto griddles for their even cooking and value.
+This is the electric griddle most homes should buy. It's a proven, long-standing favorite. America's Test Kitchen has also recommended Presto griddles for their even cooking and value.
 
 The surface is large enough for a full family breakfast: pancakes on one side, bacon and eggs on the other. The handles come off, so the griddle slides into a cabinet more easily. Once you unplug and remove the heat control, the whole cooking plate can go in the sink or dishwasher. A slide-out drip tray catches grease.
 
@@ -92,7 +92,7 @@ Most electric griddles use a nonstick coating, which limits how hot they can get
 
 Cast iron holds heat well, so the temperature doesn't crash when you add cold food. The 1,800-watt heater reaches up to 450°F. The plate lifts off the base for cleaning, just like a cast iron pan.
 
-It's heavy, at more than 20 pounds, and it needs the same care as any cast iron: dry it fully and keep it oiled. In return, it can last for many years and only gets better with use. It's an Amazon's Choice pick with strong monthly sales.
+It's heavy, at more than 20 pounds, and it needs the same care as any cast iron: dry it fully and keep it oiled. In return, it can last for many years and only gets better with use.
 
 **What we like:**
 
@@ -135,7 +135,6 @@ It's the closest thing to an outdoor flat-top experience for people who can't us
 
 - Heavy and takes up a lot of space
 - Costs much more than basic griddles
-- Fewer owner reviews than the Presto
 
 **Who should buy it:** flat-top fans who want a hood and the option to cook on a patio. It's also a good fit for anyone who loves hibachi-style dinners, since the wide surface lets you cook rice, vegetables and meat side by side, then finish them under the hood.
 
@@ -150,7 +149,7 @@ It's the closest thing to an outdoor flat-top experience for people who can't us
 
 Not every kitchen has room for a 22-inch griddle. This smaller Presto has a clever design for tight spaces. The legs fold in and the drip tray locks in place, so the whole thing stores flat.
 
-It also tilts. Keep it level for pancakes and eggs, or tilt it so grease runs into the tray when cooking bacon and burgers. It's a popular pick, with about 4.6 stars from more than 1,000 ratings.
+It also tilts. Keep it level for pancakes and eggs, or tilt it so grease runs into the tray when cooking bacon and burgers.
 
 **What we like:**
 
@@ -291,7 +290,7 @@ Electric griddles are popular in RVs, campers and dorms where open flames aren't
 
 ## How We Chose These Griddles
 
-We looked at cooking surface size, heat range, surface material and ease of cleaning. We weighed thousands of verified owner reviews and long-term complaints, such as coatings that wore out quickly or thermostats that failed. We also considered independent testing from America's Test Kitchen and favored models that are widely available and easy to replace parts for.
+We looked at cooking surface size, heat range, surface material and ease of cleaning. We looked closely at long-term durability, such as coatings that wear out quickly or thermostats that fail. We also considered independent testing from America's Test Kitchen and favored models that are widely available and easy to replace parts for.
 
 ## Electric Griddles in a Small Kitchen
 

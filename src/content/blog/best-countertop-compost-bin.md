@@ -7,7 +7,7 @@ modDate: 2026-12-28
 author: Boniface Muriuki
 image: "/images/blog/best-countertop-compost-bin-cover.webp"
 coverAlt: "Bowl of vegetable peels and scraps collected for composting"
-excerpt: "A countertop compost bin keeps food scraps out of the trash without smells or fruit flies. These five non-electric picks cover a best-selling stainless steel pail, an easy-clean bin with a flip lid, a vented collector, a plant-based bin and a freezer-friendly scrap catcher."
+excerpt: "A countertop compost bin keeps food scraps out of the trash without smells or fruit flies. These five non-electric picks cover a classic stainless steel pail, an easy-clean bin with a flip lid, a vented collector, a plant-based bin and a freezer-friendly scrap catcher."
 description: "The best countertop compost bins: Epica stainless steel, OXO Easy-Clean, Full Circle Fresh Air, Bamboozle and Full Circle Scrap Happy, plus tips on smells."
 seo: "The best non-electric countertop compost bins: Epica stainless steel, OXO Easy-Clean, Full Circle Fresh Air, Bamboozle and Full Circle Scrap Happy, plus odor and fruit fly tips."
 category: Kitchenware
@@ -34,7 +34,7 @@ source: decap
 
 Food scraps make up a big share of household trash. A good countertop bin makes composting them a simple habit, holding peels and coffee grounds for days without smells or flies.
 
-**The short version:** the Epica 1.3 Gallon Stainless Steel Compost Bin is the best countertop compost bin for most kitchens. It's rust-resistant, easy to clean, uses a charcoal filter to stop smells, and is the best-selling indoor compost bin on Amazon with nearly 20,000 ratings. The OXO Easy-Clean Compost Bin is larger and has a smooth interior and a stay-open lid. The Full Circle Fresh Air uses airflow to slow odors, the Bamboozle is made from plant-based materials, and the Full Circle Scrap Happy lets you store scraps in the freezer.
+**The short version:** the [Epica 1.3 Gallon Stainless Steel Compost Bin](https://www.amazon.com/Epica-Stainless-Compost-Gallon-Charcoal/dp/B00AMNCYNQ/?tag=kitchenpot-20) is the best countertop compost bin for most kitchens. It's rust-resistant, easy to clean and uses a charcoal filter to stop smells. The OXO Easy-Clean Compost Bin is larger and has a smooth interior and a stay-open lid. The Full Circle Fresh Air uses airflow to slow odors, the Bamboozle is made from plant-based materials, and the Full Circle Scrap Happy lets you store scraps in the freezer.
 
 ## Our Picks at a Glance
 
@@ -58,9 +58,8 @@ Food scraps make up a big share of household trash. A good countertop bin makes 
 - **Size:** About 7.2 x 7.2 x 11 inches
 - **Material:** One-piece 304 stainless steel
 - **Odor control:** Replaceable activated charcoal filter in the lid
-- **Rating:** 4.7 stars from nearly 20,000 ratings
 
-The Epica is the best-selling countertop compost bin on Amazon, with thousands bought every month. It's molded from a single piece of stainless steel, so there are no welded seams to rust or leak. The tight lid holds a charcoal filter that lets a little air in while trapping smells.
+The Epica is the countertop compost bin we'd buy first. It's molded from a single piece of stainless steel, so there are no welded seams to rust or leak. The tight lid holds a charcoal filter that lets a little air in while trapping smells.
 
 At 1.3 gallons, it holds two to four days of scraps for most households without taking much counter space. The slim, round shape sits neatly next to the sink or stove, and the handle makes it easy to carry to an outdoor bin or a collection point.
 
@@ -71,7 +70,6 @@ Cleaning is simple: rinse it out, wash it with soapy water, and let it dry. Repl
 - Rust-resistant one-piece steel
 - Effective charcoal filter
 - Compact, attractive design
-- Best-selling and highly rated
 
 **What could be better:**
 
@@ -86,7 +84,6 @@ Cleaning is simple: rinse it out, wash it with soapy water, and let it dry. Repl
 - **Size:** About 8.3 x 10.2 x 12 inches
 - **Material:** Plastic
 - **Lid:** One-hand flip lid that stays open
-- **Rating:** 4.6 stars from over 15,000 ratings
 
 The OXO bin is designed around the messiest part of composting: cleaning. The interior is smooth with no ridges or corners for scraps to stick in, and it's dishwasher-safe. The lid flips open with one hand and stays open, so you can sweep peels straight in from the cutting board.
 
@@ -141,7 +138,6 @@ The vents are fine, but if fruit flies are already a problem in your kitchen, ke
 - **Size:** About 7.25 x 7.25 x 9 inches
 - **Material:** Plant-based fiber
 - **Odor control:** Two replaceable hemp-based filters
-- **Rating:** 4.3 stars from over 1,500 ratings
 
 The Bamboozle is a good match for eco-minded kitchens. It's made from plant-based fiber instead of plastic or metal, comes in soft earthy colors, and uses hemp-based filters in the lid to control smells.
 
@@ -169,7 +165,6 @@ It's smaller than the Epica, so it needs emptying more often in busy kitchens.
 - **Size:** About 8.3 x 5.2 x 5.5 inches
 - **Material:** Silicone with a wire rim
 - **Use:** Hangs on a drawer, stores in the freezer
-- **Rating:** 4.6 stars from over 1,300 ratings
 
 The Scrap Happy solves the two biggest compost problems, smell and fruit flies, by moving scraps into the freezer. Its wire rim hooks over an open drawer below the counter, so you can sweep peels straight in while you prep. When you're done, pop it in the freezer until collection day.
 

@@ -114,7 +114,7 @@ Hydroponic means the roots hang in water instead of soil. A small pump moves tha
 
 The footprint is the real win. Six pods fit on a narrow base not much bigger than a [two-slice toaster](/blog/best-2-slice-toaster/). That leaves room for a cutting board beside it.
 
-You add liquid plant food every two weeks or so. Owners often mention that the pump makes a light hum. It is easy to ignore in a kitchen, but you will notice it in a quiet one-room apartment at night.
+You add liquid plant food every two weeks or so. The pump makes a light hum. It is easy to ignore in a kitchen, but you will notice it in a quiet one-room apartment at night.
 
 **What we like:**
 
@@ -207,7 +207,7 @@ Twelve pods is a lot of herbs for one counter spot. The iDOO packs them around a
 
 The big 6.5-liter tank is the other reason to pick it. Twelve thirsty plants drink a lot, and a larger tank means fewer top-ups.
 
-The small fan sets it apart. Moving air helps stems grow sturdier and keeps leaves dry, which cuts the risk of mold. The cost is a little more noise. Owners often mention a soft whir from the fan and pump together.
+The small fan sets it apart. Moving air helps stems grow sturdier and keeps leaves dry, which cuts the risk of mold. The cost is a little more noise. The fan and pump together make a soft whir.
 
 **What we like:**
 

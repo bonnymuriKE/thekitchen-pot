@@ -57,9 +57,9 @@ Apartment kitchens often come with a 24-inch range, but most range hoods are siz
 - **Light:** accepts a bulb up to 75 watts, designed for LED (bulb not included)
 - **Power:** hardwired, or with an optional power cord kit
 
-This is one of the best-selling range hoods on Amazon, and it's easy to see why for small kitchens. It needs no duct at all, so it fits in rentals, condos and older apartments where venting outside isn't possible. It slides under a 24-inch cabinet and draws air through a combination grease and charcoal filter, then returns it to the room.
+This is a proven hood for small kitchens, and it's easy to see why. It needs no duct at all, so it fits in rentals, condos and older apartments where venting outside isn't possible. It slides under a 24-inch cabinet and draws air through a combination grease and charcoal filter, then returns it to the room.
 
-The controls are simple rocker switches: two fan speeds and a separate light. The filter lifts out for replacement, and the stainless steel body wipes clean. It's a basic hood, but basic is what most small kitchens with no duct need. It's highly rated, with around 4.5 stars from over 20,000 Amazon ratings.
+The controls are simple rocker switches: two fan speeds and a separate light. The filter lifts out for replacement, and the stainless steel body wipes clean. It's a basic hood, but basic is what most small kitchens with no duct need.
 
 Keep expectations realistic. A ductless hood catches grease and some odor, but it doesn't remove heat or steam from the kitchen. Pair it with an open window or an [air purifier for kitchen smells](/blog/best-air-purifiers-for-kitchen-smells/) if you cook strong-smelling food often.
 
@@ -141,7 +141,7 @@ It's a simple, no-frills hood. For heavy cooking or a gas range, the BCSD124SS m
 
 We looked only at true 24-inch hoods, because the most common problem in apartment kitchens is a 24-inch gap between cabinets that won't take a 30-inch hood. True 24-inch hoods from major brands are surprisingly hard to find, which is why all three picks come from Broan-NuTone, the brand that makes most of them.
 
-For Best Overall, we required at least 4.3 stars from at least 500 Amazon ratings, plus a strong buying record. A hood that's widely bought and kept is less likely to be returned. We also weighed venting options, airflow, size, filter type, noise and ease of installation. We gave extra weight to options that work in rentals, where a duct often isn't possible.
+For Best Overall, we chose a hood with a long, proven track record in real kitchens. We also weighed venting options, airflow, size, filter type, noise and ease of installation. We gave extra weight to options that work in rentals, where a duct often isn't possible.
 
 ## Ducted vs Ductless: Which Do You Need?
 

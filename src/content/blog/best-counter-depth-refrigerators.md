@@ -252,7 +252,7 @@ If you love the fully integrated look, one budget trick is to build a simple cab
 
 We looked for full-size refrigerators with a true counter-depth cabinet (about 24 to 25 inches deep) that are sold on Amazon. We covered the four widths small kitchens most often have: 24, 30, 33 and 36 inches. We compared capacity, door style, energy use, noise and features that help in tight spaces, such as flat doors, reversible hinges and internal dispensers.
 
-Our usual rule is that a Best Overall pick needs at least 4.3 stars from at least 500 Amazon ratings. Large appliances are a special case: most full-size fridges are sold through appliance stores, so few build up hundreds of Amazon ratings. For this category, we also weighed owner reviews at major appliance retailers, reliability, brand service networks and return patterns. We left out models with thin or poor reviews and any flagged as frequently returned.
+Large appliances are a special case, because most full-size fridges are sold through appliance stores. For this category, we weighed reliability, brand service networks and long-term performance. We left out models with known reliability problems.
 
 ## Which Counter-Depth Refrigerator Should You Buy?
 

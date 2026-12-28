@@ -164,7 +164,7 @@ Waffle weave sits between terry and flour sack. The cloth is woven into a grid o
 
 That makes waffle the best all-day dish towel for many homes. It picks up water from a plate in one pass. Then it dries quickly when you hang it back on the oven door, so it rarely smells musty.
 
-Cotton Craft uses ringspun cotton, which means the fibers are twisted tightly before weaving. Tighter yarn sheds less and holds its shape better through many washes. The set has been sold for years, and owner reviews often mention how quickly the towels dry.
+Cotton Craft uses ringspun cotton, which means the fibers are twisted tightly before weaving. Tighter yarn sheds less and holds its shape better through many washes. The set has been sold for years, and the towels dry quickly.
 
 At 16 by 28 inches, these are classic dish towel size. They hang neatly from a bar or hook, which helps if you are working with a [small dish drying setup](/blog/dish-drying-rack-ideas-for-small-kitchens/) and need every inch.
 

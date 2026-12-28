@@ -154,7 +154,7 @@ D5 is the line to buy if steadiness matters more to you than speed. All-Clad lis
 
 The brushed exterior is the practical choice of the two D5 finishes. Matte metal hides fingerprints, water marks and the fine scratches that come from stacking pans, so it looks newer for longer. The polished version performs the same and simply shows more.
 
-Handles are the other real difference. D5 handles are wider, longer and slightly cupped, and owner feedback splits on them. Larger hands tend to prefer them, and smaller hands often find the D3 handle easier to grip near the pan. You can read what buyers say on the [D3 set's Amazon reviews page](https://www.amazon.com/All-Clad-D3-Stainless-10-Piece-Set/product-reviews/B005H8KD3E/?tag=kitchenpot-20) and compare.
+Handles are the other real difference. D5 handles are wider, longer and slightly cupped, and owner feedback splits on them. Larger hands tend to prefer them, and smaller hands often find the D3 handle easier to grip near the pan.
 
 **What we like:**
 

@@ -134,7 +134,7 @@ Most recipes assume large eggs. A large egg is about 30 g white and 20 g yolk. I
 
 ## How to Measure by Weight
 
-Weighing is faster and more accurate once you try it. A good scale is the one tool that will improve your baking most. The [Etekcity Food Kitchen Scale](https://www.amazon.com/Etekcity-Multifunction-Stainless-Batteries-Included/dp/B0113UZJE2/?tag=kitchenpot-20) is the best-selling kitchen scale on Amazon, with tens of thousands bought every month. It measures in 1-gram steps up to 11 pounds, switches between grams and ounces, and has a tare button so you can weigh everything into one bowl. The stainless steel top wipes clean.
+Weighing is faster and more accurate once you try it. A good scale is the one tool that will improve your baking most. The [Etekcity Food Kitchen Scale](https://www.amazon.com/Etekcity-Multifunction-Stainless-Batteries-Included/dp/B0113UZJE2/?tag=kitchenpot-20) is the scale we'd start with. It measures in 1-gram steps up to 11 pounds, switches between grams and ounces, and has a tare button so you can weigh everything into one bowl. The stainless steel top wipes clean.
 
 1. **Place your bowl** on the scale and press tare to reset to zero.
 2. **Add the first ingredient** until you reach the weight.

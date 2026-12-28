@@ -111,7 +111,7 @@ The MTH-80 sits between the two big knife traditions. It has a thin Japanese bla
 
 The blade is only 2.5 mm thick, so it slips through a firm sweet potato instead of wedging and cracking it. The small dimples break the suction that makes potato and apple slices cling.
 
-At 6.5 ounces it is light without feeling flimsy. Owners often mention that it stays sharp for a long time between sharpenings.
+At 6.5 ounces it is light without feeling flimsy. It stays sharp for a long time between sharpenings.
 
 **What we like:**
 
@@ -239,7 +239,7 @@ The G-2 is one piece of stainless steel from tip to handle. There are no rivets 
 
 The hollow handle is partly filled with sand. That moves the balance toward the middle, so the knife feels light and quick in the hand.
 
-The all-metal handle is the main point of debate. Owners often mention that it can feel slippery when wet or oily. It also feels slim, which suits small and medium hands better than large ones.
+The all-metal handle is the main point of debate. It can feel slippery when wet or oily. It also feels slim, which suits small and medium hands better than large ones.
 
 **What we like:**
 

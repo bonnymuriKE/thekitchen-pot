@@ -163,14 +163,13 @@ It also makes a good last-minute gift. Grill Masters Club offers other one-time 
 
 If you want a one-time set of rubs at a lower price, the Rufus Teague Big Box O' Rub is a great alternative. It packs five full-size rubs from a well-known Kansas City BBQ brand, each made for a different protein, in a box that's ready to gift.
 
-The flavors cover nearly everything you'd cook on the grill, from brisket and ribs to chicken, steak and fish. It's an Amazon's Choice pick with a 4.8-star rating, and Rufus Teague products also show up in Grill Masters Club boxes.
+The flavors cover nearly everything you'd cook on the grill, from brisket and ribs to chicken, steak and fish. Rufus Teague products also show up in Grill Masters Club boxes.
 
 **What we like:**
 
 - Five full-size rubs
 - One for every type of meat
 - Gift-ready packaging
-- Excellent ratings
 
 **What could be better:**
 

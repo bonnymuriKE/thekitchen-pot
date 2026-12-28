@@ -8,7 +8,7 @@ author: Boniface Muriuki
 image: ""
 coverAsin: B00HEZ888K
 coverAlt: "OXO Good Grips garlic press with soft black handles"
-excerpt: "A good garlic press minces cloves in seconds, presses unpeeled garlic and cleans up without a fight. These five picks cover a best-selling all-rounder, a premium stainless steel press, a budget set with a peeler, a rocker that skips the hinge, and a no-peel press with two mince sizes."
+excerpt: "A good garlic press minces cloves in seconds, presses unpeeled garlic and cleans up without a fight. These five picks cover a classic all-rounder, a premium stainless steel press, a budget set with a peeler, a rocker that skips the hinge, and a no-peel press with two mince sizes."
 description: "The best garlic presses that are easy to squeeze and clean: OXO Good Grips, Kuhn Rikon Epicurean, Zulay Kitchen, the Joseph Joseph Rocker and Gourmet Easy."
 seo: "The best garlic presses: OXO Good Grips, Kuhn Rikon Epicurean, Zulay Kitchen, Joseph Joseph Garlic Rocker and Gourmet Easy, with tips on choosing and cleaning."
 category: Kitchenware
@@ -35,7 +35,7 @@ source: decap
 
 Mincing garlic by hand is sticky, slow and leaves your fingers smelling for hours. A good garlic press does the job in seconds and gives a fine, even mince that blends right into sauces, dressings and marinades.
 
-**The short version:** the OXO Good Grips Garlic Press is the best garlic press for most kitchens. It's easy to squeeze, handles unpeeled cloves and has a built-in cleaner. Choose the Kuhn Rikon Epicurean for a premium stainless steel press, or the Zulay Kitchen set on a budget. The Joseph Joseph Garlic Rocker has no hinge to clean, and the Gourmet Easy gives you two mince sizes.
+**The short version:** the [OXO Good Grips Garlic Press](https://www.amazon.com/OXO-Grips-Heavy-Garlic-Press/dp/B00HEZ888K/?tag=kitchenpot-20) is the best garlic press for most kitchens. It's easy to squeeze, handles unpeeled cloves and has a built-in cleaner. Choose the Kuhn Rikon Epicurean for a premium stainless steel press, or the Zulay Kitchen set on a budget. The Joseph Joseph Garlic Rocker has no hinge to clean, and the Gourmet Easy gives you two mince sizes.
 
 ## Our Picks at a Glance
 
@@ -64,7 +64,7 @@ The OXO Good Grips Garlic Press is the one most kitchens should buy. Its large c
 
 The soft, non-slip handles absorb pressure, so it's comfortable even if you press a lot of garlic. You don't need to peel the cloves first. The skins stay in the chamber, and a built-in cleaner flips down to push them out along with any garlic stuck in the holes.
 
-It's made from sturdy die-cast zinc and goes in the dishwasher. It's also one of the most popular garlic presses on Amazon, with a 4.6-star rating from more than 36,000 buyers, thousands of sales a month and Amazon's Overall Pick badge.
+It's made from sturdy die-cast zinc and goes in the dishwasher.
 
 **What we like:**
 
@@ -91,7 +91,7 @@ If you press garlic every day, the Kuhn Rikon Epicurean is built to last a lifet
 
 The sieve swings out for cleaning, which makes rinsing out leftover garlic simple. Its beveled holes produce a fine, even mince, and it's strong enough to press small pieces of peeled ginger too.
 
-It costs more than most presses, but it has a 4.6-star rating from more than 4,000 buyers and is a long-time favorite of serious home cooks.
+It costs more than most presses, but it's a long-time favorite of serious home cooks.
 
 **What we like:**
 
@@ -114,7 +114,7 @@ It costs more than most presses, but it has a 4.6-star rating from more than 4,0
 - **Warranty:** Lifetime
 - **Dishwasher safe:** Yes
 
-The Zulay Kitchen press is the best value if you want a solid press without spending much. It's the number one best-seller in garlic presses on Amazon, with thousands of units sold every month.
+The Zulay Kitchen press is the best value if you want a solid press without spending much. It's the press most home cooks end up with.
 
 It has a sturdy stainless steel body with soft handles and a large chamber. The set also includes a silicone tube peeler, which removes skins by rolling the clove, and a small brush for cleaning the holes. A lifetime warranty adds peace of mind.
 
@@ -123,7 +123,6 @@ It has a sturdy stainless steel body with soft handles and a large chamber. The 
 - Very affordable
 - Peeler and brush included
 - Lifetime warranty
-- Top-selling garlic press
 
 **What could be better:**
 
@@ -143,7 +142,7 @@ The Joseph Joseph Garlic Rocker takes a completely different approach. Instead o
 
 With no hinges or small parts, it's very easy to clean. It's also flat and slim, so it fits in a crowded utensil drawer. Many people with weak hands find the rocking motion easier than squeezing a press. As a bonus, rubbing your fingers on stainless steel under running water helps remove garlic smell.
 
-It's Amazon's Overall Pick among garlic rockers and comes from a well-known kitchen brand.
+It comes from a well-known kitchen brand.
 
 **What we like:**
 
@@ -331,7 +330,7 @@ Replace a press if:
 
 ## The Bottom Line
 
-The OXO Good Grips Garlic Press is the best garlic press for most kitchens. It's easy to squeeze, handles unpeeled cloves, has a built-in cleaner and is a proven best-seller. Choose the Kuhn Rikon Epicurean for an all-stainless press that lasts a lifetime, or the Zulay Kitchen set for great value with a peeler. The Joseph Joseph Garlic Rocker is the easiest to clean and store, and the Gourmet Easy gives you fine and coarse mince in one tool.
+The OXO Good Grips Garlic Press is the best garlic press for most kitchens. It's easy to squeeze, handles unpeeled cloves and has a built-in cleaner. Choose the Kuhn Rikon Epicurean for an all-stainless press that lasts a lifetime, or the Zulay Kitchen set for great value with a peeler. The Joseph Joseph Garlic Rocker is the easiest to clean and store, and the Gourmet Easy gives you fine and coarse mince in one tool.
 
 ## Related Guides
 

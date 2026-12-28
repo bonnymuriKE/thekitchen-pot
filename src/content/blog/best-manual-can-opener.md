@@ -39,7 +39,7 @@ A good manual opener grabs the rim on the first try and turns smoothly all the w
 
 Manual openers also take up almost no space, work during power cuts and cost far less than electric models.
 
-**The short version:** the OXO Good Grips Soft-Handled Can Opener is the best manual can opener for most people. It's comfortable, reliable and has been a best seller for years. The OXO Good Grips Smooth Edge is the best safety opener, and the EZ-DUZ-IT Deluxe is the most durable. The Kuhn Rikon Auto Safety LidLifter is the best for touch-free lid removal, and the Zyliss Lock N' Lift is the best magnetic opener.
+**The short version:** the [OXO Good Grips Soft-Handled Can Opener](https://www.amazon.com/OXO-Good-Grips-Can-Opener/dp/B00004OCJW/?tag=kitchenpot-20) is the best manual can opener for most people. It's comfortable, reliable and has been a favorite for years. The OXO Good Grips Smooth Edge is the best safety opener, and the EZ-DUZ-IT Deluxe is the most durable. The Kuhn Rikon Auto Safety LidLifter is the best for touch-free lid removal, and the Zyliss Lock N' Lift is the best magnetic opener.
 
 ## Our Picks at a Glance
 
@@ -68,7 +68,7 @@ The OXO Soft-Handled Can Opener is the classic for good reason. Its big, cushion
 
 The stainless steel cutting wheel bites into cans quickly and tracks smoothly around the rim, whether you're opening a small can of tomato paste or a large can of crushed tomatoes. It works equally well for left- and right-handed users, and there's a bottle opener built into the handle.
 
-It's one of the best-selling can openers on Amazon, with a 4.6-star rating from more than 40,000 buyers and thousands sold every month. Amazon marks it as an Overall Pick, meaning it's purchased often and returned infrequently.
+It's a proven opener that has stayed a kitchen staple for years.
 
 **What we like:**
 
@@ -95,7 +95,7 @@ The Smooth Edge opener cuts through the seam on the side of the can instead of t
 
 The cutting wheel never touches the food inside, which keeps it cleaner, and a small set of built-in pliers lets you lift the lid off without touching it. The side-wind knob is large and turns easily.
 
-Side-cut openers take a few tries to get used to, because you hold the opener on top of the can rather than on the edge. Once you've got the knack, it's quick and clean. It's one of the most popular safety openers on Amazon, with thousands sold every month.
+Side-cut openers take a few tries to get used to, because you hold the opener on top of the can rather than on the edge. Once you've got the knack, it's quick and clean. It's a smart pick if you want smooth, safe edges.
 
 **What we like:**
 
@@ -122,7 +122,7 @@ The EZ-DUZ-IT is a throwback to the can openers your grandparents used, and that
 
 The thick rubber grips are comfortable, and the gears bite reliably, even on dented or oddly shaped cans that lighter openers struggle with. It's made in the USA and is a favorite with people who are tired of replacing cheap openers every year.
 
-It holds a 4.6-star rating from more than 12,000 buyers, and Amazon notes that customers usually keep it. If you want one can opener that lasts, this is it.
+If you want one can opener that lasts, this is it.
 
 **What we like:**
 
@@ -149,7 +149,7 @@ The Kuhn Rikon LidLifter locks onto the can automatically, so you don't need to 
 
 Like the OXO Smooth Edge, it cuts from the side and leaves smooth rims. When you're done, press the lid gripper to grab the lid and drop it straight into the trash or recycling, so your fingers never touch it. A built-in ring-pull tool also lifts pull-tab lids without breaking a nail.
 
-It works for both left- and right-handed users, which makes it a good option for lefties. It holds a 4.5-star rating from more than 16,000 buyers. For more tools made for left-handed cooks, see the [best left-handed kitchen tools](/blog/best-left-handed-kitchen-tools/).
+It works for both left- and right-handed users, which makes it a good option for lefties. For more tools made for left-handed cooks, see the [best left-handed kitchen tools](/blog/best-left-handed-kitchen-tools/).
 
 **What we like:**
 
@@ -174,7 +174,7 @@ It works for both left- and right-handed users, which makes it a good option for
 
 The Zyliss Lock N' Lift has a clever locking mechanism. Once you squeeze the handles to set the blade, they lock in place, so you can relax your grip while you turn. A built-in magnet then lifts the lid out of the can, keeping your fingers away from the sharp edge.
 
-The stainless steel wheel cuts cleanly, and the soft-touch handle is comfortable. It comes with a five-year warranty and has been a popular choice for years, with more than 30,000 ratings.
+The stainless steel wheel cuts cleanly, and the soft-touch handle is comfortable. It comes with a five-year warranty and has been a popular choice for years.
 
 It's a top-cut opener, so the lid edge is still sharp, but the magnet means you don't have to fish it out of the food.
 

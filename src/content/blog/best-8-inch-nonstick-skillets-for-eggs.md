@@ -34,7 +34,7 @@ source: decap
 
 Eggs are the reason most people own a nonstick pan. An 8-inch skillet is the perfect size for two eggs, a single omelet or a quick grilled cheese, and it heats fast on a small burner.
 
-**The short version:** the [OXO Good Grips Pro 8-Inch Nonstick Frying Pan](https://www.amazon.com/OXO-Good-Grips-Nonstick-Frying/dp/B00PCI71NE/?tag=kitchenpot-20) is the best 8-inch egg pan for most kitchens. It has a hard-anodized body, a three-layer nonstick coating, and is rated 4.3 stars or higher by more than 13,000 buyers. For a pan built to last longer, choose the Zwilling Madura Plus.
+**The short version:** the [OXO Good Grips Pro 8-Inch Nonstick Frying Pan](https://www.amazon.com/OXO-Good-Grips-Nonstick-Frying/dp/B00PCI71NE/?tag=kitchenpot-20) is the best 8-inch egg pan for most kitchens. It has a hard-anodized body and a three-layer nonstick coating. For a pan built to last longer, choose the Zwilling Madura Plus.
 
 ## Our Picks at a Glance
 
@@ -55,7 +55,6 @@ Eggs are the reason most people own a nonstick pan. An 8-inch skillet is the per
 - **Coating:** three-layer, German-engineered nonstick
 - **Oven safe:** up to 430°F
 - **Dishwasher safe:** yes
-- **Rating:** 4.3 stars or higher from more than 13,000 ratings
 
 The OXO Good Grips Pro does everything an egg pan should. The hard-anodized body heats evenly and quickly, so eggs set gently instead of browning in one spot. The three-layer coating releases fried eggs and omelets with almost no fat, and it holds up well for a pan at this price.
 
@@ -278,7 +277,7 @@ Inexpensive nonstick pans cook eggs well when new, but thinner bodies warp soone
 
 ## How We Chose
 
-We compared 8-inch nonstick skillets on egg release, heating evenness, build quality, coating durability, oven safety, induction compatibility and ease of cleaning. We weighed the number of ratings alongside the star score, and preferred pans that are regularly bought, well reviewed and not frequently returned. For our best overall pick, we required at least 4.3 stars from at least 500 ratings.
+We compared 8-inch nonstick skillets on egg release, heating evenness, build quality, coating durability, oven safety, induction compatibility and ease of cleaning. We preferred pans with a long, proven track record that people keep rather than send back.
 
 ## Which 8-Inch Nonstick Skillet Should You Buy?
 

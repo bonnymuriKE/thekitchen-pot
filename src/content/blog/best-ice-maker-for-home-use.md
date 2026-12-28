@@ -124,7 +124,7 @@ If you mostly drink iced coffee, sparkling water or cocktails at home, nugget is
 
 ## How We Picked
 
-We compared published manufacturer specs, the manuals rather than the marketing, and the complaint patterns that repeat across verified owner reviews. Machines with no published production figure were left out. So were built-in undercounter units, because this guide is about appliances you can put on a counter and unplug.
+We compared published manufacturer specs, the manuals rather than the marketing, and the weak points that repeat across each type of machine. Machines with no published production figure were left out. So were built-in undercounter units, because this guide is about appliances you can put on a counter and unplug.
 
 ## The Nugget Machines
 
@@ -212,7 +212,7 @@ The compromises are honest ones. The basket is small at 0.7 litres, so you empty
 
 What you keep is the important part. First ice arrives in six to ten minutes, the one-touch self-clean cycle works, and the pellets chew properly. At about 20 pounds the machine is also light enough to lift into a cupboard between parties.
 
-Owner reviews on budget nugget machines repeatedly flag the same thing: they last longer when you use filtered water. The scale that builds up from hard water is what kills the ice-making drum.
+Budget nugget machines last noticeably longer when you use filtered water. The scale that builds up from hard water is what kills the ice-making drum.
 
 **What we like:**
 
@@ -433,7 +433,7 @@ And if counter space is the blocker rather than the budget, look up. Our [vertic
 - **You want the best specs per dollar:** [Silonn bullet ice maker](https://www.amazon.com/Silonn-Countertop-Bullet-Ice-Maker/dp/B0BXXKFJK2/?tag=kitchenpot-20).
 - **You want to take it outside:** [Igloo ICEB26HNSS](https://www.amazon.com/Igloo-ICEB26HNSS-Self-Cleaning-Ice-Maker/dp/B07XS8DVPT/?tag=kitchenpot-20).
 
-Still deciding between the two types? The [owner reviews for the Frigidaire](https://www.amazon.com/Frigidaire-EFIC117-SS-26-lb-Ice-Maker/product-reviews/B07JBJWP2W/?tag=kitchenpot-20) show how many buyers came to it after a nugget machine turned out to be more upkeep than they wanted.
+Still deciding between the two types? Bullet ice makers like the Frigidaire are the low-upkeep choice, while nugget machines need more regular cleaning.
 
 One last piece of advice. Buy the machine, then buy a box of freezer bags. The bags are what turn three pounds of storage into as much ice as you will ever need.
 

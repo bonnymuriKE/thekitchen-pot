@@ -37,7 +37,7 @@ The rub is where barbecue flavor starts. Before smoke, sauce or a single minute 
 
 You can make your own, but competition-tested blends take the guesswork out and give consistent results every time.
 
-**The short version:** Meat Church Holy Gospel is the best BBQ rub for most people. It's a savory, slightly sweet blend that works on brisket, ribs, chicken and steak. Hardcore Carnivore Black is the best rub for beef, with activated charcoal for a dramatic dark crust. Killer Hogs The BBQ Rub is the best sweet rub for ribs and pork. Bad Byron's Butt Rub is the best value, and a Grill Masters Club box is a great way to try new rubs or give a gift.
+**The short version:** Meat Church Holy Gospel is the best BBQ rub for most people. It's a savory, slightly sweet blend that works on brisket, ribs, chicken and steak. Hardcore Carnivore Black is the best rub for beef, with activated charcoal for a dramatic dark crust. [Killer Hogs The BBQ Rub](https://www.amazon.com/Killer-Hogs-Barbecue-Rub-Championship/dp/B088NDJNM5/?tag=kitchenpot-20) is the best sweet rub for ribs and pork. Bad Byron's Butt Rub is the best value, and a Grill Masters Club box is a great way to try new rubs or give a gift.
 
 ## Our Picks at a Glance
 
@@ -68,7 +68,6 @@ Meat Church is one of the best-known names in backyard barbecue, and Holy Gospel
 
 It works on almost anything. On brisket, it builds a dark, peppery bark. On ribs and chicken, it adds savory depth without the heavy sugar of a sweet rub. It's also great on burgers and roasted vegetables. If you only buy one rub, this is the one to start with.
 
-It has a 4.8-star average from more than 2,000 ratings and sells over a thousand bottles a month.
 
 **What we like:**
 
@@ -95,14 +94,13 @@ Hardcore Carnivore Black is built for beef. Its coarse blend of sea salt, black 
 
 The flavor is savory and lets the beef shine rather than covering it up. It's excellent on reverse-seared ribeyes and smash burgers.
 
-It's the number one best seller among barbecue seasonings on Amazon, with thousands of bottles sold every month.
+It's a proven barbecue seasoning and a pantry staple for many pitmasters.
 
 **What we like:**
 
 - Dramatic dark crust on beef
 - Classic salt, pepper and garlic flavor
 - Large 13 oz shaker
-- Best-selling BBQ seasoning on Amazon
 
 **What could be better:**
 
@@ -122,7 +120,7 @@ Killer Hogs was created by an award-winning competition barbecue team, and The B
 
 It's best for low-and-slow cooking, where the sugar has time to caramelize without burning. Use it on pork ribs, pulled pork and chicken thighs, and pair it with your favorite sauce. The two-pack means you won't run out halfway through a big cook.
 
-Killer Hogs has been one of the most popular competition rubs on Amazon for years, selling hundreds of packs a month.
+Killer Hogs has been a competition favorite for years.
 
 **What we like:**
 
@@ -149,7 +147,6 @@ Bad Byron's Butt Rub has been a backyard favorite for decades. Despite the cheek
 
 The 26 oz shaker lasts a long time, which makes it one of the best values in barbecue seasoning. It's also great beyond the grill, on roasted potatoes, eggs, popcorn and anything that needs a savory kick.
 
-It has a 4.7-star average from about 5,000 ratings and sells hundreds of bottles every month.
 
 **What we like:**
 
@@ -174,7 +171,7 @@ It has a 4.7-star average from about 5,000 ratings and sells hundreds of bottles
 
 Red is the poultry and pork partner to Hardcore Carnivore Black. Paprika gives chicken a beautiful red color, while a balance of sugar, garlic and mild heat builds flavor without overwhelming the meat. It's excellent on chicken thighs and wings, especially on the smoker or in the air fryer.
 
-Many people keep both: Black for beef and Red for everything else. It holds a 4.7-star average from more than a thousand ratings.
+Many people keep both: Black for beef and Red for everything else.
 
 **What we like:**
 

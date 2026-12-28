@@ -50,7 +50,7 @@ faq:
   - question: Why do people complain about All-Clad handles?
     answer: The classic D3 handle has a squared, concave profile with a defined edge
       along it. Over a long stir or a heavy lift, that edge presses into the
-      palm. It is the single most common complaint in owner reviews. All-Clad's
+      palm. It is the most common complaint about this set. All-Clad's
       D3 Everyday line answers it with a rounder comfort-grip handle and flared
       pouring rims, so try holding both shapes before you commit.
   - question: Where is All-Clad D3 made?
@@ -124,13 +124,13 @@ The pieces worth starting with are the [12-inch fry pan with lid](https://www.am
 
 This is the one honest flaw, and it is worth taking seriously before you spend four figures.
 
-The classic D3 handle is a stainless steel stay-cool design with a squared, concave profile. It is beautiful and it never loosens. It also has a defined edge running along its length, and that edge presses into your palm when you lift a loaded pan or stir for a long time. Complaints about it are the most consistent pattern in All-Clad owner reviews, and they have been for years.
+The classic D3 handle is a stainless steel stay-cool design with a squared, concave profile. It is beautiful and it never loosens. It also has a defined edge running along its length, and that edge presses into your palm when you lift a loaded pan or stir for a long time. It's the one consistent criticism of All-Clad cookware, and it has been for years.
 
 Plenty of cooks never notice. Smaller hands, shorter cooking sessions and a habit of using two hands all reduce the problem. But if you have ever put down a pan because your hand hurt, this handle will annoy you.
 
 All-Clad clearly knows. The D3 Everyday line uses the same three-ply body with a rounder comfort-grip handle and a flared pouring rim. It fixes both classic complaints at once, because the standard D3 has no pouring lip and drips down the side when you pour stock.
 
-Two practical suggestions. Hold one in a store before buying a full set. If you cannot, start with a single fry pan and find out how your hand feels after a month. You can read the [owner reviews for the 10-piece set](https://www.amazon.com/All-Clad-Tri-Ply-Cookware-Dishwasher-Stainless/product-reviews/B005H8KD3E/?tag=kitchenpot-20) and see how often the handle comes up.
+Two practical suggestions. Hold one in a store before buying a full set. If you cannot, start with a single fry pan and find out how your hand feels after a month.
 
 ## How It Cooks
 

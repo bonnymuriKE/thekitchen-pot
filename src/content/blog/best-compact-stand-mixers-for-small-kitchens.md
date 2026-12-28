@@ -19,7 +19,7 @@ tags:
   - lightweight stand mixer
 faq:
   - question: "What is the best small stand mixer?"
-    answer: "For most small kitchens, the Kitchen in the Box 3.2-quart stand mixer is the best balance of size, weight, price and owner ratings. If you want the lightest possible mixer, the Dash 3-quart weighs under 5 pounds."
+    answer: "For most small kitchens, the Kitchen in the Box 3.2-quart stand mixer is the best balance of size, weight, price and reliability. If you want the lightest possible mixer, the Dash 3-quart weighs under 5 pounds."
   - question: "Can a compact stand mixer knead bread dough?"
     answer: "Yes, in small batches. Most compact mixers handle dough for one loaf or a small batch of pizza dough. Run them on a low speed, keep kneading sessions short, and let the motor rest between batches. For regular large bread batches, a full-size mixer is better."
   - question: "How big is a compact stand mixer?"
@@ -38,7 +38,7 @@ They're also too heavy to lift in and out of a cupboard.
 
 Compact stand mixers fix that. They're lighter, shorter, cheaper, and still take the hard work out of whipping, creaming and small-batch kneading.
 
-**The short version:** the [Kitchen in the Box 3.2-Quart Stand Mixer](https://www.amazon.com/Kitchen-box-Electric-Portable-Lightweight/dp/B09BVFM1KY/?tag=kitchenpot-20) is the best compact stand mixer for most small kitchens. It weighs about 7 pounds, has a tilt head, three attachments and a splash lid, and holds a 4.3-star rating from more than 5,000 buyers. It also sells in big numbers every month.
+**The short version:** the [Kitchen in the Box 3.2-Quart Stand Mixer](https://www.amazon.com/Kitchen-box-Electric-Portable-Lightweight/dp/B09BVFM1KY/?tag=kitchenpot-20) is the best compact stand mixer for most small kitchens. It weighs about 7 pounds and has a tilt head, three attachments and a splash lid.
 
 ## Our Picks at a Glance
 
@@ -59,7 +59,6 @@ Compact stand mixers fix that. They're lighter, shorter, cheaper, and still take
 - **Speeds:** 6
 - **Attachments:** Flat beater, dough hook, whisk, plus a clear splash lid
 - **Size:** About 12.9 x 7 x 10.2 inches, about 7 pounds
-- **Rating:** 4.3 stars from more than 5,000 ratings
 
 This is the mixer most people with small kitchens end up choosing. It works like a scaled-down tilt-head mixer: lift the head, lock in the bowl and an attachment, and lower it again.
 
@@ -75,7 +74,6 @@ It's designed for one or two people. The brand itself says not to buy it if you 
 - Tilt head with three attachments
 - Splash lid included
 - Suction feet keep it steady
-- Strong ratings from thousands of buyers
 
 **What could be better:**
 
@@ -91,7 +89,6 @@ It's designed for one or two people. The brand itself says not to buy it if you 
 - **Speeds:** 6
 - **Attachments:** 2 beaters and 2 dough hooks
 - **Size:** About 10.4 inches tall, under 5 pounds
-- **Rating:** 4.2 stars from more than 22,000 ratings
 
 The Dash is the lightest stand mixer here, at under 5 pounds. If you struggle to lift heavy appliances, or you'll store it on a high shelf, that matters.
 
@@ -106,7 +103,6 @@ It comes in lots of colors and stands about 10.4 inches tall, so it fits under c
 - Under 5 pounds
 - Very short and compact
 - Low price
-- Huge number of owner ratings
 
 **What could be better:**
 
@@ -296,7 +292,7 @@ A few safety habits matter more in a cramped kitchen:
 
 ## How We Chose
 
-We compared compact stand mixers on bowl size, height, weight, motor power, mixing action, attachments, and verified owner ratings. We favored mixers that are regularly bought and well reviewed, and passed on models that are currently unavailable or flagged for frequent returns. We left out mixers already featured in our full-size stand mixer guide so each guide covers its own ground. For the best overall pick, we required at least 4.3 stars from at least 500 ratings.
+We compared compact stand mixers on bowl size, height, weight, motor power, mixing action, attachments and how well they hold up over time. We passed on models that are currently unavailable or prone to early failures. We left out mixers already featured in our full-size stand mixer guide so each guide covers its own ground.
 
 ## Which Compact Stand Mixer Should You Buy?
 

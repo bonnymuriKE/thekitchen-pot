@@ -78,7 +78,7 @@ This is the cabinet door organizer most small kitchens should try first. It is a
 
 The shallow build is the real reason it wins. At about 3.6 inches deep, it clears the shelves in many lower cabinets where deeper racks fail. The hooks are lined with foam, so they grip the door top without scraping the paint.
 
-It is also one of the most-reviewed door organizers on Amazon, with tens of thousands of owner ratings. You can read the [Simple Houseware owner reviews](https://www.amazon.com/SimpleHouseware-Over-Cabinet-Door-Organizer-Holder/product-reviews/B01LXKKVPK/?tag=kitchenpot-20) and judge the patterns yourself.
+It's also one of the most proven door organizers you can buy.
 
 Do not ask it to hold your heaviest boards. A thick end-grain block belongs flat on a shelf. Thin plastic and wood boards are the right load, which suits the boards most people reach for daily. Our guide to the [best cutting board](/blog/best-cutting-board/) explains which ones stay thin and light.
 

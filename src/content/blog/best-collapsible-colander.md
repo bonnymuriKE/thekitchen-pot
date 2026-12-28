@@ -37,7 +37,7 @@ A regular colander is bulky and awkward, and it takes up a whole shelf for somet
 
 In a small kitchen, that space matters.
 
-**The short version:** the Comfify Collapsible Over Sink Colander is the best for most kitchens, with a 6-quart bowl and handles that stretch across the sink so both hands stay free. For draining hot pasta, the OXO Good Grips Silicone Collapsible Colander is the safer pick. The Comfify two-size set adds flexibility, the OXO 2-quart strainer handles small jobs, and the Prepworks Thinstore gives you a full prep station over the sink.
+**The short version:** the [Comfify Collapsible Over Sink Colander](https://www.amazon.com/Colander-Collapsible-Handles-Strainer-Capacity/dp/B00PUX0A52/?tag=kitchenpot-20) is the best for most kitchens, with a 6-quart bowl and handles that stretch across the sink so both hands stay free. For draining hot pasta, the OXO Good Grips Silicone Collapsible Colander is the safer pick. The Comfify two-size set adds flexibility, the OXO 2-quart strainer handles small jobs, and the Prepworks Thinstore gives you a full prep station over the sink.
 
 ## Our Picks at a Glance
 

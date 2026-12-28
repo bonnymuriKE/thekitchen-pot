@@ -38,7 +38,7 @@ A good pair of kitchen shears does half your knife work with none of the cutting
 
 The best kitchen shears are sharp, strong at the pivot and easy to clean. They're one of the first tools on our [first apartment kitchen essentials list](/blog/first-apartment-kitchen-essentials-list/).
 
-**The short version:** the Shun Multi-Purpose Shears are the best overall, with sharp Japanese steel, a bone notch and blades that come apart. The OXO Good Grips Kitchen and Herb Scissors are the best value. Get the OXO Spring-Loaded Poultry Shears for chicken and turkey, or the Kershaw Taskmaster for a tough multi-tool pair.
+**The short version:** the [Shun Multi-Purpose Shears](https://www.amazon.com/Shun-Purpose-Stainless-Scissors-DM7300/dp/B00P2DJC1S/?tag=kitchenpot-20) are the best overall, with sharp Japanese steel, a bone notch and blades that come apart. The OXO Good Grips Kitchen and Herb Scissors are the best value. Get the OXO Spring-Loaded Poultry Shears for chicken and turkey, or the Kershaw Taskmaster for a tough multi-tool pair.
 
 ## Our Picks at a Glance
 
@@ -90,7 +90,7 @@ The handles are ambidextrous, so they suit left-handed cooks too. Our guide to [
 - **Key specs:** Stainless micro-serrated blades, cushioned grip pads, built-in herb stripper
 - **Best for:** Everyday snipping without spending much
 
-These are some of the most loved kitchen scissors on Amazon, with thousands of high ratings. They do the basics very well at a low price.
+These are some of the most loved kitchen scissors you can buy. They do the basics very well at a low price.
 
 The micro-serrated blades grip food so it doesn't slide. Soft pads on the handles cushion your hand during long jobs like trimming a pile of green beans. A small hole in the handle strips thyme and rosemary leaves from their stems in one pull.
 

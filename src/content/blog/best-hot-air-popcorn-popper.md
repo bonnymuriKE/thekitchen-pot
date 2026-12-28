@@ -82,7 +82,7 @@ Inside every kernel is a drop of water and a hard hull. Heat turns that water to
 
 Then comes the clever part. Popped corn is many times bigger than the kernel it came from and much lighter, so the airflow lifts it up the chute and into your bowl. Unpopped kernels are heavy and stay behind. The whole machine is a sorting system with a heater attached.
 
-That design also explains the two things owners complain about most. Kernels that are too small get carried out before they are hot enough, and the machine is loud, because a fan is the only thing making it work.
+That design also explains its two main drawbacks. Kernels that are too small get carried out before they are hot enough, and the machine is loud, because a fan is the only thing making it work.
 
 ## Air Popper vs Oil Popper: What Changes
 
@@ -126,7 +126,7 @@ Several makers do not publish wattage, so those cells say so rather than guess. 
 
 ## How We Chose
 
-We compared the makers' own listings, the published wattage where there is one, and batch size in cups. Then came the small details that decide whether a popper annoys you. A butter cup, a power switch, and a chute that aims into the bowl instead of past it. Then we looked for the complaints that repeat across verified owner reviews, since these machines fail in predictable ways. Poppers that need oil were left out. This is an air-only list.
+We compared the makers' own listings, the published wattage where there is one, and batch size in cups. Then came the small details that decide whether a popper annoys you. A butter cup, a power switch, and a chute that aims into the bowl instead of past it. Then we looked for the weak points that repeat across these machines, since they fail in predictable ways. Poppers that need oil were left out. This is an air-only list.
 
 ## 1. Presto PopLite 04820: Best Overall
 
@@ -357,7 +357,7 @@ The same order works for any seasoning you like, from nutritional yeast to chill
 
 ## Why Kernels Fly Out Before They Pop
 
-This is the complaint that comes up most in owner reviews, and it usually has nothing to do with the machine being faulty.
+This is the most common problem, and it usually has nothing to do with the machine being faulty.
 
 **The kernels are too small or too old.** The airflow that carries popped corn out of the chute will also carry a small, light kernel out before it gets hot enough. Standard yellow or white popping corn is sized to stay in the chamber. Very small heirloom kernels often are not. Old kernels have lost moisture, so they are lighter and drier, and they behave the same way.
 

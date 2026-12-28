@@ -7,7 +7,7 @@ modDate: 2026-12-31
 author: Boniface Muriuki
 image: "/images/blog/best-grill-mats-for-balconies-and-decks-cover.webp"
 coverAlt: "Covered grill and patio table on a wooden deck"
-excerpt: "An under-grill mat catches grease, sauce and stray embers before they stain or scorch your balcony floor or deck. These five picks cover a top-rated PVC mat, a recycled rubber mat, two fireproof fiberglass mats and a square pad for kettles."
+excerpt: "An under-grill mat catches grease, sauce and stray embers before they stain or scorch your balcony floor or deck. These five picks cover a heavy-duty PVC mat, a recycled rubber mat, two fireproof fiberglass mats and a square pad for kettles."
 description: "The best grill mats for balconies and decks: Cuisinart CGMT-300, GRILLTEX rubber, UBeesize and Rumlick fireproof mats and a DocSafe pad, plus sizing guide."
 seo: "The best grill mats for balconies and decks: Cuisinart CGMT-300, GRILLTEX rubber mat, UBeesize and Rumlick fireproof mats and DocSafe square pad, plus sizing tips."
 category: Gas And Charcoal Grills
@@ -36,7 +36,7 @@ Grease stains on a balcony floor don't come out easily. On a rental balcony, the
 
 An under-grill mat is a cheap fix. It sits under the grill and catches grease, sauce, ash and dropped food before they reach the concrete, tile, wood or composite below.
 
-**The short version:** the Cuisinart Premium Deck and Patio Grill Mat (CGMT-300) is the best grill mat for most balconies and decks. It's a heavy, non-slip PVC mat that stays flat and hoses clean, rated 4.8 stars by more than 7,000 buyers. The GRILLTEX recycled rubber mat is a close second. If you cook with charcoal or pellets, choose a fireproof fiberglass mat like the UBeesize 65 x 48 or the compact Rumlick 48 x 30.
+**The short version:** the [Cuisinart Premium Deck and Patio Grill Mat](https://www.amazon.com/Cuisinart-CGMT-300-Premium-Patio-Grill/dp/B07RY87474/?tag=kitchenpot-20) (CGMT-300) is the best grill mat for most balconies and decks. It's a heavy, non-slip PVC mat that stays flat and hoses clean. The GRILLTEX recycled rubber mat is a close second. If you cook with charcoal or pellets, choose a fireproof fiberglass mat like the UBeesize 65 x 48 or the compact Rumlick 48 x 30.
 
 ## Our Picks at a Glance
 
@@ -60,7 +60,6 @@ An under-grill mat is a cheap fix. It sits under the grill and catches grease, s
 - **Material:** Weather-resistant PVC
 - **Surfaces:** Wood, composite and concrete
 - **Warranty:** 1-year limited
-- **Rating:** 4.8 stars from more than 7,000 ratings
 
 Cuisinart's CGMT-300 is the mat most buyers keep. It's thick and heavy, so it lies flat on a breezy balcony instead of curling at the corners or sliding around. The non-slip underside grips wood, composite and concrete.
 
@@ -90,9 +89,8 @@ PVC isn't fireproof. It's built for grease and spills under gas and electric gri
 - **Material:** 100% recycled synthetic rubber
 - **Heat resistance:** Up to 500°F
 - **Extras:** Antimicrobial and fungistatic treatment
-- **Rating:** 4.7 stars from more than 5,600 ratings
 
-GRILLTEX makes its mat from recycled rubber, and it's one of the top-rated grill pads on Amazon. Rubber grips well and won't stain the surface underneath, which is the main worry on a light-colored deck or a rental balcony.
+GRILLTEX makes its mat from recycled rubber, and it's one of the best grill pads you can put on a deck. Rubber grips well and won't stain the surface underneath, which is the main worry on a light-colored deck or a rental balcony.
 
 The mat is treated with an antimicrobial and fungistatic agent. That helps it resist the mildew that can grow when a mat stays damp on a shaded balcony. To clean it, rinse with soap and water or a hose.
 
@@ -105,7 +103,6 @@ Like PVC, rubber is heat-resistant rather than fireproof. It handles drips and s
 - Made from recycled rubber
 - Won't stain decking underneath
 - Antimicrobial treatment fights mildew
-- Excellent ratings over years of sales
 
 **What could be better:**
 
@@ -120,9 +117,8 @@ Like PVC, rubber is heat-resistant rather than fireproof. It handles drips and s
 - **Material:** Double-sided silicone-coated fiberglass
 - **Heat resistance:** Up to 2,000°F
 - **Uses:** Grills, smokers, fire pits, indoor fireplaces
-- **Rating:** 4.3 stars from more than 3,800 ratings
 
-If you cook over charcoal or wood pellets, you need a fireproof mat, and the UBeesize is the most popular one on Amazon. More than 10,000 sell each month. The fiberglass core stands up to dropped embers, and the silicone coating on both sides sheds grease and water.
+If you cook over charcoal or wood pellets, you need a fireproof mat, and the UBeesize is the one to get. More than 10,000 sell each month. The fiberglass core stands up to dropped embers, and the silicone coating on both sides sheds grease and water.
 
 It's thin and light, so you can fold it and tuck it away when the grill is put up for winter. Both sides work, which means you can flip it when one face gets stained.
 
@@ -304,11 +300,11 @@ For a thermometer that makes small-grill cooking easier, see [the best meat ther
 
 ## How We Chose
 
-We compared the best-selling and best-rated under-grill mats on Amazon. Then we looked at material, heat rating, size for small spaces, owner ratings and return patterns. We favored mats with thousands of ratings and steady sales, and we left out mats with frequent complaints about cracking, curling or fading.
+We compared the leading under-grill mats. Then we looked at material, heat rating, size for small spaces and long-term durability. We left out mats prone to cracking, curling or fading.
 
 ## Which Grill Mat Should You Buy?
 
-For gas and electric grills on most balconies and decks, the [Cuisinart CGMT-300](https://www.amazon.com/Cuisinart-CGMT-300-Premium-Patio-Grill/dp/B07RY87474/?tag=kitchenpot-20) is the best pick: heavy, non-slip and very well rated. Choose the GRILLTEX rubber mat for a recycled option on a larger space. If you cook with charcoal or pellets, pick the UBeesize for big coverage or the Rumlick for a narrow balcony. For round kettles, the DocSafe square mat fits best.
+For gas and electric grills on most balconies and decks, the [Cuisinart CGMT-300](https://www.amazon.com/Cuisinart-CGMT-300-Premium-Patio-Grill/dp/B07RY87474/?tag=kitchenpot-20) is the best pick: heavy, non-slip and easy to clean. Choose the GRILLTEX rubber mat for a recycled option on a larger space. If you cook with charcoal or pellets, pick the UBeesize for big coverage or the Rumlick for a narrow balcony. For round kettles, the DocSafe square mat fits best.
 
 ## Related Guides
 

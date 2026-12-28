@@ -77,7 +77,7 @@ Silicone is the material that makes this work. It flexes, so frozen blocks pop o
 
 ## How We Chose
 
-We focused on trays with lids, clear fill lines and silicone that releases food cleanly. We compared maker specs and read verified owner reviews for patterns such as leaks, floppy trays and lasting smells. Souper Cubes dominates this category, so we included the sizes most people use and two cheaper options for comparison.
+We focused on trays with lids, clear fill lines and silicone that releases food cleanly. We compared maker specs and looked for weak points such as leaks, floppy trays and lasting smells. Souper Cubes dominates this category, so we included the sizes most people use and two cheaper options for comparison.
 
 ## 1. [Souper Cubes 1 Cup Silicone Freezer Molds, 2-Pack](https://www.amazon.com/Souper-Cubes-Extra-Large-Silicone-Freezing/dp/B07GSSR5V2/?tag=kitchenpot-20): Best Overall
 
@@ -93,7 +93,7 @@ The steel ring in the rim is what sets Souper Cubes apart from cheaper trays. A 
 
 Each cup has fill lines for 1/2 cup and 1 cup. That makes it easy to portion rice for one meal or broth for a recipe. Souper Cubes says the trays are made from 100% food-grade, platinum-cured silicone and can go in the oven up to 415°F without the lid.
 
-Owner reviews are very positive, especially from people who cook for one. The most common complaints are price and the fact that the lid is plastic, so it cannot go in the oven.
+It's especially good for people who cook for one. The downsides are price and the plastic lid, so it cannot go in the oven.
 
 **What we like:**
 
@@ -210,7 +210,7 @@ The tray is only about 1.25 inches tall. It slides into gaps that bigger trays c
 
 Not sure which size you will use most? This set gives you three trays for about the price of one premium tray. You get two 2-cup cups, four 1-cup cups and six 1/2-cup cups.
 
-Like Souper Cubes, it has a stainless steel ring in the rim to keep the trays from flexing. The listing notes that customers usually keep the item, which suggests few returns.
+Like Souper Cubes, it has a stainless steel ring in the rim to keep the trays from flexing.
 
 It is a good way to learn your habits. Once you know which size you reach for, you can buy more of that size later.
 

@@ -38,9 +38,9 @@ Coffee goes stale fast once it's ground. Within minutes, much of the aroma has f
 
 Grinding just before you brew is the easiest way to taste the difference, and a burr grinder does it far better than a blade.
 
-These four grinders are all burr models with strong owner ratings, and each suits a different kind of coffee drinker.
+These four grinders are all burr models, and each suits a different kind of coffee drinker.
 
-**The short version:** the Breville Smart Grinder Pro is the best overall, with 60 settings that cover espresso through French press and a timer that doses the same amount every time. For one grinder that's easy to repair for years, choose the Baratza Encore ESP. If you mostly brew drip or pour-over, the OXO Brew is the best value.
+**The short version:** the [Breville Smart Grinder Pro](https://www.amazon.com/Breville-BCG820BSS-Smart-Grinder-Pro/dp/B00OXGXW8O/?tag=kitchenpot-20) is the best overall, with 60 settings that cover espresso through French press and a timer that doses the same amount every time. For one grinder that's easy to repair for years, choose the Baratza Encore ESP. If you mostly brew drip or pour-over, the OXO Brew is the best value.
 
 ## Quick Picks
 
@@ -69,7 +69,7 @@ The Smart Grinder Pro is the grinder that does a bit of everything well. Its 60 
 
 That timer is the feature most people end up loving. Once you find the right time for your morning pot, every cup comes out the same with one press. You can grind straight into the sealed container, a paper filter or an espresso portafilter.
 
-It's one of the most reviewed burr grinders on Amazon, and owners keep praising the same things: ease of use, flexible settings and consistent results. You can browse what they say on the [Smart Grinder Pro owner reviews page](https://www.amazon.com/Breville-BCG820BSS-Smart-Grinder-Pro/product-reviews/B00OXGXW8O/?tag=kitchenpot-20).
+Its strengths are ease of use, flexible settings and consistent results.
 
 **What we like:**
 

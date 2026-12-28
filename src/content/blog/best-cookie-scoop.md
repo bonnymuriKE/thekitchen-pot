@@ -62,7 +62,7 @@ The OXO Medium Cookie Scoop is the scoop most home bakers reach for. Its 1.5-tab
 
 The stainless steel bowl cuts cleanly through dense, chunky dough. A squeeze of the soft, spring-loaded handles sweeps a wiper across the bowl and pushes the dough out in one neat ball. The grips stay comfortable even when you scoop several dozen cookies at a time.
 
-It's one of the most popular cookie scoops on Amazon, with over 13,000 ratings and a high average score.
+It's a proven, reliable scoop that home bakers use for years.
 
 **What we like:**
 
@@ -118,7 +118,7 @@ Because it's built for daily restaurant use, it's a great choice for frequent ba
 
 If you want every size in one go, this three-piece set covers almost every baking job. The small scoop handles mini cookies and truffles. The medium one is perfect for standard cookies. The large scoop portions bakery-style cookies, muffins and cupcakes.
 
-All three are made from heavy-duty 18/8 stainless steel with trigger-style release. It's a great-value way to build a full set, and it has a high average rating on Amazon.
+All three are made from heavy-duty 18/8 stainless steel with trigger-style release. It's a great-value way to build a full set.
 
 **What we like:**
 

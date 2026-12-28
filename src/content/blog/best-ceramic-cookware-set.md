@@ -103,7 +103,7 @@ Seven sets are compared below on the specs their makers publish, with the failur
 
 ## How We Chose
 
-Nothing here was cooked on for this article. The shortlist was built from four inputs: the specifications each brand publishes on its own site, the coating claims each one is willing to put in writing, the complaint patterns that repeat across large volumes of verified owner reviews, and price measured against realistic coating life rather than against list price.
+Nothing here was cooked on for this article. The shortlist was built from four inputs: the specifications each brand publishes on its own site, the coating claims each one is willing to put in writing, the long-term weak points that repeat across each line, and price measured against realistic coating life rather than against list price.
 
 Coating life is the one that separates these sets. Independent testing of ceramic surfaces has consistently found that release performance drops off within a few years of regular use, much faster than the pans themselves wear out, and faster still if the pans are run hot or washed in a dishwasher. So the sets that rank well here are the ones with high oven ratings, thick bases and published durability claims, not the ones with the most pieces.
 

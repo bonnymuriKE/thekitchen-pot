@@ -39,7 +39,7 @@ The blade is thinner and harder, so it slips through an onion or a tomato with a
 
 Once you've used a good one, it's hard to go back.
 
-**The short version:** the Shun Classic 8" Chef's Knife is the best Japanese chef knife for most home cooks, with a VG-MAX core, Damascus cladding and a comfortable D-shaped handle. The Enso HD gyuto is a beautiful hammered alternative, and the Hoshanho KAGE is a great-value Damascus gyuto. The Kai Wasabi is a gentle introduction to Japanese knives, and the Miyabi Kaizen II is the premium pick.
+**The short version:** the [Shun Classic 8" Chef's Knife](https://www.amazon.com/Shun-Classic-8-Inch-Chefs-Knife/dp/B0000Y7KNQ/?tag=kitchenpot-20) is the best Japanese chef knife for most home cooks, with a VG-MAX core, Damascus cladding and a comfortable D-shaped handle. The Enso HD gyuto is a beautiful hammered alternative, and the Hoshanho KAGE is a great-value Damascus gyuto. The Kai Wasabi is a gentle introduction to Japanese knives, and the Miyabi Kaizen II is the premium pick.
 
 ## Our Picks at a Glance
 

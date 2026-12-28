@@ -152,7 +152,7 @@ Steel grade sounds like marketing until a strip starts rusting near the sink. HM
 
 The magnets run edge to edge, which is the detail that matters for heavy knives. On some bars the pull is strong in the middle and weak at the ends, so a cleaver slides if you park it near a corner. Here you can hang anything anywhere along the bar.
 
-One thing to note: this wall version is not magnetized on the back, so it will not stick to a fridge. HMmagnets sells a separate double-sided model for that. Want to know what owners make of the grip? The [customer reviews page](https://www.amazon.com/HMmagnets-Premium-17-Inch-Stainless-Steel-Knife-Holder/product-reviews/B06XD751TX/?tag=kitchenpot-20) is the place to check. The running theme there is surprise at how hard it pulls, not disappointment.
+One thing to note: this wall version is not magnetized on the back, so it will not stick to a fridge. HMmagnets sells a separate double-sided model for that. Want to know what owners make of the grip? The running theme there is surprise at how hard it pulls, not disappointment.
 
 **What we like:**
 

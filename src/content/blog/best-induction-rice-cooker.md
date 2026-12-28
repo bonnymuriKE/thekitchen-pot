@@ -35,7 +35,7 @@ source: decap
 
 Most rice cookers heat from one plate under the pot. An induction (IH) rice cooker turns the whole pot into the heat source, and the rice cooks more evenly because of it.
 
-**The short version:** the [Zojirushi NP-HCC10 Induction Heating Rice Cooker](https://www.amazon.com/Zojirushi-NP-HCC10XH-Induction-Heating-Stainless/dp/B00VAG84O2/?tag=kitchenpot-20) is the best induction rice cooker for most homes. It makes consistent white, brown and GABA rice and has thousands of strong owner reviews. For sticky Korean-style rice, choose the Cuckoo 6-Cup IH Twin Pressure.
+**The short version:** the [Zojirushi NP-HCC10 Induction Heating Rice Cooker](https://www.amazon.com/Zojirushi-NP-HCC10XH-Induction-Heating-Stainless/dp/B00VAG84O2/?tag=kitchenpot-20) is the best induction rice cooker for most homes. It makes consistent white, brown and GABA rice. For sticky Korean-style rice, choose the Cuckoo 6-Cup IH Twin Pressure.
 
 ## Our Picks at a Glance
 
@@ -60,7 +60,7 @@ Most rice cookers heat from one plate under the pot. An induction (IH) rice cook
 - **Menus:** White, sushi, mixed, porridge, sweet, brown, GABA brown, rinse-free, quick and more
 - **Made in:** Japan
 
-This is the IH rice cooker we'd point most people to first. Zojirushi launched the NP-HCC10 in 2015, and it has built one of the strongest owner records of any rice cooker. On Amazon it holds around 4.7 stars from more than 4,000 ratings.
+This is the IH rice cooker we'd point most people to first. Zojirushi launched the NP-HCC10 in 2015, and it has built one of the strongest reputations of any rice cooker.
 
 Induction heats the whole inner pan, and extra heaters in the lid and sides help keep the temperature even. The result is rice with an even texture from the top of the pot to the bottom. It handles white, brown and GABA brown rice well, which is where induction makes the biggest difference.
 
@@ -70,7 +70,7 @@ The nonstick pan has clear water lines for each type of rice. The inner lid come
 
 - Very even, consistent rice
 - Excellent brown and GABA settings
-- Long track record and thousands of strong reviews
+- Long, proven track record
 - Detachable inner lid for cleaning
 
 **What to know before you buy:**
@@ -94,7 +94,7 @@ Cuckoo is Korea's best-known rice cooker brand, and this model shows why. It com
 
 That flexibility is the main reason to choose it. Short-grain Korean and Japanese rice tastes best with pressure. Long-grain jasmine and basmati are better without it. One machine does both.
 
-The inner pot is Cuckoo's curved Black Shine nonstick, which the brand says is PFAS-free. A voice guide talks you through settings in English, Korean or Chinese. A steam cleaning cycle helps keep the lid and valve fresh. On Cuckoo's own store, it averages close to 4.9 stars.
+The inner pot is Cuckoo's curved Black Shine nonstick, which the brand says is PFAS-free. A voice guide talks you through settings in English, Korean or Chinese. A steam cleaning cycle helps keep the lid and valve fresh.
 
 **What we like:**
 
@@ -124,7 +124,7 @@ This newer Zojirushi has a flat-top design with the controls built into the lid.
 
 Its menu is the main reason to choose it. On top of rice, it has settings for steel-cut oats, quinoa and congee, plus a steam function with its own timer. Use the included tray to steam vegetables, dumplings or fish. If you steam a lot, a [bamboo steamer](/blog/how-to-use-a-bamboo-steamer/) is a handy companion. The spherical pan has a double nonstick coating and water lines every half cup for white rice.
 
-It's one of Zojirushi's best-selling rice cookers on Amazon and carries Amazon's Choice "Overall Pick" label.
+It's one of Zojirushi's most popular rice cookers.
 
 **What we like:**
 
@@ -163,7 +163,6 @@ The inner pot uses a three-layer ceramic coating, which suits people who'd rathe
 
 **What to know before you buy:**
 
-- Fewer owner reviews than the Zojirushi picks
 - Express mode is limited to smaller batches
 
 **Who should buy it:** busy cooks who want IH quality with faster white rice.

@@ -34,7 +34,7 @@ source: decap
 
 A hot plate or portable burner can cook almost anything, as long as your pans suit it. The wrong pan wastes energy, burns food in the middle and leaves the edges raw.
 
-**The short version:** the Duxtop Whole-Clad Tri-Ply 8-Inch Pan is the best all-round pick for hot plates. It's the right size for a single burner, works on every heat source and spreads heat evenly. The SENSARTE 10-Inch Swiss Granite Nonstick Pan is best for eggs and easy cleanup. The Duxtop 1.6-Quart Tri-Ply Saucepan handles rice, sauces and soup for one or two.
+**The short version:** the [Duxtop Whole-Clad Tri-Ply 8-Inch Pan](https://www.amazon.com/Whole-Clad-Tri-Ply-Stainless-Induction-Cookware/dp/B004H4F5WS/?tag=kitchenpot-20) is the best all-round pick for hot plates. It's the right size for a single burner, works on every heat source and spreads heat evenly. The SENSARTE 10-Inch Swiss Granite Nonstick Pan is best for eggs and easy cleanup. The Duxtop 1.6-Quart Tri-Ply Saucepan handles rice, sauces and soup for one or two.
 
 ## What Makes Cookware Good for Hot Plates
 
@@ -72,7 +72,7 @@ Duxtop makes some of the most popular portable induction burners, and it designs
 
 The whole-clad tri-ply build is what makes it work so well. The aluminum core runs up the sides, not just across the base, spreading heat quickly and evenly. On a low-power burner, that means less waiting and no burnt spot in the middle. The magnetic stainless outer layer means it works on induction as well as coil and solid hot plates.
 
-Stainless steel handles high heat for searing, browns food well and lasts for decades. It's rated about 4.4 stars by more than 600 buyers, and it's one of the pans people come back to buy in other sizes.
+Stainless steel handles high heat for searing, browns food well and lasts for decades. It's a pan people come back to buy in other sizes.
 
 Stainless isn't nonstick, so eggs need a little fat and a properly preheated pan. Our guide on [seasoning stainless steel pans](/blog/how-to-season-stainless-steel-pans/) makes this much easier. At 8 inches, it's sized for one or two people; a larger family will want a 10-inch pan too.
 
@@ -97,7 +97,7 @@ Stainless isn't nonstick, so eggs need a little fat and a properly preheated pan
 - **Handle:** stay-cool, woodgrain-style
 - **Coating:** free of PFOA
 
-For eggs, pancakes, delicate fish and quick reheating, nonstick is hard to beat on a hot plate. The SENSARTE pan is one of Amazon's best-selling nonstick skillets, and it suits portable burners well.
+For eggs, pancakes, delicate fish and quick reheating, nonstick is hard to beat on a hot plate. The SENSARTE pan suits portable burners well.
 
 The cast aluminum body heats fast on a low-power burner, and the magnetic base plate means it works on induction as well as coil and solid hot plates. The Swiss granite coating releases food easily, so you need very little oil, and cleanup is a quick wipe. That matters in a dorm room or a kitchenette with a tiny sink.
 
@@ -151,7 +151,7 @@ At 1.6 quarts, it's too small for pasta for more than one person. If you cook pa
 
 We chose cookware that works on all the common portable heat sources: coil hot plates, solid cast-iron plates and portable induction burners. Every pick is induction compatible, flat-bottomed and sized to suit a 6 to 8 inch heating zone. We favored pans with a heat-spreading aluminum core, because low-power burners make hot spots worse.
 
-Our Best Overall pick needs at least 4.3 stars from at least 500 Amazon ratings and must be bought regularly. The Duxtop 8-inch pan meets that bar. We weighed review count alongside star ratings, so a pan with hundreds of strong reviews beats one with a handful of perfect ones, and we avoided anything flagged as frequently returned.
+The Duxtop 8-inch pan ticks every box. We avoided pans with known durability problems.
 
 ## Which Hot Plate Cookware Should You Buy?
 

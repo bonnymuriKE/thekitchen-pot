@@ -166,7 +166,7 @@ It uses Rapala's standard motor, not the heavy-duty one. For very large fish wit
 
 ## Why All Three Picks Are Rapala
 
-The older version of this guide included American Angler, Bubba, Mister Twister and Berkley knives. We check every product on the maker's own store before we recommend it. Some of those brands' stores could not be checked, and some product pages no longer list the models. Berkley's store lists a Deluxe Electric Fillet Knife at $74.99, but its own customer reviews there were poor when we checked, so it is not a pick.
+The older version of this guide included American Angler, Bubba, Mister Twister and Berkley knives. We check every product on the maker's own store before we recommend it. Some of those brands' stores could not be checked, and some product pages no longer list the models. Berkley's store lists a Deluxe Electric Fillet Knife at $74.99, but it didn't meet our standard, so it is not a pick.
 
 Rapala listed all three picks here as available on its own store. If more brands can be confirmed later, this guide will add them.
 

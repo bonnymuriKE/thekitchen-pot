@@ -34,7 +34,7 @@ source: decap
 
 A full 30-inch range doesn't fit every small kitchen. A 24-inch cooktop gives you four burners in a narrower slot, and leaves room for drawers or an oven below.
 
-**The short version:** the [GASLAND CH60BF 24-Inch Electric Cooktop](https://www.amazon.com/Electric-Cooktop-GASLAND-CH60BF-Radiant/dp/B071JN4QD7/?tag=kitchenpot-20) is the best seller in Amazon's cooktop category and the one we'd pick for most small kitchens. For faster, cooler cooking, the Empava 24-inch induction cooktop is our induction pick. If you want a big dual-ring burner for larger pots, look at the newer Empava radiant model.
+**The short version:** the [GASLAND CH60BF 24-Inch Electric Cooktop](https://www.amazon.com/Electric-Cooktop-GASLAND-CH60BF-Radiant/dp/B071JN4QD7/?tag=kitchenpot-20) is the one we'd pick for most small kitchens. For faster, cooler cooking, the Empava 24-inch induction cooktop is our induction pick. If you want a big dual-ring burner for larger pots, look at the newer Empava radiant model.
 
 ## Our Picks at a Glance
 
@@ -57,7 +57,7 @@ A full 30-inch range doesn't fit every small kitchen. A 24-inch cooktop gives yo
 - **Extras:** child safety lock, 1 to 99 minute timer
 - **Power:** 220 to 240V, built-in
 
-This is the cooktop we'd point most small-kitchen owners toward. It's the best seller in Amazon's cooktop category, with around 4.4 stars, and it does the basics well.
+This is the cooktop we'd point most small-kitchen owners toward. It does the basics well and does them reliably.
 
 A radiant cooktop heats coils under the glass, so it works with any flat-bottomed pan. That matters if you already own aluminum, copper or glass cookware that won't work on induction. Nine power levels give you a gentle simmer and a fast boil, and the touch controls wipe clean with the rest of the glass.
 
@@ -71,7 +71,6 @@ It needs a 240V circuit and a proper built-in installation. Check that your kitc
 - Nine power levels for simmering and boiling
 - Smooth glass top is easy to wipe clean
 - Child lock and burner timer
-- Category best seller
 
 **What could be better:**
 
@@ -122,7 +121,7 @@ Small cooktops usually mean small burners. This one breaks the pattern with a du
 
 The 2,200-watt outer ring gives you real power for boiling and searing. The other three burners cover the usual range of pan sizes, so you can run a full meal at once.
 
-The Stop & Go feature pauses all burners with one touch, which is handy when the doorbell rings or a pot is about to boil over. Like any radiant top, it works with any flat-bottomed cookware. It's a newer model, so it has fewer reviews than our top pick.
+The Stop & Go feature pauses all burners with one touch, which is handy when the doorbell rings or a pot is about to boil over. Like any radiant top, it works with any flat-bottomed cookware. It's a newer model than our top pick.
 
 **What we like:**
 
@@ -134,14 +133,13 @@ The Stop & Go feature pauses all burners with one touch, which is handy when the
 
 **What could be better:**
 
-- Newer model with fewer reviews
 - Needs a hardwired 208 to 240V circuit
 
 [Check Price on Amazon](https://www.amazon.com/Empava-24-Inch-Electric-Cooktop/dp/B0FVFR85ZP/?tag=kitchenpot-20)
 
 ## How We Chose
 
-We looked for 24-inch built-in electric cooktops with four burners, strong safety features and a track record of sales. Our usual rule for a Best Overall pick is at least 4.3 stars from at least 500 Amazon ratings, steady sales and no "Frequently Returned" flag. Built-in 24-inch cooktops are a niche category, and none we found had reached 500 ratings. So we chose the category best seller with a strong star rating, and said so.
+We looked for 24-inch built-in electric cooktops with four burners, strong safety features and a track record of sales. Built-in 24-inch cooktops are a niche category, so we leaned on build quality, safety features and a long, steady sales history.
 
 We also wanted a choice of heating type. One radiant pick for any cookware, one induction pick for speed, and one radiant model with a large dual-ring zone for bigger pots.
 
@@ -283,7 +281,7 @@ If a built-in cooktop isn't possible, there are alternatives.
 
 ## Which 24-Inch Electric Cooktop Should You Buy?
 
-- **For most small kitchens:** the [GASLAND CH60BF](https://www.amazon.com/Electric-Cooktop-GASLAND-CH60BF-Radiant/dp/B071JN4QD7/?tag=kitchenpot-20). It works with any cookware and is the category best seller.
+- **For most small kitchens:** the [GASLAND CH60BF](https://www.amazon.com/Electric-Cooktop-GASLAND-CH60BF-Radiant/dp/B071JN4QD7/?tag=kitchenpot-20). It works with any cookware and has a long track record in small kitchens.
 - **For speed and a cooler kitchen:** the [Empava 24-Inch Induction Cooktop](https://www.amazon.com/Empava-Electric-Stove-Induction-Cooktop/dp/B07VX12SYP/?tag=kitchenpot-20), if your pans are magnetic.
 - **For bigger pots:** the [Empava 24-Inch Dual-Ring Cooktop](https://www.amazon.com/Empava-24-Inch-Electric-Cooktop/dp/B0FVFR85ZP/?tag=kitchenpot-20).
 

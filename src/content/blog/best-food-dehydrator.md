@@ -251,7 +251,7 @@ The Presto is the cheapest way to get a digital timer and a 165°F top heat. Tho
 
 Storage is its other strength. The empty trays nest inside each other, and the cord tucks into the base. The whole kit fits in a cabinet that would not take a shelf model.
 
-The fan and heater sit underneath, as on most stackables. Owners often mention that a full stack dries a little faster at the bottom, so check it halfway through.
+The fan and heater sit underneath, as on most stackables. A full stack dries a little faster at the bottom, so check it halfway through.
 
 **What we like:**
 

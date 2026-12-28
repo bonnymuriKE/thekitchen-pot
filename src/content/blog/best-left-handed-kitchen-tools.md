@@ -68,7 +68,7 @@ Not every tool needs replacing. Spoons, spatulas, tongs, whisks and most pans wo
 
 ## How We Chose
 
-We looked for tools that solve a real left-handed problem, either through a reversed design or a truly symmetrical one. We read maker specs and verified owner reviews, paying attention to comments from left-handed users. Where a true left-handed version was not much better than a good ambidextrous tool, we picked the ambidextrous one because it is easier to share with right-handed family members.
+We looked for tools that solve a real left-handed problem, either through a reversed design or a truly symmetrical one. We read maker specs and paid close attention to how each tool works for left-handed users. Where a true left-handed version was not much better than a good ambidextrous tool, we picked the ambidextrous one because it is easier to share with right-handed family members.
 
 ## 1. [Victorinox Fibrox Pro 8-Inch Chef's Knife](https://www.amazon.com/Victorinox-45520-Fibrox-Knife-8-Inch/dp/B0922MFRM7/?tag=kitchenpot-20): Best Overall
 
@@ -80,7 +80,7 @@ We looked for tools that solve a real left-handed problem, either through a reve
 
 The chef's knife is the tool a cook uses most, so it is the best place to start. The good news is that most Western chef's knives already work for lefties. They have a double-bevel edge, sharpened on both sides, and a handle with no left or right shape.
 
-The Victorinox Fibrox Pro is the clearest example. Its handle is symmetrical and textured, so it grips the same in either hand. It is also one of the most popular chef's knives on Amazon, with a huge number of owner reviews, and it costs far less than premium brands.
+The Victorinox Fibrox Pro is the clearest example. Its handle is symmetrical and textured, so it grips the same in either hand. It's a proven chef's knife, and it costs far less than premium brands.
 
 This matters because some knives are not ambidextrous. Single-bevel Japanese knives are ground on one side for right-handed cutting. Some D-shaped handles are shaped for a right-hand grip. A lefty using either one ends up fighting the knife.
 
@@ -144,7 +144,7 @@ If a lefty and a righty share the kitchen, this is the smarter can opener. Zylis
 
 It is a good choice when you are [stocking a small kitchen for solo cooking](/blog/how-to-stock-a-small-kitchen-for-solo-cooking/) and want one opener that anyone can use. It also works differently from a standard opener. It cuts through the side of the rim instead of the top of the lid. The result is a lid with no sharp edges, which you lift off with built-in grippers. That makes it safer for kids and older family members too.
 
-A locking mechanism holds the opener in place while you turn. Owners often mention that it takes a little practice to line it up, but it is easy once you get the hang of it.
+A locking mechanism holds the opener in place while you turn. It takes a little practice to line it up, but it is easy once you get the hang of it.
 
 **What we like:**
 
@@ -234,7 +234,7 @@ Pick up a standard liquid measuring cup in your left hand and the markings usual
 
 This cup from Lefty's puts the markings where a left-hander can see them. It is made of microwave-safe borosilicate glass and holds 2 cups.
 
-Owner reviews are mostly positive, but a few mention that the printed lines wore off over time. Hand washing helps them last. If that worries you, look for a cup with markings on both sides.
+The one weak point is that the printed lines can wear off over time. Hand washing helps them last. If that worries you, look for a cup with markings on both sides.
 
 **What we like:**
 

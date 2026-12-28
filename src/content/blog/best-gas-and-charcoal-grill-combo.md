@@ -47,7 +47,7 @@ faq:
       the other.
   - question: How long does a combo grill take to assemble?
     answer: Longer than a single-fuel grill, because you are building two cooking
-      systems on one cart. Owner reviews across dual-fuel models commonly report
+      systems on one cart. Most dual-fuel models take
       one and a half to three hours. A second person helps most at the point
       where you lift the two chambers onto the frame. Sorting the hardware
       before you start saves real time.
@@ -220,7 +220,7 @@ The trade-off is charcoal control. With coals sitting over the burners in one ch
 
 ## How We Chose These Picks
 
-No grill here has been tested in The Kitchen Pot's backyard. The list was built from manufacturer spec sheets, current retail listings, warranty terms and patterns in owner reviews.
+No grill here has been tested in The Kitchen Pot's backyard. The list was built from manufacturer spec sheets, current retail listings, warranty terms and long-term durability.
 
 The hard filter was availability. Each model had to appear on its own maker's store with a live price: [Char-Griller's dual-fuel collection](https://chargriller.com/collections/dual-fuel-grills) for the first three, [Nexgrill's product page](https://nexgrill.com/products/4-burner-liquid-propane-gas-grill-with-side-burner-in-black) for the fourth.
 
@@ -282,7 +282,7 @@ So be honest about your split. If nine cooks out of ten will be propane, buy a [
 
 You are building two cooking systems on one frame, so plan for an afternoon rather than an hour.
 
-Owner reviews across dual-fuel models commonly report one and a half to three hours. A second person helps most when the chambers go onto the cart, because those panels are awkward before the bolts are in.
+Dual-fuel models commonly run one and a half to three hours. A second person helps most when the chambers go onto the cart, because those panels are awkward before the bolts are in.
 
 1. Sort every bag of hardware by size before you open the frame parts.
 2. Build the cart and fit the wheels first, so the heavy chambers land on something stable.

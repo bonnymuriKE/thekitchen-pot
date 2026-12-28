@@ -37,7 +37,7 @@ Moving into a new place means a lot of empty cupboards. A good housewarming gift
 
 The best ones are useful, a little nicer than what people buy for themselves, and easy to store.
 
-**The short version:** for a cook, the Lodge Essential Enamel Dutch Oven is the gift that gets used most. The Hoshanho 7-inch santoku is a sharp, gift-boxed knife, the KINTO CAST Water Glass and Jug Set suits hosts, and the Joseph Sedgh tortoise shell glasses add style to any table. Coffee lovers will enjoy an Equator Coffees gift subscription, and the John Boos oval board, Fellow Stagg EKG Pro kettle and Microplane zester round out the list.
+**The short version:** for a cook, the Lodge Essential Enamel Dutch Oven is the gift that gets used most. The Hoshanho 7-inch santoku is a sharp, gift-boxed knife, the [KINTO CAST Water Glass and Jug Set](https://www.awin1.com/cread.php?awinmid=104879&awinaffid=1956629&clickref=best-housewarming-gifts-for-the-kitchen&ued=https%3A%2F%2Fkinto-usa.com%2Fproducts%2Fcast-water-glass-and-jug-set) suits hosts, and the Joseph Sedgh tortoise shell glasses add style to any table. Coffee lovers will enjoy an Equator Coffees gift subscription, and the John Boos oval board, Fellow Stagg EKG Pro kettle and Microplane zester round out the list.
 
 ## Our Picks at a Glance
 
@@ -255,7 +255,7 @@ It's a splurge, but it replaces a regular kettle, so it earns its counter space.
 - **Care:** Dishwasher safe
 - **Length:** About 12 inches
 
-The Microplane zester is one of the most loved kitchen tools ever made, with tens of thousands of five-star ratings. It's a small, affordable gift that gets used constantly.
+The Microplane zester is one of the most loved kitchen tools ever made. It's a small, affordable gift that gets used constantly.
 
 It zests lemons, grates Parmesan into fluffy piles, and turns garlic and ginger into paste in seconds. It hangs on a hook or slips into a drawer, so it suits any size of kitchen.
 

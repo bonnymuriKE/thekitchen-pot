@@ -44,7 +44,7 @@ faq:
   - question: How often should you clean a built-in coffee grinder?
     answer: Wipe the grinder chute and brew basket once a week if you drink coffee
       daily. Coffee oils build up in the chute and slow the grounds down, which
-      is the most common complaint in owner reviews of grind-and-brew machines.
+      is the most common problem with grind-and-brew machines.
       Run a descaling cycle every two to three months, or more often if your tap
       water is hard.
   - question: Can you use pre-ground coffee in a grind and brew machine?
@@ -113,7 +113,7 @@ Blade machines are not useless. Freshly chopped beans still beat pre-ground coff
 
 ## How We Picked These Machines
 
-Every machine below is currently sold, and the grinder type comes from the maker's own spec sheet or manual. We compared grind and strength settings, carafe type, counter footprint and the cleaning routine each one asks for. We also read patterns in owner reviews, especially the repeat complaints, and looked at which models appear on the Specialty Coffee Association's [certified home brewer list](https://sca.coffee/certified-home-brewer).
+Every machine below is currently sold, and the grinder type comes from the maker's own spec sheet or manual. We compared grind and strength settings, carafe type, counter footprint and the cleaning routine each one asks for. We also looked at long-term weak points, and at which models appear on the Specialty Coffee Association's [certified home brewer list](https://sca.coffee/certified-home-brewer).
 
 ## 1. Breville Grind Control BDC650BSS: Best Overall
 
@@ -129,7 +129,7 @@ The eight strength settings are the part you will use daily. Each step adds more
 
 Two smaller details make it easy to live with. The thermal carafe has no hot plate, so coffee does not cook and turn bitter while it sits. And the single-cup mode has 7.5 inches of clearance, which fits most travel mugs.
 
-Cleaning is the honest weak spot. The grind chute is narrow, and coffee oil builds up inside it. Owner reviews come back to this more than anything else, and the fix is a weekly rinse rather than a repair.
+Cleaning is the honest weak spot. The grind chute is narrow, and coffee oil builds up inside it. It's the most common issue, and the fix is a weekly rinse rather than a repair.
 
 **What we like:**
 
@@ -178,9 +178,9 @@ At 17.3 pounds it is a heavy unit, and Cuisinart lists it at 16.34 inches tall. 
 
 - No grind-size adjustment, so you cannot dial it in for a specific bean.
 - The glass carafe sits on a warming plate, and coffee left there for an hour tastes cooked.
-- It is tall, and owner reviews mention grinder noise.
+- It is tall, and the grinder is noisy.
 
-**Who should buy it:** Coffee drinkers who make a pot every morning and want fresh grinding without a $300 machine. It is one of the better value [kitchen appliances](/blog/coolest-kitchen-appliances-to-buy/) in this category. You can read the [owner reviews](https://www.amazon.com/Cuisinart-DGB-800-Burr-Grind-and-Brew/product-reviews/B079NM2ZYN/?tag=kitchenpot-20) to see how it holds up over years.
+**Who should buy it:** Coffee drinkers who make a pot every morning and want fresh grinding without a $300 machine. It is one of the better value [kitchen appliances](/blog/coolest-kitchen-appliances-to-buy/) in this category.
 
 [Check Price on Amazon](https://www.amazon.com/Cuisinart-DGB-800-Burr-Grind-and-Brew/dp/B079NM2ZYN/?tag=kitchenpot-20)
 
@@ -375,7 +375,7 @@ Buy what you will drink in about two weeks. Keep the bag sealed at room temperat
 
 An airtight jar with a one-way valve helps if you buy in bulk. The same logic behind [airtight food storage containers](/blog/best-airtight-food-storage-containers/) applies here, just with oxygen as the enemy instead of humidity.
 
-Roast level changes how the machine behaves too. Very dark, oily beans leave residue on burrs and in the chute, which is the clog owners complain about. Medium roasts run cleaner and suit drip brewing well.
+Roast level changes how the machine behaves too. Very dark, oily beans leave residue on burrs and in the chute, which is the usual cause of clogs. Medium roasts run cleaner and suit drip brewing well.
 
 [Shop Whole Bean Coffee at Equator Coffees](https://www.awin1.com/cread.php?awinmid=86055&awinaffid=1956629&clickref=best-coffee-maker-with-a-grinder&ued=https%3A%2F%2Fwww.equatorcoffees.com%2Fcollections%2Fcoffees)
 

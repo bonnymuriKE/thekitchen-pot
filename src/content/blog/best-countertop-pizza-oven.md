@@ -37,7 +37,7 @@ A home oven usually tops out around 500°F to 550°F. Pizzeria ovens run much ho
 
 A countertop pizza oven brings that heat indoors.
 
-**The short version:** the Piezano 12-inch Electric Pizza Oven is the best for most kitchens, with an 800°F ceramic stone, separate top and bottom heat controls and a compact footprint. The Chefman adds touchscreen presets, and the Ooni Volt 2 is the premium pick. The Presto Pizzazz Plus is the easy choice for frozen pizza, and the Cuisinart CPZ-120 lets you watch through a window.
+**The short version:** the [Piezano 12-inch Electric Pizza Oven](https://www.amazon.com/PIEZANO-Crispy-Crust-Pizza-Granitestone/dp/B0CHCP9PSN/?tag=kitchenpot-20) is the best for most kitchens, with an 800°F ceramic stone, separate top and bottom heat controls and a compact footprint. The Chefman adds touchscreen presets, and the Ooni Volt 2 is the premium pick. The Presto Pizzazz Plus is the easy choice for frozen pizza, and the Cuisinart CPZ-120 lets you watch through a window.
 
 ## Our Picks at a Glance
 

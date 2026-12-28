@@ -7,7 +7,7 @@ modDate: 2026-12-28
 author: Boniface Muriuki
 image: "/images/blog/best-30-inch-gas-range-cover.webp"
 coverAlt: "Stainless steel gas range under a hood in a white kitchen"
-excerpt: "A 30-inch gas range is the standard size for most kitchens. These four picks cover a well-reviewed five-burner range with convection, a large 5.0 cu. ft. oven with a wok burner, a pro-style slide-in model and a simple four-burner range with a big oven."
+excerpt: "A 30-inch gas range is the standard size for most kitchens. These four picks cover a five-burner range with convection, a large 5.0 cu. ft. oven with a wok burner, a pro-style slide-in model and a simple four-burner range with a big oven."
 description: "The best 30-inch gas ranges: Cosmo COS-EPGR304, GASLAND RGG30503MS, Empava 30GR07 and Empava 4.8 cu. ft., plus BTUs, convection, propane, and installation."
 seo: "The best 30-inch gas ranges: Cosmo COS-EPGR304, GASLAND RGG30503MS, Empava 30GR07 and Empava 4.8 cu. ft., plus BTUs, convection, propane conversion and installation tips."
 category: Cookware Equipment
@@ -34,7 +34,7 @@ source: decap
 
 A gas range is the centerpiece of many kitchens. Cooks love the instant flame control, the visual feedback, and the way a gas burner works with any pan.
 
-**The short version:** the Cosmo COS-EPGR304 is the best 30-inch gas range for most kitchens. It has five sealed burners including an 18,000 BTU power burner, a convection oven and a long record of strong owner reviews. The GASLAND RGG30503MS has a bigger 5.0 cu. ft. oven and comes with a propane kit. The Empava 30GR07 is a pro-style pick with powerful searing burners, and the Empava 4.8 cu. ft. range suits anyone who wants a big oven and a simple four-burner cooktop.
+**The short version:** the [Cosmo COS-EPGR304](https://www.amazon.com/Cosmo-COS-EPGR304-Freestanding-Convection-Stainless/dp/B088MMCLYX/?tag=kitchenpot-20) is the best 30-inch gas range for most kitchens. It has five sealed burners including an 18,000 BTU power burner, a convection oven and a long record of dependable use. The GASLAND RGG30503MS has a bigger 5.0 cu. ft. oven and comes with a propane kit. The Empava 30GR07 is a pro-style pick with powerful searing burners, and the Empava 4.8 cu. ft. range suits anyone who wants a big oven and a simple four-burner cooktop.
 
 ## Our Picks at a Glance
 
@@ -58,7 +58,7 @@ A gas range is the centerpiece of many kitchens. Cooks love the instant flame co
 - **Fuel:** Natural gas, convertible to propane
 - **Extras:** Storage drawer, LED-lit knobs
 
-The Cosmo COS-EPGR304 is one of the best-reviewed budget-friendly gas ranges available, with hundreds of owner ratings averaging around 4.8 stars at major retailers. It gets the fundamentals right. The five sealed burners cover everything from a rolling boil on the 18,000 BTU power burner to a gentle simmer on the smallest ring. Sealed burners keep spills out of the burner box, so cleanup is easier.
+The Cosmo COS-EPGR304 is one of the strongest budget-friendly gas ranges available. It gets the fundamentals right. The five sealed burners cover everything from a rolling boil on the 18,000 BTU power burner to a gentle simmer on the smallest ring. Sealed burners keep spills out of the burner box, so cleanup is easier.
 
 The 4.5 cu. ft. oven has a convection fan that circulates hot air for more even baking and roasting. Heavy cast iron grates let you slide pots between burners, and the LED-lit knobs show at a glance which burners are on. A storage drawer underneath holds baking sheets and lids.
 
@@ -69,7 +69,6 @@ It's a freestanding range, so it slides into a standard 30-inch opening. It ship
 - Five burners with a strong power burner
 - Convection oven
 - Heavy cast iron grates
-- Strong owner reviews
 
 **What could be better:**
 
@@ -101,7 +100,6 @@ A propane conversion kit is included in the box, which is helpful for rural home
 
 **What could be better:**
 
-- Fewer owner reviews than bigger brands
 - Stock can sell out, so check availability
 
 [Check Price at GASLAND](https://www.awin1.com/cread.php?awinmid=96677&awinaffid=1956629&clickref=best-30-inch-gas-range&ued=https%3A%2F%2Fgaslandchef.com%2Fproducts%2F30-inch-gas-range-rgg30503ms)
@@ -255,7 +253,7 @@ If your kitchen can't fit a full range, [a 24-inch range](/blog/best-24-inch-ran
 
 ## Which 30-Inch Gas Range Should You Buy?
 
-The [Cosmo COS-EPGR304](https://www.amazon.com/Cosmo-COS-EPGR304-Freestanding-Convection-Stainless/dp/B088MMCLYX/?tag=kitchenpot-20) is the best 30-inch gas range for most kitchens, with five burners, convection and strong reviews. Choose the [GASLAND RGG30503MS](https://www.awin1.com/cread.php?awinmid=96677&awinaffid=1956629&clickref=best-30-inch-gas-range&ued=https%3A%2F%2Fgaslandchef.com%2Fproducts%2F30-inch-gas-range-rgg30503ms) for a bigger oven and a propane kit in the box. The [Empava 30GR07](https://www.awin1.com/cread.php?awinmid=114924&awinaffid=1956629&clickref=best-30-inch-gas-range&ued=https%3A%2F%2Fempava.com%2Fproducts%2F30-inch-4-burner-gas-range-30gr07) is the pick for serious searing and simmering, and the [Empava 4.8 Cu. Ft.](https://www.amazon.com/Empava-Gas-Range-4-8-Cu-Ft/dp/B0F241C64W/?tag=kitchenpot-20) suits cooks who want a large oven and a simple cooktop.
+The [Cosmo COS-EPGR304](https://www.amazon.com/Cosmo-COS-EPGR304-Freestanding-Convection-Stainless/dp/B088MMCLYX/?tag=kitchenpot-20) is the best 30-inch gas range for most kitchens, with five burners and convection. Choose the [GASLAND RGG30503MS](https://www.awin1.com/cread.php?awinmid=96677&awinaffid=1956629&clickref=best-30-inch-gas-range&ued=https%3A%2F%2Fgaslandchef.com%2Fproducts%2F30-inch-gas-range-rgg30503ms) for a bigger oven and a propane kit in the box. The [Empava 30GR07](https://www.awin1.com/cread.php?awinmid=114924&awinaffid=1956629&clickref=best-30-inch-gas-range&ued=https%3A%2F%2Fempava.com%2Fproducts%2F30-inch-4-burner-gas-range-30gr07) is the pick for serious searing and simmering, and the [Empava 4.8 Cu. Ft.](https://www.amazon.com/Empava-Gas-Range-4-8-Cu-Ft/dp/B0F241C64W/?tag=kitchenpot-20) suits cooks who want a large oven and a simple cooktop.
 
 ## Related Guides
 

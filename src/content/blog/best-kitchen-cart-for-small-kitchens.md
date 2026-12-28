@@ -213,7 +213,7 @@ The leaf adds about 11.75 inches of depth when raised. That is enough room for k
 
 Storage is where it beats every other cart here. Three deep drawers sit above a cabinet that is about 27.5 inches wide inside. A towel bar and spice rack hang on the ends. In a kitchen with few cabinets, this cart can do the job of a base cabinet. Our guide to [organizing a small kitchen without cabinets](/blog/organize-a-small-kitchen-without-cabinets/) shows how to plan for that.
 
-Assembly takes a while. Owners often mention one to three hours, with lots of parts. At 118 pounds, it rolls best on hard floors.
+Assembly takes a while. Expect one to three hours, with lots of parts. At 118 pounds, it rolls best on hard floors.
 
 **What we like:**
 

@@ -60,7 +60,7 @@ A regular cutting board is a flat slab you have to carry to the pan and tilt, an
 
 The Chop2Pot is the original folding cutting board, and it's still the one to beat. Laid flat, it's a normal cutting board with non-slip feet that keep it steady on the counter. Squeeze the handle and both sides fold up, turning it into a chute. Chopped onions, garlic or herbs slide straight into the pan, and scraps go neatly into the bin.
 
-The medium size is right for small kitchens. It's big enough for an onion, a pepper or a couple of chicken breasts, but small enough to fit in a drawer or slot beside the stove. The textured surface stops food from sliding, and the plastic is gentle on knife edges. It's one of the best-selling folding boards on Amazon.
+The medium size is right for small kitchens. It's big enough for an onion, a pepper or a couple of chicken breasts, but small enough to fit in a drawer or slot beside the stove. The textured surface stops food from sliding, and the plastic is gentle on knife edges. It's the original folding board design.
 
 The surface will mark with use, which is normal for plastic. Replace it when deep grooves build up, because grooves hold bacteria.
 
@@ -160,7 +160,7 @@ For more gear ideas, see [camp kitchen box ideas](/blog/camp-kitchen-box-ideas/)
 
 We looked for boards that save space in two ways: by folding to transfer food without spills, or by collapsing flat when not in use. Every pick had to be stable while cutting, easy to clean and made from a material that's kind to knives.
 
-Our Best Overall rule is at least 4.3 stars from at least 500 Amazon ratings, from a product people buy regularly. Folding boards are a smaller category than standard boards, and Amazon splits the Chop2Pot's ratings across many sizes and colors. We chose it because it's the original design, has sold steadily for years, and ranks among the best-selling cutting boards on Amazon. We left out cheap folding boards with weak hinges, and glass or metal boards that dull knives.
+Folding boards are a smaller category than standard boards. We chose it because it's the original design and has proven itself in kitchens for years. We left out cheap folding boards with weak hinges, and glass or metal boards that dull knives.
 
 ## Folding vs Collapsible: What's the Difference?
 

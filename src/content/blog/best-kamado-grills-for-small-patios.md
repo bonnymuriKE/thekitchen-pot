@@ -38,7 +38,7 @@ A kamado grill is an egg-shaped charcoal cooker with thick, insulated walls. It 
 
 For small patios, kamados have another advantage: they're compact. A small kamado takes up less room than a kettle grill and far less than an offset smoker.
 
-**The short version:** the [Char-Griller AKORN Jr. Kamado](https://www.amazon.com/Char-Griller-E86714-Kamado-Portable-Charcoal/dp/B08GTTMZ41/?tag=kitchenpot-20) is the best kamado for most small patios. It's light enough to carry, affordable, and rated 4.6 stars by thousands of owners. If you want a ceramic kamado that will last for decades, choose the Kamado Joe Jr.
+**The short version:** the [Char-Griller AKORN Jr. Kamado](https://www.amazon.com/Char-Griller-E86714-Kamado-Portable-Charcoal/dp/B08GTTMZ41/?tag=kitchenpot-20) is the best kamado for most small patios. It's light enough to carry and affordable. If you want a ceramic kamado that will last for decades, choose the Kamado Joe Jr.
 
 ## Our Picks at a Glance
 
@@ -58,7 +58,6 @@ For small patios, kamados have another advantage: they're compact. A small kamad
 - **Material:** Triple-wall insulated steel
 - **Grate:** Cast iron
 - **Size:** About 20 x 20 x 26 inches, about 33 pounds
-- **Rating:** 4.6 stars from thousands of ratings
 
 The AKORN Jr. brings kamado cooking to a small space at a fraction of the price of ceramic. Instead of thick ceramic, it uses three layers of insulated steel. That holds heat well, uses little charcoal, and keeps the weight down to about 33 pounds.
 
@@ -89,7 +88,6 @@ Because it's steel, it will rust if left uncovered in the rain. A cover is a mus
 - **Grate:** 304 stainless steel
 - **Includes:** Cast iron stand, heat deflector, ash tool, built-in thermometer
 - **Temperature range:** About 225°F to 750°F
-- **Rating:** 4.7 stars from more than 700 ratings
 
 The Kamado Joe Jr. is a true ceramic kamado in a small size. Thick ceramic walls hold heat for hours and barely react to wind or cold, so temperature control is excellent. Once set, it can hold a low smoke for most of a day on one load of charcoal.
 
@@ -280,7 +278,7 @@ If you enjoy the process of cooking outdoors, and you like smoked food as much a
 
 ## How We Chose
 
-We compared kamado grills on size, weight, material, heat retention, included accessories, value and verified owner ratings. We favored grills that are regularly bought and well reviewed, and kept to models that fit a small patio or deck. For the best overall pick, we required at least 4.3 stars from at least 500 ratings.
+We compared kamado grills on size, weight, material, heat retention, included accessories, value and how well they hold up over time. We kept to models that fit a small patio or deck.
 
 ## Which Kamado Grill Should You Buy?
 

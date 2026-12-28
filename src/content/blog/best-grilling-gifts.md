@@ -36,7 +36,7 @@ Grillers are easy to shop for once you know what they'll actually use. The best 
 
 We've picked eight gifts across every budget, from stocking stuffers to a real treat.
 
-**The short version:** the MEATER Plus wireless thermometer is the best overall grilling gift, letting the cook watch the temperature from a phone. For something they'll use up and enjoy, a Grill Masters Club gift subscription sends BBQ rubs and sauces through the year. Under $40, the ThermoPop 2 instant-read thermometer is a gift every griller needs.
+**The short version:** the MEATER Plus wireless thermometer is the best overall grilling gift, letting the cook watch the temperature from a phone. For something they'll use up and enjoy, a [Grill Masters Club gift subscription](https://www.awin1.com/cread.php?awinmid=81261&awinaffid=1956629&clickref=best-grilling-gifts&ued=https%3A%2F%2Fgrillmastersclub.com%2Fproducts%2Fgive-the-gift-of-bbq) sends BBQ rubs and sauces through the year. Under $40, the ThermoPop 2 instant-read thermometer is a gift every griller needs.
 
 ## Our Picks at a Glance
 
@@ -310,7 +310,7 @@ Give something consumable: rubs, sauces or a subscription box. Check out the [Gr
 
 ### Think About What They Cook
 
-Burger and steak grillers love a thermometer and a griddle. Smoker owners love probes, gloves and claws. Someone who grills veggies and fish might prefer a grill basket or new rubs.
+Burger and steak grillers love a thermometer and a griddle. Anyone with a smoker will use probes, gloves and claws. Someone who grills veggies and fish might prefer a grill basket or new rubs.
 
 ### Look at Their Grill
 

@@ -359,7 +359,7 @@ Wood looks warm and suits most rooms. Metal is the toughest and easiest to wipe.
 
 ## Small-Space Seating Mistakes to Avoid
 
-Owners often mention the same regrets after buying counter stools for a small kitchen.
+The same regrets come up again and again after buying counter stools for a small kitchen.
 
 1. **Buying bar stools for a counter.** A 30-inch seat at a 36-inch counter jams your knees. Check the seat height, not the product name.
 2. **Ignoring the apron.** A drawer or trim under the overhang can steal 3 inches of thigh room.

@@ -34,7 +34,7 @@ source: decap
 
 For apartment cooks, a grill pan is often the only way to grill at all. It sits on the stovetop, heats up fast and turns out real sear marks on steak, chicken, fish and vegetables.
 
-**The short version:** the [Lodge 10.5-Inch Square Cast Iron Grill Pan](https://www.amazon.com/Lodge-Square-Pre-seasoned-Draining-Grilling/dp/B0000CF66W/?tag=kitchenpot-20) is the grill pan most kitchens should buy. It's affordable, holds heat beautifully, works on every cooktop and has tens of thousands of strong ratings. For easier cleanup, a nonstick grill pan is lighter and quicker to wash.
+**The short version:** the [Lodge 10.5-Inch Square Cast Iron Grill Pan](https://www.amazon.com/Lodge-Square-Pre-seasoned-Draining-Grilling/dp/B0000CF66W/?tag=kitchenpot-20) is the grill pan most kitchens should buy. It's affordable, holds heat beautifully and works on every cooktop. For easier cleanup, a nonstick grill pan is lighter and quicker to wash.
 
 ## Our Picks at a Glance
 
@@ -63,7 +63,7 @@ This is the grill pan we'd buy for almost anyone. Cast iron holds a lot of heat,
 
 The square shape gives you more cooking area than a round pan of the same size. You can fit two steaks, four chicken thighs or a tray's worth of zucchini. The pour spouts let you drain fat as you cook, and the helper handle makes the heavy pan easier to lift.
 
-It's the best-selling and best-rated grill pan on Amazon, with about 4.5 stars from more than 32,000 ratings. It's also one of the cheapest. Like all raw cast iron, it needs drying and oiling after each wash.
+It's the grill pan we'd recommend to most cooks. It's also one of the cheapest. Like all raw cast iron, it needs drying and oiling after each wash.
 
 **What we like:**
 
@@ -93,7 +93,7 @@ If cleaning cast iron ridges sounds like a chore, this is your pan. The nonstick
 
 Hard-anodized aluminum heats quickly and evenly. You won't get quite as deep a sear as cast iron, but chicken, fish and vegetables grill beautifully. Fish in particular is far less likely to stick.
 
-It has about 4.7 stars from more than 3,000 ratings. Note that this model isn't induction compatible, so pick a cast iron option if you cook on induction.
+Note that this model isn't induction compatible, so pick a cast iron option if you cook on induction.
 
 **What we like:**
 
@@ -123,7 +123,7 @@ Enameled cast iron gives you the heat of cast iron without the seasoning routine
 
 This Le Creuset grill pan heats evenly and holds heat just like raw cast iron, so the sear marks are excellent. The colorful exterior looks good enough to bring to the table. The enamel is gentler on glass-top stoves than raw iron too.
 
-It's a premium pan with a price to match, but it has about 4.7 stars from nearly 2,000 ratings and will last for many years. If you're weighing the two materials, here's our breakdown of [enameled cast iron vs cast iron](/blog/enameled-cast-iron-vs-cast-iron/).
+It's a premium pan with a price to match, but it will last for many years. If you're weighing the two materials, here's our breakdown of [enameled cast iron vs cast iron](/blog/enameled-cast-iron-vs-cast-iron/).
 
 **What we like:**
 
@@ -152,7 +152,7 @@ When you're cooking for four or more, a single square pan means cooking in batch
 
 Flip it over and the smooth side becomes a griddle for pancakes, eggs and grilled cheese. That makes it two tools in one piece of cookware, which is a big win in a small kitchen. Without handles, it also slides into a narrow cabinet or stores flat in the oven drawer.
 
-It has about 4.6 stars from more than 26,000 ratings. Note that without a lip or spouts, grease can run off the edges, so it's best for leaner foods on the grill side.
+Note that without a lip or spouts, grease can run off the edges, so it's best for leaner foods on the grill side.
 
 **What we like:**
 
@@ -160,7 +160,6 @@ It has about 4.6 stars from more than 26,000 ratings. Note that without a lip or
 - Reversible grill and griddle
 - Flat, handle-free shape stores easily
 - Works on induction and outdoors
-- Strong ratings at a low price
 
 **What could be better:**
 
@@ -171,7 +170,7 @@ It has about 4.6 stars from more than 26,000 ratings. Note that without a lip or
 
 ## How We Chose
 
-We looked for grill pans that work well on typical apartment and small-kitchen cooktops, give real sear marks and store reasonably in limited cabinets. Our Best Overall pick follows our usual rule of at least 4.3 stars from at least 500 Amazon ratings, with steady sales and no "Frequently Returned" flag. The Lodge square grill pan clears that easily.
+We looked for grill pans that work well on typical apartment and small-kitchen cooktops, give real sear marks and store reasonably in limited cabinets. Our Best Overall pick had to have a long, proven track record in real kitchens. The Lodge square grill pan clears that easily.
 
 We also wanted a range of materials, because each suits a different cook. Raw cast iron gives the best sear, nonstick cleans easily, enameled needs no seasoning, and a double-burner model handles bigger meals.
 

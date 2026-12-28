@@ -56,11 +56,11 @@ In a small apartment, cooking smells don't stay in the kitchen. Last night's fis
 - **Weight:** 13.3 pounds
 - **Extras:** air quality light, auto mode, sleep mode, app control
 
-The Winix 5510 is the newer version of the long-running 5500-2, one of the most popular air purifiers on Amazon. What makes it a strong kitchen pick is the separate carbon filter. Odors from cooking are gases, and only carbon absorbs them. A filter stage made just for odors does a better job on fish, garlic and frying oil than a thin carbon coating on a HEPA filter.
+The Winix 5510 is the newer version of the long-running 5500-2, a proven purifier for home kitchens. What makes it a strong kitchen pick is the separate carbon filter. Odors from cooking are gases, and only carbon absorbs them. A filter stage made just for odors does a better job on fish, garlic and frying oil than a thin carbon coating on a HEPA filter.
 
 The True HEPA stage catches smoke and fine grease particles, and the washable pre-filter traps larger particles and lint so the main filters last longer. Auto mode reads the air and speeds up the fan when you start cooking, then slows it down once the air clears. The PlasmaWave stage can be switched off if you'd rather not use it.
 
-It's popular and well rated: around 4.6 stars from tens of thousands of ratings, with thousands bought every month. The tower shape stands about 22.7 inches tall and fits beside a counter, a fridge or a doorway between rooms.
+The tower shape stands about 22.7 inches tall and fits beside a counter, a fridge or a doorway between rooms.
 
 **What we like:**
 
@@ -89,7 +89,7 @@ The Coway Mighty has been a favorite for years, and many owners keep theirs runn
 
 Its smoke clean air delivery rate of 233 is high for its size, which means it clears smoky air quickly in a small kitchen or living room. The compact, square body sits on the floor or a low side table. Auto and eco modes adjust the fan and pause it once the air is clean, which saves energy.
 
-The 3-year warranty is longer than most in this price range. Owners rate it around 4.6 stars across tens of thousands of ratings.
+The 3-year warranty is longer than most in this price range.
 
 **What we like:**
 
@@ -116,7 +116,7 @@ The 3-year warranty is longer than most in this price range. Owners rate it arou
 
 The Levoit Core 300 is the compact pick. Its round body is only about 8.7 inches across, so it fits on a small counter, a shelf or the floor of a studio apartment. It pulls air in all around its base, so it doesn't need to sit away from a wall on one side.
 
-The 3-in-1 filter combines a pre-filter, an H13 True HEPA filter and an activated carbon layer. That handles everyday cooking smells and light smoke well. For a studio where the kitchen and bed share one room, its quiet sleep mode means you can leave it running overnight after cooking. It's one of the best-selling air purifiers on Amazon.
+The 3-in-1 filter combines a pre-filter, an H13 True HEPA filter and an activated carbon layer. That handles everyday cooking smells and light smoke well. For a studio where the kitchen and bed share one room, its quiet sleep mode means you can leave it running overnight after cooking.
 
 The carbon layer is thinner than the Winix's, so it fills up faster in kitchens that fry or cook strong spices every day. Levoit sells a version of the filter with more carbon for heavier odors, which is worth choosing for a kitchen.
 
@@ -138,7 +138,7 @@ The carbon layer is thinner than the Winix's, so it fills up faster in kitchens 
 
 We looked for air purifiers that suit small kitchens and apartments, with three must-haves for cooking smells. First, an activated carbon or deodorization filter, because HEPA alone doesn't touch odors. Second, True HEPA filtration for smoke and grease particles. Third, a size and shape that fits a small home.
 
-For Best Overall, we required at least 4.3 stars from at least 500 Amazon ratings, plus a strong buying record. A purifier that's widely bought and kept is less likely to come back as a return. We also weighed filter costs, warranty length, noise and how easy each filter is to replace. We left out ozone generators and purifiers that rely only on ionizers, because they don't remove odors well and can add ozone to the air.
+For Best Overall, we chose a purifier with a long, proven track record in real homes. A purifier that's widely bought and kept is less likely to come back as a return. We also weighed filter costs, warranty length, noise and how easy each filter is to replace. We left out ozone generators and purifiers that rely only on ionizers, because they don't remove odors well and can add ozone to the air.
 
 ## Why HEPA Alone Doesn't Remove Smells
 
@@ -186,7 +186,7 @@ Every air purifier has an ongoing cost: replacement filters. Carbon filters usua
 
 Kitchens are hard on filters, because cooking adds grease. Vacuum or wash the pre-filter every couple of weeks if your model allows it. That stops grease from reaching the more expensive filters. When smells start lingering again, the carbon is usually full, even if the filter light hasn't come on.
 
-Buy genuine or well-reviewed replacement filters that fit properly. A filter that leaves gaps lets air slip around it unfiltered.
+Buy genuine or trusted replacement filters that fit properly. A filter that leaves gaps lets air slip around it unfiltered.
 
 ## Size and Clean Air Delivery Rate
 

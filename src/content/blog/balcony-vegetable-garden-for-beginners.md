@@ -86,7 +86,7 @@ Herbs fit beautifully alongside vegetables. Our [balcony herb garden](/blog/balc
 
 The most common beginner mistake is using pots that are too small. Small pots dry out quickly, overheat in the sun and limit root growth, so plants stay small and produce little.
 
-Fabric grow bags are a good choice for balcony vegetables. They're light, breathe well so roots don't overheat, drain freely and fold flat in winter. The [VIVOSUN 5-Gallon Grow Bags (5-Pack)](https://www.amazon.com/VIVOSUN-5-Pack-Thickened-Nonwoven-Handles/dp/B00TF9E6XE/?tag=kitchenpot-20) are the ones we'd start with. Each bag holds 5 gallons, which suits a tomato or pepper plant, and the sturdy handles let you move them as the sun shifts across the balcony. They hold a 4.6-star rating from more than 40,000 buyers. Stand them in deep saucers so water doesn't run onto the balcony below.
+Fabric grow bags are a good choice for balcony vegetables. They're light, breathe well so roots don't overheat, drain freely and fold flat in winter. The [VIVOSUN 5-Gallon Grow Bags (5-Pack)](https://www.amazon.com/VIVOSUN-5-Pack-Thickened-Nonwoven-Handles/dp/B00TF9E6XE/?tag=kitchenpot-20) are the ones we'd start with. Each bag holds 5 gallons, which suits a tomato or pepper plant, and the sturdy handles let you move them as the sun shifts across the balcony. Stand them in deep saucers so water doesn't run onto the balcony below.
 
 A rough guide to sizes:
 

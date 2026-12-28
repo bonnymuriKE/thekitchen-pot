@@ -7,7 +7,7 @@ modDate: 2026-12-29
 author: Boniface Muriuki
 image: "/images/blog/best-boning-knife-cover.webp"
 coverAlt: "Chef slicing a raw pork loin with a narrow knife on a cutting board"
-excerpt: "A boning knife's thin, narrow blade slips between meat and bone, trims fat and removes silver skin cleanly. These five picks cover a best-selling flexible Swiss knife, two HOSHANHO Japanese-steel knives, a color-coded budget option and a premium Damascus blade."
+excerpt: "A boning knife's thin, narrow blade slips between meat and bone, trims fat and removes silver skin cleanly. These five picks cover a flexible Swiss knife, two HOSHANHO Japanese-steel knives, a color-coded budget option and a premium Damascus blade."
 description: "The best boning knives: Victorinox Fibrox Pro 6-inch flexible, HOSHANHO 6-inch and 6.7-inch knives, Mercer Millennia and Shun Classic, and how to pick one."
 seo: "The best boning knives: Victorinox Fibrox Pro 6-inch flexible, HOSHANHO 6-inch and 6.7-inch boning knives, Mercer Millennia and Shun Classic, plus flexible vs stiff and how to use one."
 category: Kitchenware
@@ -34,7 +34,7 @@ source: decap
 
 Buying whole chickens and bone-in cuts saves real money, but only if you can break them down. A boning knife's narrow blade slides along the bone and leaves very little meat behind.
 
-**The short version:** the Victorinox Fibrox Pro 6-Inch Flexible Boning Knife is the best boning knife for most kitchens. It's razor sharp, comfortable and affordable, and it's the top-selling boning knife on Amazon with a 4.8-star rating from more than 7,500 reviews. For harder Japanese steel, choose the HOSHANHO 6-Inch Boning Knife or the hand-forged HOSHANHO 6.7-Inch. The Mercer Millennia 6-Inch Curved is a great budget pick in color-coded handles, and the Shun Classic 6-Inch is a premium Damascus knife.
+**The short version:** the [Victorinox Fibrox Pro 6-Inch Flexible Boning Knife](https://www.amazon.com/Victorinox-Swiss-Classic-Boning-Flexible/dp/B000QCNJ3C/?tag=kitchenpot-20) is the best boning knife for most kitchens. It's razor sharp, comfortable and affordable. For harder Japanese steel, choose the HOSHANHO 6-Inch Boning Knife or the hand-forged HOSHANHO 6.7-Inch. The Mercer Millennia 6-Inch Curved is a great budget pick in color-coded handles, and the Shun Classic 6-Inch is a premium Damascus knife.
 
 ## Our Picks at a Glance
 
@@ -58,9 +58,8 @@ Buying whole chickens and bone-in cuts saves real money, but only if you can bre
 - **Steel:** High-carbon stainless steel, made in Switzerland
 - **Handle:** Non-slip Fibrox Pro (TPE)
 - **Care:** Dishwasher-safe (hand washing recommended)
-- **Rating:** 4.8 stars from more than 7,500 ratings
 
-Victorinox's Fibrox Pro boning knife is the one you'll find in butcher shops and restaurant kitchens, and it's the top-selling boning knife on Amazon. The thin, flexible blade bends to follow the curve of a chicken thigh bone or a fish's ribs, so you get clean cuts and more meat off every bone.
+Victorinox's Fibrox Pro boning knife is the one you'll find in butcher shops and restaurant kitchens. The thin, flexible blade bends to follow the curve of a chicken thigh bone or a fish's ribs, so you get clean cuts and more meat off every bone.
 
 It comes very sharp and holds its edge well. The textured Fibrox handle stays secure even when it's slick with fat, which matters a lot with a knife this sharp. It's light, well balanced and comfortable for long butchering sessions.
 
@@ -169,7 +168,6 @@ It's not as flexible as the Victorinox, so it's less ideal for delicate fish.
 - **Steel:** VG-MAX core, 68-layer Damascus cladding, 60 to 61 HRC
 - **Edge:** 16 degrees per side
 - **Handle:** D-shaped pakkawood
-- **Rating:** 4.8 stars from about 600 ratings
 
 The Shun Classic is a handcrafted Japanese boning and fillet knife that looks as good as it cuts. Its VG-MAX core is very hard, so the edge stays keen through many sessions of trimming and filleting. The rippled Damascus cladding gives every blade a unique pattern.
 

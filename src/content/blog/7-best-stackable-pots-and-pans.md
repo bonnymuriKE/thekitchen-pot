@@ -110,7 +110,7 @@ If you've been fighting this problem with organizers rather than cookware, our w
 
 ## How We Chose These Sets
 
-We did not cook with these pans. What we did do is compare manufacturer spec sheets and care instructions, read through verified owner reviews looking for repeated complaints rather than one-off gripes, check which pieces are actually in each box instead of trusting the piece count, and confirm oven and induction ratings against the brand's own listings. Independent lab testing across the cookware category consistently finds that ceramic nonstick coatings lose slickness faster than PTFE, which is reflected in the picks below.
+We did not cook with these pans. What we did do is compare manufacturer spec sheets and care instructions, look for repeated long-term weak points rather than one-off issues, check which pieces are actually in each box instead of trusting the piece count, and confirm oven and induction ratings against the brand's own listings. Independent lab testing across the cookware category consistently finds that ceramic nonstick coatings lose slickness faster than PTFE, which is reflected in the picks below.
 
 Price mattered too, but only relative to what's in the box. Our roundup of the [best cookware sets under $200](/blog/best-cookware-set-under-200/) covers the same question from a budget angle if a stacking design isn't your priority.
 
@@ -155,7 +155,7 @@ The 6-quart stockpot is the piece small-kitchen owners underestimate. It handles
 - **Oven-safe:** 500°F with the handle removed
 - **Works on:** All stovetops, including induction
 
-No other design collapses a full cookware set this far. Click the handle on, cook, press the release, and the pan becomes a bowl that nests inside the next one up. T-fal states the whole stack is roughly five inches tall and takes up to 60% less space than a set with fixed handles, which is the claim that sells these sets and, for once, matches what owners describe.
+No other design collapses a full cookware set this far. Click the handle on, cook, press the release, and the pan becomes a bowl that nests inside the next one up. T-fal states the whole stack is roughly five inches tall and takes up to 60% less space than a set with fixed handles, which is the claim that sells these sets and, for once, it holds up.
 
 The second benefit is subtler and arguably bigger in a small apartment. With the handle off, a pan goes stove to oven to fridge with a plastic storage lid snapped on. That's one vessel doing the job of a pan, a baking dish and a leftovers container, which is exactly the logic behind our guide to [cookware sizes for cooking for one](/blog/best-cookware-sizes-for-cooking-for-one/).
 

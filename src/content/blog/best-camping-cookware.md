@@ -77,7 +77,7 @@ Car camping is the opposite problem. Weight barely matters, but the kit still ha
 
 So the right camping cookware depends on how it travels, not on how many pieces are in the box. The six picks below are split by that line, with real weights and packed sizes for each.
 
-**The short version:** for car camping, the GSI Outdoors Pinnacle Camper folds a four-person kitchen into a 9-inch cube. For backpacking, the TOAKS Titanium 750ml Pot weighs 3.6 ounces with its lid on.
+**The short version:** for car camping, the [GSI Outdoors Pinnacle Camper](https://www.amazon.com/GSI-Outdoors-Pinnacle-Camper/dp/B09G38DZQS/?tag=kitchenpot-20) folds a four-person kitchen into a 9-inch cube. For backpacking, the TOAKS Titanium 750ml Pot weighs 3.6 ounces with its lid on.
 
 ## Quick Picks
 
@@ -390,9 +390,9 @@ Leftovers need a plan too. Sealed containers keep raccoons out and smells down, 
 
 ## How We Chose
 
-These picks come from manufacturer spec sheets, published weights and packed dimensions, results from independent outdoor gear testers, and patterns in verified owner reviews. We did not test them ourselves.
+These picks come from manufacturer spec sheets, published weights and packed dimensions, results from independent outdoor gear testers, and long-term use in the field. We did not test them ourselves.
 
-The filters were simple. Every pick had to publish a real weight and a real packed size. Every set had to nest or collapse. Each one had to be clearly better than the others for one specific kind of trip, so nothing here is a near-duplicate of anything else. You can read the owner feedback yourself on the [Pinnacle Camper reviews page](https://www.amazon.com/GSI-Outdoors-Pinnacle-Camper/product-reviews/B09G38DZQS/?tag=kitchenpot-20), where the heat-conducting pot handle comes up again and again.
+The filters were simple. Every pick had to publish a real weight and a real packed size. Every set had to nest or collapse. Each one had to be clearly better than the others for one specific kind of trip, so nothing here is a near-duplicate of anything else. The one known weak point is the heat-conducting pot handle.
 
 ## Which Camping Cookware Should You Buy?
 

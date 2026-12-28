@@ -37,7 +37,7 @@ A full dish rack takes up a big piece of counter, even when it's empty. A drying
 
 The best dish drying mats keep water off the counter, dry quickly and stay fresh.
 
-**The short version:** the OXO Good Grips Large Silicone Drying Mat is the best overall. It's ribbed to lift dishes off the water, hygienic and dishwasher safe. Choose the S&T INC. microfiber mat for maximum absorbency, the Umbra UDry for a rack and mat in one, or the Dorai Dish Pad for a stone mat that dries itself.
+**The short version:** the [OXO Good Grips Large Silicone Drying Mat](https://www.amazon.com/OXO-Grips-Large-Silicone-Drying/dp/B004ZLAG54/?tag=kitchenpot-20) is the best overall. It's ribbed to lift dishes off the water, hygienic and dishwasher safe. Choose the S&T INC. microfiber mat for maximum absorbency, the Umbra UDry for a rack and mat in one, or the Dorai Dish Pad for a stone mat that dries itself.
 
 ## Our Picks at a Glance
 

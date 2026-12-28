@@ -63,7 +63,7 @@ The Badger 5 is one of the most popular garbage disposals in the US, and for goo
 
 The 3-bolt Quick Lock mount is the most common mounting system, so it often replaces an older InSinkErator in minutes. A dishwasher drain connection is built in.
 
-It has tens of thousands of Amazon ratings with a high average score. Note that the standard model doesn't include a power cord. If your old disposal plugged in, buy the cord kit or choose the version with a factory-installed cord.
+It's a proven, long-standing favorite. Note that the standard model doesn't include a power cord. If your old disposal plugged in, buy the cord kit or choose the version with a factory-installed cord.
 
 **What we like:**
 
@@ -94,7 +94,7 @@ The Waste King L-8000 packs a full 1 HP motor for about the price of many 1/2 HP
 
 Sound insulation keeps it quieter than you'd expect for the power, and stainless steel grinding parts resist corrosion. The pre-installed power cord makes installation simpler if you already have an outlet under the sink.
 
-It has an enormous number of Amazon ratings with a strong average.
+It's a proven, long-standing favorite.
 
 **What we like:**
 

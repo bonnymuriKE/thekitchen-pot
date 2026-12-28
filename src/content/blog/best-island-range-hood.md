@@ -7,7 +7,7 @@ modDate: 2026-12-25
 author: Boniface Muriuki
 image: "/images/blog/best-island-range-hood-cover.webp"
 coverAlt: "Round stainless steel island hood above a stone island cooktop"
-excerpt: "An island range hood hangs from the ceiling over a cooktop in the middle of the kitchen, with no wall or cabinets to help trap smoke. These picks cover a well-rated all-rounder, a glass-canopy model, a high-power hood for heavy cooking and a 30-inch option for smaller islands."
+excerpt: "An island range hood hangs from the ceiling over a cooktop in the middle of the kitchen, with no wall or cabinets to help trap smoke. These picks cover a dependable all-rounder, a glass-canopy model, a high-power hood for heavy cooking and a 30-inch option for smaller islands."
 description: "The best island range hoods: COSMO 668ICS900, Empava 36RH09 with glass canopy, Tiesay 700 CFM and COSMO 30-inch, plus CFM sizing, ceiling heights, ducting."
 seo: "The best island range hoods: COSMO 668ICS900, Empava 36RH09, Tiesay 700 CFM and COSMO 30-inch, plus CFM sizing, ceiling height, ducting and install tips."
 category: Range Hoods
@@ -36,7 +36,7 @@ A cooktop on a kitchen island makes cooking feel social, but it's harder to vent
 
 An island range hood hangs from the ceiling and pulls that air up and out before it spreads across the room.
 
-**The short version:** the COSMO 668ICS900 is the best island range hood for most kitchens. It's a well-rated 36-inch hood with 380 CFM, quiet fan speeds, LED lights and dishwasher-safe baffle filters. Choose the Empava 36RH09 for a curved glass canopy and touch controls, the Tiesay 700 CFM for heavy frying and searing, and the COSMO 30-inch for a smaller island.
+**The short version:** the [COSMO 668ICS900](https://www.amazon.com/Cosmo-668ICS900-Permanent-Convertible-Stainless/dp/B07LCM7WV2/?tag=kitchenpot-20) is the best island range hood for most kitchens. It's a 36-inch hood with 380 CFM, quiet fan speeds, LED lights and dishwasher-safe baffle filters. Choose the Empava 36RH09 for a curved glass canopy and touch controls, the Tiesay 700 CFM for heavy frying and searing, and the COSMO 30-inch for a smaller island.
 
 ## Our Picks at a Glance
 
@@ -67,7 +67,6 @@ It comes set up for ducted use with a 6-inch round duct. If you can't vent throu
 
 **What we like:**
 
-- Well-rated, widely bought island hood
 - Quiet at low and medium speeds
 - Dishwasher-safe baffle filters
 - Glass visor keeps the look light

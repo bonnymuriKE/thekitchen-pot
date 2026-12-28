@@ -37,7 +37,7 @@ Most fridges start organized and slide into chaos within a week. Jars drift to t
 
 Clear bins fix that. They group foods into zones you can pull out like drawers, catch spills, and let you see what you have without moving everything.
 
-**The short version:** the HOOJO 8-pack is the best clear fridge bin set for most people. The bins are sturdy, slim enough to fit side by side and have built-in handles for pulling them out. For washed fruit and vegetables, the SMRCAD lidded bins with drain trays keep produce up out of the water. The SMRCAD drawer set adds a pull-out drawer. Freshmage produce keepers are best for berries, and the Simple Houseware can dispenser tidies drinks.
+**The short version:** the [HOOJO 8-pack](https://www.amazon.com/HOOJO-Refrigerator-Organizer-Bins-Organization/dp/B089LLDN39/?tag=kitchenpot-20) is the best clear fridge bin set for most people. The bins are sturdy, slim enough to fit side by side and have built-in handles for pulling them out. For washed fruit and vegetables, the SMRCAD lidded bins with drain trays keep produce up out of the water. The SMRCAD drawer set adds a pull-out drawer. Freshmage produce keepers are best for berries, and the Simple Houseware can dispenser tidies drinks.
 
 ## Our Picks at a Glance
 
@@ -66,14 +66,13 @@ These are the fridge bins most people should start with. Each one is long enough
 
 Eight identical bins make it easy to create zones: one for cheese, one for condiments, one for yogurt, one for snacks, and so on. The plastic is thick and clear, so you can see everything at a glance. They also work in the freezer, pantry and bathroom cabinets.
 
-HOOJO's set is the number one best seller in its category, with a 4.7-star average from more than 35,000 ratings and thousands bought every month. That's an unusually strong track record for a fridge organizer.
+HOOJO's set is the one we'd start with. That's an unusually strong track record for a fridge organizer.
 
 **What we like:**
 
 - Slim size fits two side by side
 - Front handles for easy pulling
 - Eight matching bins for clear zones
-- Huge number of high ratings
 
 **What could be better:**
 
@@ -93,7 +92,7 @@ If you wash produce as soon as you get home, drain trays make a big difference. 
 
 The lids keep moisture in and let the bins stack two or three high, which is a big help in a fridge with tall shelves. Two sizes cover everything from a bag of baby carrots to a whole head of lettuce. The PET plastic is tougher than many cheap bins.
 
-It's Amazon's Choice for fridge bins with drain trays and sells over a thousand sets a month. The bins are hand wash only, so skip the dishwasher.
+It includes drain trays, which keep produce dry and fresh. The bins are hand wash only, so skip the dishwasher.
 
 **What we like:**
 
@@ -147,7 +146,7 @@ Berries are the fastest food in the fridge to go bad. They need to be dry and th
 
 The four sizes nest inside each other when empty and cover everything from a pint of raspberries to a large bunch of grapes or a head of lettuce. The colander lifts produce above the base, much like a drain tray. Unlike most bins, these are dishwasher safe.
 
-Freshmage is one of the most popular produce-keeper brands on Amazon, and this set is an Amazon's Choice pick with thousands sold every month.
+Freshmage is a trusted produce-keeper brand.
 
 **What we like:**
 
@@ -172,7 +171,7 @@ Freshmage is one of the most popular produce-keeper brands on Amazon, and this s
 
 Loose cans roll around and take up far more room than they should. This clear dispenser holds two layers of standard cans and has a slanted base so the next can rolls forward when you take one. You load from the back and always drink the coldest one in front.
 
-The narrow shape fits on a fridge shelf next to other bins, and the units can be stacked to hold more. They also work in the pantry for canned food. It's the number one best seller in stacking can dispensers, with thousands bought each month.
+The narrow shape fits on a fridge shelf next to other bins, and the units can be stacked to hold more. They also work in the pantry for canned food.
 
 **What we like:**
 

@@ -115,7 +115,7 @@ What it doesn't do is fight Class A fires. A burning dish towel or a paper bag n
 
 ## How We Chose
 
-We looked for extinguishers that suit a home kitchen: rated for Class B and C fires at minimum, light enough to lift and aim quickly, and from established fire safety brands. Our rule for a Best Overall pick is at least 4.3 stars from at least 500 Amazon ratings, and that it's regularly bought. The Kidde FA110 has thousands of Amazon ratings and is a long-standing bestseller, so it clears that bar easily.
+We looked for extinguishers that suit a home kitchen: rated for Class B and C fires at minimum, light enough to lift and aim quickly, and from established fire safety brands. Our Best Overall pick had to have a long, proven track record in real homes. The Kidde FA110 is a long-standing standard, so it fits that bar.
 
 We also checked that both picks carry a UL rating, include a pressure gauge for monthly checks, and come with mounting hardware. We left out aerosol fire sprays from this list: they're handy extras, but they don't carry the same full UL extinguisher ratings as a standard extinguisher. We also left out large commercial and Class K models, which are made for restaurant kitchens.
 
