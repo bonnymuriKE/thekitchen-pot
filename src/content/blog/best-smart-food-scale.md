@@ -37,13 +37,13 @@ Guessing portion sizes is where most calorie tracking falls apart. A "tablespoon
 
 A smart food scale takes the guessing out. You weigh the food, pick it from a list, and the scale or app works out the nutrition for that exact amount.
 
-**The short version:** The [Etekcity Smart Nutrition Scale](https://www.amazon.com/Etekcity-Digital-Kitchen-Stainless-Cooking/dp/B0CXQ5DVS1/?tag=kitchenpot-20) is the best smart food scale for most people. It connects to a free app with a large food database, tracks 19 nutrients and has a barcode scanner. If you do not want to use your phone at all, the [Greater Goods Perfect Portions Nutrition Scale](https://www.amazon.com/Greater-Goods-Perfect-Portions-Scale/dp/B0BV7KPBXH/?tag=kitchenpot-20) stores nutrition facts for about 2,000 foods right on the scale.
+**The short version:** The [Etekcity Smart Nutrition Scale](https://www.amazon.com/Etekcity-Kitchen-Nutritional-Calculator-Tracking/dp/B07FCZSC41/?tag=kitchenpot-20) is the best smart food scale for most people. It connects to a free app with a large food database, tracks 19 nutrients and has a barcode scanner. If you do not want to use your phone at all, the [Greater Goods Perfect Portions Nutrition Scale](https://www.amazon.com/Greater-Goods-Perfect-Portions-Scale/dp/B0BV7KPBXH/?tag=kitchenpot-20) stores nutrition facts for about 2,000 foods right on the scale.
 
 A food scale is also handy for everyday cooking. Weighing ingredients makes baking more consistent and helps you [scale down recipes for one](/blog/scale-down-recipes-for-one/) without guesswork.
 
 ## Our Picks at a Glance
 
-- **Best overall:** [Etekcity Smart Nutrition Scale](https://www.amazon.com/Etekcity-Digital-Kitchen-Stainless-Cooking/dp/B0CXQ5DVS1/?tag=kitchenpot-20)
+- **Best overall:** [Etekcity Smart Nutrition Scale](https://www.amazon.com/Etekcity-Kitchen-Nutritional-Calculator-Tracking/dp/B07FCZSC41/?tag=kitchenpot-20)
 - **Best value:** [RENPHO Smart Food Scale](https://www.amazon.com/RENPHO-Food-Scale/dp/B0BJP4PH1L/?tag=kitchenpot-20)
 - **Best without an app:** [Greater Goods Perfect Portions Nutrition Scale](https://www.amazon.com/Greater-Goods-Perfect-Portions-Scale/dp/B0BV7KPBXH/?tag=kitchenpot-20)
 - **Best rechargeable:** [Cosori Smart Food Scale](https://www.amazon.com/COSORI-Digital-Kitchen-Nutritional-Calculator/dp/B0FPDP8B1V/?tag=kitchenpot-20)
@@ -79,7 +79,7 @@ There are two kinds of nutrition scales. It helps to know which you want before 
 
 We focused on scales with a working nutrition feature, accurate 1-gram weighing and a free app or no app needed. We compared maker specs and looked for weak points such as app problems, connection drops and battery life. We favored brands with a long track record and apps that are still supported.
 
-## 1. [Etekcity Smart Nutrition Scale](https://www.amazon.com/Etekcity-Digital-Kitchen-Stainless-Cooking/dp/B0CXQ5DVS1/?tag=kitchenpot-20): Best Overall
+## 1. [Etekcity Smart Nutrition Scale](https://www.amazon.com/Etekcity-Kitchen-Nutritional-Calculator-Tracking/dp/B07FCZSC41/?tag=kitchenpot-20): Best Overall
 
 - **Capacity:** 11 lb, in 1-gram steps
 - **App:** Free VeSync app, tracks 19 nutrients
@@ -109,7 +109,7 @@ The scale is slim, with a brushed stainless steel top that wipes clean. It runs 
 
 **Who should buy it:** Anyone who wants detailed nutrition tracking with as little typing as possible. It suits people following a [meal prep plan for one](/blog/easy-meal-prep-ideas-for-one-person-in-a-small-kitchen/) or tracking macros for fitness.
 
-[Check Price on Amazon](https://www.amazon.com/Etekcity-Digital-Kitchen-Stainless-Cooking/dp/B0CXQ5DVS1/?tag=kitchenpot-20)
+[Check Price on Amazon](https://www.amazon.com/Etekcity-Kitchen-Nutritional-Calculator-Tracking/dp/B07FCZSC41/?tag=kitchenpot-20)
 
 ## 2. [RENPHO Smart Food Scale](https://www.amazon.com/RENPHO-Food-Scale/dp/B0BJP4PH1L/?tag=kitchenpot-20): Best Value
 
@@ -289,7 +289,7 @@ If you are building a kitchen around simple, healthy cooking, see our list of [s
 
 ## Which Smart Food Scale Should You Buy?
 
-For most people, the [Etekcity Smart Nutrition Scale](https://www.amazon.com/Etekcity-Digital-Kitchen-Stainless-Cooking/dp/B0CXQ5DVS1/?tag=kitchenpot-20) is the best balance of features, database size and price. On a tighter budget, the [RENPHO Smart Food Scale](https://www.amazon.com/RENPHO-Food-Scale/dp/B0BJP4PH1L/?tag=kitchenpot-20) is a strong value with a bigger capacity.
+For most people, the [Etekcity Smart Nutrition Scale](https://www.amazon.com/Etekcity-Kitchen-Nutritional-Calculator-Tracking/dp/B07FCZSC41/?tag=kitchenpot-20) is the best balance of features, database size and price. On a tighter budget, the [RENPHO Smart Food Scale](https://www.amazon.com/RENPHO-Food-Scale/dp/B0BJP4PH1L/?tag=kitchenpot-20) is a strong value with a bigger capacity.
 
 If you want nutrition facts without a phone, choose the [Greater Goods Perfect Portions](https://www.amazon.com/Greater-Goods-Perfect-Portions-Scale/dp/B0BV7KPBXH/?tag=kitchenpot-20). For a rechargeable scale with AI food scan, choose the [Cosori Smart Food Scale](https://www.amazon.com/COSORI-Digital-Kitchen-Nutritional-Calculator/dp/B0FPDP8B1V/?tag=kitchenpot-20).
 
