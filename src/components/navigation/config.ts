@@ -9,6 +9,7 @@ export const navigationLinks = Object.freeze([
       { href: "/blog/tag/eco-friendly-appliances/", text: "Eco-Friendly Appliances" },
       { href: "/blog/tag/small-space-bakeware/", text: "Small-Space Bakeware" },
       { href: "/blog/tag/balcony-patio-grilling/", text: "Balcony & Patio Grilling" },
+      { href: "/tools/kitchen-energy-savings-calculator/", text: "Kitchen Energy Calculator" },
     ],
   },
   {

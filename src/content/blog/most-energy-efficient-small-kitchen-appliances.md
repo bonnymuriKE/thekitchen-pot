@@ -339,6 +339,8 @@ To estimate cost, use this formula: watts x hours ÷ 1,000 = kWh. Then multiply 
 
 For example, a 900-watt air fryer running for 20 minutes uses 0.3 kWh. At 17 cents per kWh, that costs about 5 cents.
 
+The [kitchen energy savings calculator](/tools/kitchen-energy-savings-calculator/) runs this math for common swaps, such as oven to air fryer. It also shows how long each appliance takes to pay for itself.
+
 ## Standby Power: The Hidden Drain
 
 Many kitchen appliances draw power even when switched off. Clocks, displays, chargers and warming plates all count.

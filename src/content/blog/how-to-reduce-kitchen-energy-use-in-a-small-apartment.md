@@ -83,6 +83,8 @@ Cooking a single potato in a full-size oven means heating a large box of air for
 * Use a microwave or toaster oven for reheating and small meals.
 * If you're cooking for one or two people regularly, consider whether a compact appliance could replace your full-size one for daily use.
 
+To see what a switch would save on your own bill, try the [kitchen energy savings calculator](/tools/kitchen-energy-savings-calculator/). Enter your electricity price and how often you cook, and it shows the yearly saving and payback time.
+
 ## Reduce Preheating and Door-Opening Habits
 
 Every time you open an oven or air fryer door mid-cook, heat escapes and the appliance has to work to recover it. A few habits help:

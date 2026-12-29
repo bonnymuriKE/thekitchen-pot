@@ -185,7 +185,7 @@ For occasional use, like baking once a week, the cost difference matters far les
 
 ## Calculate Your Own Exact Cost
 
-The figures in this guide use national averages, but your own numbers take just a minute to work out.
+The figures in this guide use national averages, but your own numbers take just a minute to work out. For a quick answer, the [kitchen energy savings calculator](/tools/kitchen-energy-savings-calculator/) does the math for you, including how many months a new air fryer takes to pay for itself.
 
 1. Find your air fryer's wattage, usually printed on a label on the bottom or back of the unit.
 2. Find your actual electricity rate on a recent utility bill, listed per kilowatt-hour.

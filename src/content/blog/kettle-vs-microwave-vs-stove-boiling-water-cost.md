@@ -193,6 +193,8 @@ The cost per boil is small, so the savings are modest but real. Say you boil abo
 - **Microwave:** roughly 4 to 5 cents a day, or about $16 a year.
 - **Electric coil stove:** roughly 3 to 4 cents a day, or about $13 a year.
 
+You can plug in your own electricity price and daily use with the [kitchen energy savings calculator](/tools/kitchen-energy-savings-calculator/).
+
 The bigger gain is time. A kettle saves several minutes per boil compared with a coil stove or microwave. Over a year, that adds up to many hours of waiting.
 
 ## Does Water Temperature at the Start Matter?
