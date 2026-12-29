@@ -1,0 +1,287 @@
+---
+import Layout from '@/layouts/Layout.astro';
+
+// Each cooking job: the usual way to do it, and the cheaper-to-run swaps.
+// kwh = typical energy for one use (average draw x time, not the label's peak watts).
+// price = starting appliance price for the payback estimate; readers can change it.
+const tag = 'kitchenpot-20';
+const jobs = [
+  {
+    id: 'dinner',
+    label: 'Cooking dinner for one or two',
+    unit: 'dinners per week',
+    uses: 4,
+    current: { name: 'Full-size electric oven', kwh: 1.5 },
+    swaps: [
+      {
+        name: 'Small air fryer', kwh: 0.4, price: 40,
+        pick: 'CHEFMAN 2 Qt Mini Air Fryer',
+        url: `https://www.amazon.com/CHEFMAN-Mini-Air-Fryer-Space-Saving/dp/B0DC11YH4J/?tag=${tag}`,
+        guide: '/blog/best-small-air-fryers/', guideText: 'small air fryers compared',
+        note: 'Best for crisp foods, reheating and small portions.',
+      },
+      {
+        name: 'Convection toaster oven', kwh: 0.45, price: 250,
+        pick: 'Breville Smart Oven BOV800XL',
+        url: `https://www.amazon.com/Breville-BOV800XL-1800-Watt-Convection-Toaster/dp/B001L5TVGW/?tag=${tag}`,
+        guide: '/blog/best-small-ovens-and-toaster-ovens-for-baking-in-small-kitchens/', guideText: 'small ovens and toaster ovens compared',
+        note: 'Bakes, roasts and toasts, so it can replace the big oven most days.',
+      },
+    ],
+  },
+  {
+    id: 'stew',
+    label: 'Simmering stews, beans and soups',
+    unit: 'pots per week',
+    uses: 2,
+    current: { name: 'Electric stovetop, 2-hour simmer', kwh: 1.5 },
+    swaps: [
+      {
+        name: 'Electric pressure cooker', kwh: 0.35, price: 80,
+        pick: 'Instant Pot Duo Mini 3-Quart',
+        url: `https://www.amazon.com/Instant-Pot-Duo-Mini-3-Qt/dp/B06Y1YD5W7/?tag=${tag}`,
+        guide: '/blog/instant-pot-vs-pressure-cooker/', guideText: 'Instant Pot vs stovetop pressure cooker',
+        note: 'Cuts a two-hour simmer to well under an hour.',
+      },
+      {
+        name: 'Small slow cooker', kwh: 1.0, price: 25,
+        pick: 'Crock-Pot 3-Quart Manual Slow Cooker',
+        url: `https://www.amazon.com/Crock-Pot-SCR300-SS-3-Quart-Manual-Cooker/dp/B003UCG8II/?tag=${tag}`,
+        guide: '/blog/best-small-slow-cooker/', guideText: 'small slow cookers compared',
+        note: 'Runs for hours on very little power while you are out.',
+      },
+      {
+        name: 'Thermal cooker (retained heat)', kwh: 0.35, price: 100,
+        pick: '', url: '', guide: '', guideText: '',
+        note: 'Boil for 15 minutes on the stove, then the insulated pot keeps cooking with no power.',
+      },
+    ],
+  },
+  {
+    id: 'water',
+    label: 'Boiling water for tea, coffee and pasta',
+    unit: 'liters boiled per week',
+    uses: 14,
+    current: { name: 'Pot on an electric stovetop', kwh: 0.17 },
+    swaps: [
+      {
+        name: 'Electric kettle', kwh: 0.11, price: 90,
+        pick: 'Cuisinart PerfecTemp CPK-17P1',
+        url: `https://www.amazon.com/Cuisinart-Electric-Kettle-Heating-Presets/dp/B003KYSLNQ/?tag=${tag}`,
+        guide: '/blog/kettle-vs-microwave-vs-stove-boiling-water-cost/', guideText: 'kettle vs microwave vs stove costs',
+        note: 'Heats water faster and loses less heat to the air.',
+      },
+    ],
+  },
+  {
+    id: 'stovetop',
+    label: 'Everyday stovetop cooking',
+    unit: 'meals per week',
+    uses: 10,
+    current: { name: 'Electric coil or radiant burner', kwh: 0.5 },
+    swaps: [
+      {
+        name: 'Portable induction cooktop', kwh: 0.38, price: 70,
+        pick: 'Duxtop 9600LS Induction Cooktop',
+        url: `https://www.amazon.com/Duxtop-9600LS-portable-induction-burner/dp/B01FLR0ET8/?tag=${tag}`,
+        guide: '/blog/best-induction-cooktop-for-the-money/', guideText: 'induction cooktops compared',
+        note: 'Heats the pan directly, so less heat is wasted. Needs magnetic pans.',
+      },
+    ],
+  },
+];
+
+const title = 'Kitchen Energy Savings Calculator: Is Switching Appliances Worth It?';
+const description = 'See what you would save a year by cooking with an air fryer, pressure cooker, kettle or induction plate instead of your oven or stove, and how fast it pays off.';
+---
+
+<Layout title={title} description={description} robots="index, follow">
+  <main class="kp container mx-auto px-4 py-12">
+    <header class="kp-head">
+      <h1>Kitchen Energy Savings Calculator</h1>
+      <p class="kp-sub">Is switching appliances worth it?</p>
+      <p>
+        Pick a cooking job, tell us how often you do it and what you pay for electricity. You will see what
+        your current way of cooking costs each year, what a smaller appliance would cost instead, and how many
+        months it takes for the new appliance to pay for itself.
+      </p>
+    </header>
+
+    <section class="kp-panel" aria-label="Your details">
+      <div class="kp-field">
+        <label for="kp-job">Cooking job</label>
+        <select id="kp-job">
+          {jobs.map((j) => <option value={j.id}>{j.label}</option>)}
+        </select>
+      </div>
+      <div class="kp-field">
+        <label for="kp-uses" id="kp-uses-label">How often</label>
+        <input id="kp-uses" type="number" min="0" step="1" inputmode="numeric" />
+      </div>
+      <div class="kp-field">
+        <label for="kp-rate">Electricity price per kWh</label>
+        <div class="kp-row">
+          <select id="kp-cur" aria-label="Currency">
+            <option value="$">$</option>
+            <option value="KSh ">KSh</option>
+            <option value="£">£</option>
+            <option value="€">€</option>
+            <option value="R ">R</option>
+            <option value="₹">₹</option>
+          </select>
+          <input id="kp-rate" type="number" min="0" step="0.01" value="0.17" inputmode="decimal" />
+        </div>
+      </div>
+      <p class="kp-hint">Your price per kWh is printed on your electricity bill. Use the full price, including per-kWh fees.</p>
+    </section>
+
+    <section class="kp-now" aria-live="polite">
+      <span>Right now: <strong id="kp-cur-name"></strong></span>
+      <span>costs you about <strong id="kp-cur-cost"></strong> a year</span>
+    </section>
+
+    <section id="kp-cards" class="kp-cards" aria-live="polite"></section>
+
+    <p class="kp-hint">
+      Figures are estimates based on typical energy use for each appliance. Your own numbers depend on the model,
+      the food and how you cook. To get closer, change the appliance price on any card to the price you would pay.
+    </p>
+
+    <section class="kp-body">
+      <h2>How the savings are worked out</h2>
+      <p>
+        Every appliance uses a certain amount of energy, measured in kilowatt-hours (kWh), each time it does a job.
+        A full oven uses about 1.5 kWh to preheat and cook a simple dinner. A small air fryer cooks the same portion
+        for about 0.4 kWh, because it heats a much smaller space and cooks faster. The calculator multiplies that
+        difference by how often you cook, 52 weeks a year, and your electricity price. Payback is the appliance
+        price divided by the yearly saving.
+      </p>
+
+      <h2>When a switch is worth it</h2>
+      <p>
+        Switching pays off fastest when the old way wastes a lot of heat and you cook often. Replacing the big oven
+        for weeknight dinners usually comes out on top, which matches what we found comparing
+        <a href="/blog/air-fryer-vs-oven-which-costs-less-to-run/">air fryer and oven running costs</a>. Long simmers
+        are the next big win: a pressure cooker or a thermal cooker turns two hours of stovetop power into a fraction of it.
+      </p>
+      <p>
+        Small jobs save small amounts. A kettle beats a pot on the stove, but boiling water costs so little that the
+        real reasons to buy one are speed and convenience. Induction saves a little energy on every meal, but most people
+        buy it for control and a cooler kitchen; the
+        <a href="/blog/induction-vs-gas-cooktop/">induction vs gas comparison</a> covers the full trade-off.
+      </p>
+
+      <h2>Make any appliance cheaper to run</h2>
+      <ul>
+        <li>Match the appliance to the portion. Cooking for one or two rarely needs the full oven.</li>
+        <li>Batch cook so one heat-up feeds several meals.</li>
+        <li>Only boil the water you need, and keep lids on pots.</li>
+        <li>Find more ideas in the guide to
+          <a href="/blog/how-to-reduce-kitchen-energy-use-in-a-small-apartment/">cutting kitchen energy use in a small apartment</a>
+          and the list of the
+          <a href="/blog/most-energy-efficient-small-kitchen-appliances/">most energy-efficient small kitchen appliances</a>.</li>
+      </ul>
+    </section>
+  </main>
+</Layout>
+
+<script define:vars={{ jobs }}>
+  const $ = (id) => document.getElementById(id);
+  const jobEl = $('kp-job'), usesEl = $('kp-uses'), rateEl = $('kp-rate'), curEl = $('kp-cur');
+  const prices = {}; // reader-edited prices, kept while they switch jobs
+
+  const n = (v) => { const x = parseFloat(v); return Number.isFinite(x) && x > 0 ? x : 0; };
+  const money = (s, v) => s + (v >= 100 ? Math.round(v).toLocaleString() : v.toFixed(2));
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  function payback(price, saving) {
+    if (saving <= 0) return 'No saving';
+    const months = (price / saving) * 12;
+    if (months < 1) return 'Under a month';
+    if (months > 120) return 'Over 10 years';
+    return months < 24 ? `${Math.round(months)} months` : `${(months / 12).toFixed(1)} years`;
+  }
+
+  function render(resetUses) {
+    const job = jobs.find((j) => j.id === jobEl.value);
+    if (resetUses) usesEl.value = job.uses;
+    $('kp-uses-label').textContent = `How many ${job.unit}`;
+    const s = curEl.value, rate = n(rateEl.value), yearly = n(usesEl.value) * 52;
+    const nowCost = job.current.kwh * yearly * rate;
+    $('kp-cur-name').textContent = job.current.name;
+    $('kp-cur-cost').textContent = money(s, nowCost);
+
+    $('kp-cards').innerHTML = job.swaps.map((w, i) => {
+      const key = `${job.id}-${i}`;
+      const price = prices[key] ?? w.price;
+      const newCost = w.kwh * yearly * rate;
+      const saving = nowCost - newCost;
+      const pct = nowCost > 0 ? Math.round((saving / nowCost) * 100) : 0;
+      const pick = w.url
+        ? `<p class="kp-pick">Our pick: <a href="${w.url}" rel="nofollow sponsored noopener" target="_blank">${esc(w.pick)}</a></p>
+           <div class="kp-links"><a class="kp-btn" href="${w.url}" rel="nofollow sponsored noopener" target="_blank">Check Price on Amazon</a>
+           <a class="kp-more" href="${w.guide}">See ${esc(w.guideText)}</a></div>`
+        : `<p class="kp-pick">Our full guide to thermal cookers is coming soon.</p>`;
+      return `<article class="kp-card">
+        <h3>Switch to: ${esc(w.name)}</h3>
+        <p class="kp-note">${esc(w.note)}</p>
+        <div class="kp-stats">
+          <div><span>Yearly cost</span><strong>${money(s, newCost)}</strong></div>
+          <div><span>You save</span><strong class="kp-save">${money(s, Math.max(saving, 0))}/yr</strong><em>${pct > 0 ? pct + '% less' : ''}</em></div>
+          <div><span>Pays for itself in</span><strong>${payback(price, saving)}</strong></div>
+        </div>
+        <label class="kp-price">Appliance price <span>${esc(s.trim())}</span>
+          <input type="number" min="0" step="1" value="${price}" data-key="${key}" aria-label="Price of ${esc(w.name)}" />
+        </label>
+        ${pick}
+      </article>`;
+    }).join('');
+  }
+
+  $('kp-cards').addEventListener('change', (e) => {
+    const k = e.target.dataset && e.target.dataset.key;
+    if (k) { prices[k] = n(e.target.value); render(false); }
+  });
+  jobEl.addEventListener('change', () => render(true));
+  [usesEl, rateEl].forEach((el) => el.addEventListener('input', () => render(false)));
+  curEl.addEventListener('change', () => render(false));
+  render(true);
+</script>
+
+<style is:global>
+  .kp { max-width: 960px; color: #1f2937; }
+  .kp-head h1 { font-size: 2.1rem; line-height: 1.2; font-weight: 700; }
+  .kp-sub { font-size: 1.2rem; color: #0f8f80; font-weight: 600; margin: 0.3rem 0 0.9rem; }
+  .kp-head p { line-height: 1.7; max-width: 720px; }
+  .kp-panel { margin: 2rem 0 1rem; padding: 1.25rem; border-radius: 12px; background: #eef8f6; border: 1px solid #cdebe6;
+    display: grid; grid-template-columns: 2fr 1fr 1.3fr; gap: 1rem; align-items: end; }
+  .kp-field label { display: block; font-weight: 600; margin-bottom: 0.4rem; font-size: 0.95rem; }
+  .kp-panel select, .kp-panel input { width: 100%; border: 1px solid #b7d9d3; border-radius: 8px; padding: 0.55rem 0.7rem; background: #fff; font-size: 1rem; }
+  .kp-row { display: flex; gap: 0.4rem; } .kp-row select { width: 5rem; }
+  .kp-panel .kp-hint { grid-column: 1 / -1; margin: 0; }
+  .kp-hint { font-size: 0.88rem; color: #4b5563; line-height: 1.6; margin-top: 0.75rem; }
+  .kp-now { display: flex; flex-wrap: wrap; gap: 0.4rem; font-size: 1.1rem; padding: 0.9rem 1.1rem; border-left: 4px solid #e4572e; background: #fff5f1; border-radius: 6px; }
+  .kp-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1rem; margin-top: 1rem; }
+  .kp-card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 0.6rem; }
+  .kp-card h3 { font-size: 1.15rem; font-weight: 700; }
+  .kp-note { font-size: 0.92rem; color: #4b5563; }
+  .kp-stats { display: grid; gap: 0.5rem; padding: 0.7rem 0; border-top: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0; }
+  .kp-stats div { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
+  .kp-stats span { color: #4b5563; font-size: 0.92rem; }
+  .kp-stats strong { font-variant-numeric: tabular-nums; }
+  .kp-stats em { width: 100%; text-align: right; font-style: normal; font-size: 0.82rem; color: #0f6e63; }
+  .kp-save { color: #0f6e63; font-size: 1.2rem; }
+  .kp-price { display: flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; color: #374151; }
+  .kp-price input { width: 6rem; border: 1px solid #d1d5db; border-radius: 6px; padding: 0.3rem 0.45rem; }
+  .kp-pick { font-size: 0.95rem; } .kp-pick a { color: #0f8f80; font-weight: 600; text-decoration: underline; }
+  .kp-links { display: flex; flex-direction: column; gap: 0.5rem; margin-top: auto; }
+  .kp-btn { display: block; text-align: center; background: #0f8f80; color: #fff; font-weight: 600; padding: 0.65rem; border-radius: 999px; }
+  .kp-btn:hover { background: #0c7368; }
+  .kp-more { font-size: 0.9rem; color: #0f8f80; text-decoration: underline; text-align: center; }
+  .kp-body { margin-top: 2.5rem; max-width: 760px; line-height: 1.75; }
+  .kp-body h2 { font-size: 1.45rem; font-weight: 700; margin: 2rem 0 0.75rem; }
+  .kp-body p { margin-bottom: 1rem; }
+  .kp-body ul { list-style: disc; padding-left: 1.4rem; } .kp-body li { margin-bottom: 0.5rem; }
+  .kp-body a { color: #0f8f80; text-decoration: underline; }
+  @media (max-width: 760px) { .kp-panel { grid-template-columns: 1fr; } }
+</style>
