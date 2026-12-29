@@ -170,7 +170,7 @@ All three cook beans and stews well. They differ in power use and how much atten
 | Slow cooker | Low wattage for 6 to 10 hours | All day | Yes | Very long cooks with steady heat |
 | Electric pressure cooker | About 45 minutes total | Under an hour | Yes | Speed |
 
-A [small slow cooker](/blog/best-small-slow-cooker/) holds a steady temperature for longer, which helps with very long cooks. A pressure cooker is fastest, and you can see how little power it draws in [how many watts an Instant Pot uses](/blog/how-many-watts-does-an-instant-pot-use/). The thermal cooker wins on total energy and is the only one that works in a power cut.
+A [small slow cooker](/blog/best-small-slow-cooker/) holds a steady temperature for longer, which helps with very long cooks. A pressure cooker is fastest, and you can see how little power it draws in [how many watts an Instant Pot uses](/blog/how-many-watts-does-an-instant-pot-use/). The thermal cooker wins on total energy and is the only one that works in a power cut. Enter your electricity price in the [kitchen energy savings calculator](/tools/kitchen-energy-savings-calculator/) to see the yearly saving for each option.
 
 For a wider look at low-energy swaps, see these [eco-friendly alternatives to common kitchen appliances](/blog/eco-friendly-alternatives-to-common-kitchen-appliances/) and the list of the [most energy-efficient small kitchen appliances](/blog/most-energy-efficient-small-kitchen-appliances/).
 

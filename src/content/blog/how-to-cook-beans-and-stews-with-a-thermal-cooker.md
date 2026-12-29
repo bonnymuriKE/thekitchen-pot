@@ -153,7 +153,7 @@ Leftovers need the usual care. Cool them fast, refrigerate them within 2 hours a
 
 The savings come from replacing long burner time with short burner time.
 
-Take a pot of chickpeas. On the stove, they might need 2 hours at a simmer. In a thermal cooker, they need 15 to 20 minutes of boiling, and the cooker handles the rest. That is roughly 80 to 90 percent less time with the burner on.
+Take a pot of chickpeas. On the stove, they might need 2 hours at a simmer. In a thermal cooker, they need 15 to 20 minutes of boiling, and the cooker handles the rest. That is roughly 80 to 90 percent less time with the burner on. To see what that means on your own bill, the [kitchen energy savings calculator](/tools/kitchen-energy-savings-calculator/) compares a stovetop simmer with a thermal cooker, slow cooker and pressure cooker.
 
 | Method | Stove or appliance time | Power or fuel use |
 | --- | --- | --- |
