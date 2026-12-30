@@ -10,7 +10,7 @@ coverAlt: "A woman filling a white mug with tap water from a black kitchen fauce
 excerpt: "Most pitcher and fridge filters leave fluoride in your water. These five filters remove it, from a plug-in countertop reverse osmosis unit to a tankless under-sink system and a pitcher that fits any kitchen."
 description: "The best water filters for fluoride: RKIN countertop and under-sink reverse osmosis, a hot and cold RO dispenser, a tankless Waterdrop unit, and a pitcher."
 seo: "Best water filter for fluoride: RKIN Zero Installation Purifier, RKIN Flash under-sink RO, RKIN U1-W hot and cold system, Waterdrop G3P600 tankless RO and Clearly Filtered pitcher compared."
-category: Kitchen Appliances
+category: Small Appliances
 tags:
   - best water filter for fluoride
   - fluoride water filter

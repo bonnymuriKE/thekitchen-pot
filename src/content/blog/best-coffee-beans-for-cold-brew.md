@@ -10,7 +10,7 @@ coverAlt: "A hand pouring dark coffee from a glass carafe into mason jars of mil
 excerpt: "Cold brew turns the right beans into a smooth, chocolatey concentrate with almost no bitterness. We compare six, from Equator's Fair Trade Organic Cold Brew Blend to a fruity Kenyan coffee and two coarse-ground Amazon favorites."
 description: "The best coffee beans for cold brew: Equator's organic Cold Brew Blend, a fruity chef blend, Bouchon's caramel blend, a Kenyan and two coarse-ground picks."
 seo: "Best coffee beans for cold brew: Equator Cold Brew Blend, California Soul Blend, Bouchon Blend, Kenya Mount Kirinyaga, Stone Street Cold Brew and Bizzy Organic compared."
-category: Coffee
+category: Beverages Equipment
 tags:
   - best coffee beans for cold brew
   - cold brew coffee

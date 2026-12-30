@@ -10,7 +10,7 @@ coverAlt: "A hand picking ripe red coffee cherries from a green coffee plant"
 excerpt: "Organic coffee is grown without synthetic pesticides or fertilizers, and the best beans taste as good as they're grown. We compare eight, from Equator's Regenerative Organic Peru Chirinos to chef-designed blends and Kicking Horse favorites."
 description: "The best organic coffee beans: Equator's Regenerative Organic Peru Chirinos, two chef blends, organic espresso, organic decaf, a sampler and Kicking Horse."
 seo: "Best organic coffee beans: Equator Peru Chirinos, Atelier Crenn Blend, Ethiopia Double Happiness, Boutique Crenn Espresso, Decaf Shakeout, Organic Bundle and Kicking Horse compared."
-category: Coffee
+category: Beverages Equipment
 tags:
   - best organic coffee beans
   - organic coffee

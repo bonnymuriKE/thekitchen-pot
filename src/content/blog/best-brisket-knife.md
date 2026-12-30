@@ -10,7 +10,7 @@ coverAlt: "Sliced peppery smoked brisket on a wooden board next to a long slicin
 excerpt: "After a 12-hour smoke, the knife decides whether your brisket comes off in neat slices or shredded chunks. We compare seven, from HOSHANHO's 12-inch slicer with air pockets to a 10-inch carving knife and a Victorinox classic."
 description: "The best brisket knives: HOSHANHO's 12-inch slicer with air holes, a 62 HRC Japanese brisket knife, a 10-inch carver, a two-knife BBQ set and a Victorinox."
 seo: "Best brisket knife: HOSHANHO 12-Inch Brisket Knife, HOSHANHO 12-Inch Japanese Brisket Knife, HOSHANHO HO Series Slicer, 10-Inch BBQ Carving Knife, Brisket and Fillet Set, Victorinox 12-Inch and MAIRICO 11-Inch compared."
-category: Knives
+category: Kitchenware
 tags:
   - best brisket knife
   - brisket slicing knife

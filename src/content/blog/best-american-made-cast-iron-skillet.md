@@ -10,7 +10,7 @@ coverAlt: "A black cast iron skillet toasting baguette slices on a gas stove"
 excerpt: "These six cast iron skillets are cast in the USA, from Lancaster's light, machined No. 8 to Lodge's classic 10.25-inch pan. We compare weight, surface finish and size, and explain what really makes an American skillet worth the price."
 description: "The best American-made cast iron skillets: Lancaster's light, machined No. 8, No. 10 and No. 6, plus Field Company, Stargazer and the much-loved Lodge pan."
 seo: "Best American-made cast iron skillet: Lancaster No. 8, Lancaster No. 10, Field Company No. 8, Stargazer 10.5-inch, Lodge 10.25-inch and Lancaster No. 6 compared for weight, finish and size."
-category: Cookware
+category: Pans And Pots
 tags:
   - best american made cast iron skillet
   - made in usa cast iron

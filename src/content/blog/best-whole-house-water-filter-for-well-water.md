@@ -10,7 +10,7 @@ coverAlt: "An old hand water pump over a well in a farm field at sunset"
 excerpt: "Well water often brings iron, manganese, sulfur smell and sediment into every tap. We compare seven whole house systems, from RKIN's air-injection iron filter to softener combos and budget cartridge setups from iSpring and Express Water."
 description: "The best whole house water filters for well water: RKIN's air-injection iron filter, softener and salt-free combos, a sediment pre-filter and 2 value kits."
 seo: "Best whole house water filter for well water: RKIN Sulfur Iron Manganese Filter, Salt-Based and Salt-Free Combos, Advanced Combo, Spin Down Sediment Filter, iSpring WGB32BM and Express Water compared."
-category: Water Filtration
+category: Major Appliances
 tags:
   - best whole house water filter for well water
   - well water filter

@@ -10,7 +10,7 @@ coverAlt: "A stainless steel pot over a bright blue gas flame on a burner"
 excerpt: "No natural gas line? A propane cooktop still gives you real flame cooking. We compare seven, from GASLAND's dual-fuel 30-inch with included propane nozzles to a 24-inch with griddle, a 36-inch and a portable two-burner backup."
 description: "The best propane cooktops: GASLAND's 30-inch dual-fuel model with propane nozzles, a side-knob model, a compact 24-inch, a 36-inch plus a brass-burner pro."
 seo: "Best propane cooktop: GASLAND 30-Inch 5-Burner GH2305SF, 30-Inch Side Knob, 24-Inch with Griddle, 36-Inch GH2365EF, Chef Collection Brass, ThermoMate 30-Inch and Coleman Triton compared."
-category: Cooktops
+category: Major Appliances
 tags:
   - best propane cooktop
   - propane gas cooktop

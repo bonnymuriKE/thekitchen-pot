@@ -10,7 +10,7 @@ coverAlt: "A close view of medium brown roasted coffee beans"
 excerpt: "Medium roast is the sweet spot between bright and bold: chocolate, caramel and fruit without bitterness. We compare six medium roasts, from Equator's Sunnyside Breakfast Blend to a Colombian single origin, and show how to brew them."
 description: "The best medium roast coffee beans: Equator's Sunnyside Breakfast Blend, a Colombian single origin, Equator Blend, Tigerwalk espresso, Stumptown, and more."
 seo: "Best medium roast coffee beans: Equator Sunnyside Breakfast Blend, Colombia Tierra Querida, Equator Blend, Tigerwalk Espresso, Stumptown Holler Mountain and Kicking Horse Smart Ass compared."
-category: Coffee
+category: Beverages Equipment
 tags:
   - best medium roast coffee beans
   - medium roast coffee

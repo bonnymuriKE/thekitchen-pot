@@ -10,7 +10,7 @@ coverAlt: "Rows of white wine bottles resting on wooden racks"
 excerpt: "A dual zone wine fridge keeps reds and whites at their own ideal temperatures in one appliance. We pick seven, from slim 15-inch under-counter models to a 160-bottle tower for serious collectors."
 description: "Best dual zone wine fridges: EMPAVA's 46-bottle 24-inch, a 15-inch slim, 119 and 160-bottle towers, a wine and beer fridge, plus NewAir and Kalamera picks."
 seo: "Best dual zone wine fridge: EMPAVA WC12D 46-bottle, EMPAVA WC10D 15-inch 26-bottle, EMPAVA WC14D 119-bottle, EMPAVA WC08D 160-bottle, EMPAVA BR07D wine and beer fridge, NewAir 24-inch 46-bottle and Kalamera 24-inch 46-bottle compared."
-category: Kitchen Appliances
+category: Major Appliances
 tags:
   - best dual zone wine fridge
   - dual zone wine cooler

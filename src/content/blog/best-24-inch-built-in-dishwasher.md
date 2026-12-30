@@ -10,7 +10,7 @@ coverAlt: "An open, empty built-in dishwasher with stainless steel tub and wire 
 excerpt: "A 24-inch built-in dishwasher is the standard size for most kitchens. We pick five, from EMPAVA's quiet third-rack model to Bosch, Kenmore and Midea, and explain what matters when you choose."
 description: "The best 24-inch built-in dishwashers: EMPAVA's quiet third-rack and 8-cycle models, plus Bosch 300 Series, Kenmore and Midea, and what to look for in each"
 seo: "Best 24-inch built-in dishwasher: EMPAVA 24BDW51 with third rack, EMPAVA 24BDW50 8-cycle, Bosch 300 Series SHX53CM5N, Kenmore 24-inch with third rack and Midea MDT24P3CST compared, with sizing and installation tips."
-category: Kitchen Appliances
+category: Major Appliances
 tags:
   - best 24 inch built in dishwasher
   - built-in dishwasher

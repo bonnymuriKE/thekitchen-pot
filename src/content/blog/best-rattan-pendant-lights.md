@@ -10,7 +10,7 @@ coverAlt: "A woven rattan pendant light glowing warmly against a dark ceiling"
 excerpt: "Rattan pendant lights bring soft, patterned light and natural texture to a kitchen. We compare eight, from Rowabi's handwoven Lumiere and Beatrice to a flat tiered shade for low ceilings and a wet-rated outdoor model."
 description: "The best rattan pendant lights for kitchens, islands and dinettes: handwoven Rowabi shades, a flat pick for low ceilings, a wet-rated model and value buys."
 seo: "Best rattan pendant lights: Rowabi Lumiere, Beatrice, Mazed Lace, Luminous, Sammie Tier and Outdoor Lumiere, plus Arturesthome and Mgcanyu woven pendants compared."
-category: Kitchen Decor
+category: Kitchen Lighting
 tags:
   - best rattan pendant lights
   - rattan pendant light

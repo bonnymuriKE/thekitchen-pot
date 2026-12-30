@@ -10,7 +10,7 @@ coverAlt: "Eggs and flatbread cooking on a flat cast iron griddle outdoors with 
 excerpt: "A cast iron griddle gives you a flat, even, screaming-hot surface for pancakes, tortillas, quesadillas and smash burgers. We pick six, from Lancaster's light, smooth No. 8 Griddle to a 20-inch double-burner workhorse."
 description: "The best cast iron griddles: Lancaster's No. 8, Lodge's 11-inch square and light Blacklock, 2 Victoria comals and Lodge's 20-inch Pro-Grid for two burners."
 seo: "Best cast iron griddle: Lancaster No. 8 Griddle, Lodge Chef Collection 11-Inch Square Griddle, Lodge Blacklock 11-Inch Lightweight Griddle, Victoria 10.5-Inch Comal, Victoria 12-Inch Comal and Lodge Pro-Grid Reversible compared."
-category: Cookware
+category: Pans And Pots
 tags:
   - best cast iron griddle
   - cast iron griddle

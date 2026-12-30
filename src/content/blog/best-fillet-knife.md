@@ -10,7 +10,7 @@ coverAlt: "Gloved hands filleting a fresh salmon fillet with a thin knife on a w
 excerpt: "A good fillet knife bends around bones and slides under skin, so you keep more fish and toss less waste. We compare six, from HOSHANHO's 62 HRC powder steel knife to a budget pick with a sheath, Damascus steel and two tackle-box classics."
 description: "Best fillet knives: HOSHANHO's 62 HRC powder steel blade, a budget pick with a magnetic sheath, a Damascus knife, a sandalwood pick, plus Rapala and Bubba."
 seo: "Best fillet knife: HOSHANHO 7-Inch Powder Steel, HOSHANHO 7-Inch With Sheath, HOSHANHO 7-Inch Damascus, HOSHANHO Red Sandalwood, Rapala Fish 'N Fillet 6-Inch and Bubba 7-Inch Tapered Flex compared."
-category: Knives
+category: Kitchenware
 tags:
   - best fillet knife
   - fish fillet knife

@@ -10,7 +10,7 @@ coverAlt: "A hand holding a digital probe thermometer in a stainless steel jug b
 excerpt: "The ChefsTemp Finaltouch X10 reads in under a second, survives a dunk in the sink and has a probe that swings to almost any angle. Here's how it's built, who it suits, and how it compares with the X10 Lite, the Pocket Pro and two Amazon rivals."
 description: "Our ChefsTemp Finaltouch X10 review covers its speed, accuracy, rotating probe, waterproof body and big screen, plus the X10 Lite, Pocket Pro and 2 rivals."
 seo: "ChefsTemp Finaltouch X10 review: sub-second instant-read thermometer with a 270-degree rotating probe, IP67 waterproof body and auto-rotating display, compared with the X10 Lite, Pocket Pro, ThermoPro TP19H and Lavatools Javelin PRO Duo."
-category: Kitchen Tools
+category: Kitchenware
 tags:
   - chefstemp finaltouch x10 review
   - chefstemp thermometer

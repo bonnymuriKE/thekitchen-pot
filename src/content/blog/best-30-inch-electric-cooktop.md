@@ -10,7 +10,7 @@ coverAlt: "A cook moving a frying pan on a black glass electric cooktop with ste
 excerpt: "A 30-inch electric cooktop fits the standard cutout in most kitchens and gives you a smooth glass surface that wipes clean. We compare five, from GASLAND's sync-element touch cooktop to a downdraft model for islands and an EMPAVA induction pick."
 description: "The best 30-inch electric cooktops: GASLAND's sync-element touch model, a knob-control radiant top, a downdraft model, an EMPAVA induction pick and others."
 seo: "Best 30-inch electric cooktop: GASLAND CH774BF34A, GASLAND CH77BS, GASLAND CH804BFR24A downdraft, EMPAVA IDC30 induction and Empava 30-inch radiant cooktop compared."
-category: Kitchen Appliances
+category: Major Appliances
 tags:
   - best 30 inch electric cooktop
   - 30 inch electric cooktop

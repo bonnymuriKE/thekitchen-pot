@@ -10,7 +10,7 @@ coverAlt: "A bright dining room with a black table, Windsor chairs and a linear 
 excerpt: "The right fixture over a dining table sets the mood for every meal. We pick eight, from Rowabi's three-shade linear light for long tables to soft fabric drums and two farmhouse linear chandeliers."
 description: "The best dining room light fixtures: Rowabi's 3-light linear, linen drum, cradle and iron pendants, a brass candle light and a bowl, plus two linear picks."
 seo: "Best dining room light fixtures: Rowabi Serene 3-Light, Rowabi Geometric Linen, Rowabi Lumina Cradle, Rowabi Scintilla Iron, Rowabi Linea Brass, Rowabi Orbit Bowl, Lucidce 5-Light Linear and Homebelife 5-Light Farmhouse compared."
-category: Lighting
+category: Kitchen Lighting
 tags:
   - best dining room light fixtures
   - dining room lighting

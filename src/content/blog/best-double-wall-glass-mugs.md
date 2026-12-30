@@ -10,7 +10,7 @@ coverAlt: "Two cappuccinos in double wall glass cups with warm string lights beh
 excerpt: "Double wall glass keeps coffee hot and iced drinks cold, stays cool in your hand and makes every drink look like it's floating. We pick seven, from KINTO's KRONOS cups to an amber CAST glass and two Amazon favorites."
 description: "The best double wall glass mugs: KINTO's KRONOS coffee, espresso, tea and iced tea cups, an amber CAST glass, Bodum Bistro mugs and ZWILLING Sorrento cups."
 seo: "Best double wall glass mugs: KINTO KRONOS Coffee Cup, KRONOS Espresso Cup, KRONOS Tea Cup, KRONOS Iced Tea Glass, CAST AMBER Double Wall Glass, Bodum Bistro 15 oz and ZWILLING Sorrento Latte Glass compared."
-category: Drinkware
+category: Beverages Equipment
 tags:
   - best double wall glass mugs
   - double wall coffee cups

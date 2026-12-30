@@ -10,7 +10,7 @@ coverAlt: "A black and brass swing arm wall sconce casting warm light on a gray 
 excerpt: "Wall sconces light the spots ceiling lights miss: over the sink, above open shelves and beside a breakfast nook. We pick seven, from Rowabi's brass and frosted glass sconces to raffia arm lights and two plug-in options for renters."
 description: "The best kitchen wall sconces: Rowabi's Goldie Globe, Wren Bar, Maeve dual bell, raffia Elan arm light, a Cuenco dome, and two plug-in sconces for renters."
 seo: "Best kitchen wall sconces: Rowabi Goldie Globe, Rowabi Wren Bar, Rowabi Maeve Dual-Bell, Rowabi Elan Arm, Rowabi Lyra Cone, Globe Electric 51345 Plug-In Swing Arm and Possini Euro Circles Plug-In compared."
-category: Lighting
+category: Kitchen Lighting
 tags:
   - best kitchen wall sconces
   - kitchen sconces

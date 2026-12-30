@@ -10,7 +10,7 @@ coverAlt: "A glass pot of herbal tea surrounded by small bowls of dried flowers,
 excerpt: "Buydeem's kettle cookers are glass health pots that boil water, brew tea, simmer soup and cook porridge on a timer. We compare the K2763, K2683, K123 and K32 Mini, and explain who each one suits."
 description: "Our Buydeem kettle cooker review compares the K2763, K2683, K123 and K32 Mini glass health pots for tea, soup, porridge and yogurt, and who each one suits."
 seo: "Buydeem kettle cooker review: K2763 and K2683 beverage makers with glass stew pot and infuser, K123 multi-function beverage maker and K32 Mini, compared with the Viante Alba glass tea kettle and Breville Tea Maker."
-category: Kitchen Appliances
+category: Small Appliances
 tags:
   - buydeem kettle cooker review
   - buydeem health pot

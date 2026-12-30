@@ -10,7 +10,7 @@ coverAlt: "Freshly roasted coffee beans pouring out of a drum roaster into a coo
 excerpt: "Equator Coffees has roasted in Marin County since 1995 and was the first California roaster to become a B Corp. We look at its blends, espresso, organic coffees and subscriptions, and who they suit best."
 description: "Our Equator Coffees review covers its blends, espresso, organic and single origin coffees and subscriptions, plus who the roaster suits and who it doesn't."
 seo: "Equator Coffees review: Equator Blend, Sunnyside Breakfast Blend, Tigerwalk Espresso, The French Laundry Blend, Peru Chirinos Regenerative Organic, Decaf Shakeout and subscriptions compared."
-category: Coffee
+category: Beverages Equipment
 tags:
   - equator coffee review
   - equator coffees

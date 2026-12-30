@@ -10,7 +10,7 @@ coverAlt: "A ceramic pot of white rice with a wooden paddle on a woven mat"
 excerpt: "A pressure rice cooker cooks rice hotter and faster, giving you plump, chewy grains and softer brown rice. We compare six models, from Cuckoo's coating-free twin pressure cooker to Zojirushi's Japanese pressure IH machines."
 description: "The best pressure rice cookers: Cuckoo's coating-free IH twin pressure model, a 10-cup family cooker, a value pick, a quieter model and two from Zojirushi."
 seo: "Best pressure rice cooker: Cuckoo CRP-LHTAR0609F, CRP-ST1009F, CRP-P1009S, CRP-PHTR0609F Prestige Silence, Zojirushi NP-NWC10 and Zojirushi NW-JEC10 compared."
-category: Kitchen Appliances
+category: Small Appliances
 tags:
   - best pressure rice cooker
   - pressure rice cooker

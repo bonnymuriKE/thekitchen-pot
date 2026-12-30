@@ -10,7 +10,7 @@ coverAlt: "A glass water jug with a cork lid on a kitchen counter in front of a 
 excerpt: "The RKIN Zero Installation Purifier gives you reverse osmosis water from a countertop box that plugs into the wall. No drilling, no hoses, no plumber. Here's how it works, the AlcaPure and OnliPure editions, filter costs, and who it suits."
 description: "Our RKIN Zero Installation Purifier review covers how the countertop RO filter works, the AlcaPure and OnliPure editions, filter changes, and who it suits."
 seo: "RKIN Zero Installation Purifier review: countertop reverse osmosis water filter, AlcaPure vs OnliPure editions, NSF/ANSI 58 certification, filter schedule, compared with RKIN Flash, U1-W, AquaTru Classic and ZeroWater."
-category: Kitchen Appliances
+category: Small Appliances
 tags:
   - rkin zero installation purifier review
   - countertop reverse osmosis

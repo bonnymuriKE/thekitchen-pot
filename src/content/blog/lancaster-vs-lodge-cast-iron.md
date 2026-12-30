@@ -10,7 +10,7 @@ coverAlt: "Roasted Brussels sprouts with a wooden spoon in a black cast iron ski
 excerpt: "Lancaster and Lodge both cast their skillets in the USA, but they make very different pans. We compare weight, cooking surface, seasoning, sizes and price so you know which one suits your kitchen."
 description: "Lancaster vs Lodge cast iron: we compare weight, smooth vs pebbly surfaces, seasoning, sizes and prices to help you choose the right American-made skillet."
 seo: "Lancaster vs Lodge cast iron compared: Lancaster No. 8 vs Lodge 10.25-inch, Lancaster No. 10 vs Lodge 12-inch, and Lancaster vs Lodge 5-quart Dutch ovens on weight, surface, seasoning and price."
-category: Cookware
+category: Pans And Pots
 tags:
   - lancaster vs lodge
   - lancaster cast iron

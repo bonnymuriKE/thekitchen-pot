@@ -10,7 +10,7 @@ coverAlt: "A large woven rattan chandelier hanging in a bright room"
 excerpt: "A kitchen chandelier turns the room's center into a focal point. We pick eight, from Rowabi's 26-inch woven Angelo and water hyacinth Althea to a gold sputnik for modern spaces and a flush version for low ceilings."
 description: "The best kitchen chandeliers: Rowabi's Angelo, Althea, Lotus, Ariel, Callie and Tresor in rattan, water hyacinth and metal, plus two gold sputnik fixtures."
 seo: "Best kitchen chandelier: Rowabi Angelo, Rowabi Althea, Rowabi Lotus, Rowabi Ariel, Rowabi Callie, Rowabi Tresor, RUIYEY 8-Light Sputnik and Garwarm Gold Sputnik Semi Flush compared, with sizing and hanging height tips."
-category: Lighting
+category: Kitchen Lighting
 tags:
   - best kitchen chandelier
   - kitchen chandelier

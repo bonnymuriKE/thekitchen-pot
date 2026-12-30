@@ -10,7 +10,7 @@ coverAlt: "A round white LED flush mount ceiling light with a slim profile"
 excerpt: "Flush mount lights sit close to the ceiling, so they suit low kitchens and keep the room bright and open. We compare eight, from Rowabi's low-profile brass and glass Cadenza to jute, rattan and palm fiber fixtures and two practical LED picks."
 description: "The best flush mount lights for kitchens: Rowabi's brass and glass Cadenza, jute, fabric and rattan flush mounts, a palm fiber fixture and two LED options."
 seo: "Best flush mount lights for kitchens: Rowabi Cadenza, Vela, Solace, Oceania Cone, Santa Barbara, Dreamy Palm Fibers, Lithonia FMML 13 and Hykolity 13-inch LED compared."
-category: Kitchen Decor
+category: Kitchen Lighting
 tags:
   - best flush mount lights for kitchens
   - kitchen ceiling light

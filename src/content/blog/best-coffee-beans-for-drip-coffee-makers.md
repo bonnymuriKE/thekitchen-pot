@@ -10,7 +10,7 @@ coverAlt: "Hot water dripping over coffee grounds in the filter basket of a drip
 excerpt: "The right beans turn an ordinary drip machine into a great morning pot. We pick seven, from Equator's house blend, the coffee its cafes brew by the batch, to a bright Guatemalan, a bold Bouchon Blend and two Amazon favorites."
 description: "Best coffee beans for drip coffee makers: Equator's house blend, Sunnyside, a Colombian, a light Guatemalan, Bouchon Blend, Peet's and Kicking Horse picks."
 seo: "Best coffee beans for drip coffee makers: Equator Blend, Sunnyside Breakfast Blend, Colombia Tierra Querida, Guatemala Concepción Huista, Bouchon Blend, Peet's Major Dickason's and Kicking Horse Smart Ass compared."
-category: Coffee
+category: Beverages Equipment
 tags:
   - best coffee beans for drip coffee makers
   - drip coffee beans

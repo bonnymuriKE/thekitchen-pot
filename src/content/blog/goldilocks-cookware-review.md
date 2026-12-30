@@ -10,7 +10,7 @@ coverAlt: "Spaghetti going into boiling water in a stainless steel pot on a gas 
 excerpt: "Goldilocks sells fully clad tri-ply stainless steel cookware direct, for far less than the big names. We look at the Cookware Set, the 12-inch skillet, the sauté pan, the Dutch oven and the knives, and who each one suits."
 description: "Our Goldilocks cookware review covers the tri-ply Cookware Set, Set Plus, 12-inch skillet, sauté pan, Dutch oven and knives, plus a quick look at All-Clad."
 seo: "Goldilocks cookware review: Cookware Set, Cookware Set Plus, 12-inch skillet, 3.5-quart sauté pan, 6-quart enameled Dutch oven and knife set, compared with All-Clad D3 and Cuisinart MultiClad Pro."
-category: Cookware
+category: Cookware Equipment
 tags:
   - goldilocks cookware review
   - goldilocks cookware

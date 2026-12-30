@@ -10,7 +10,7 @@ coverAlt: "A raw marbled ribeye on a plate surrounded by bowls of peppercorns, c
 excerpt: "The right steak seasoning builds a dark, savory crust and makes good beef taste even better. We pick seven, from an award-winning steak and butter blend to a coffee rub, a Chicago steakhouse classic and a Texas salt and pepper."
 description: "Best steak seasonings: an award-winning steak and butter blend, a coffee steak rub, Char Crust, Lane's 50/50 salt and pepper, a garlic butter rub and more."
 seo: "Best steak seasoning: Old Southern BBQ Steak + Butter, Rufus Teague Steak Rub, Char Crust Original Hickory Grilled, Lane's 50/50 Salt Pepper, Heath Riles Garlic Butter, Fire & Smoke Society Black & Tan and Spiceology Black Magic compared."
-category: Grilling
+category: Gas And Charcoal Grills
 tags:
   - best steak seasoning
   - steak rub

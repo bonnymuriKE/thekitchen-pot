@@ -10,7 +10,7 @@ coverAlt: "A close-up of glossy dark roasted coffee beans"
 excerpt: "Good dark roast coffee tastes rich and chocolatey, not burnt. We pick seven whole bean dark roasts, from Equator's organic French Roast to espresso blends that stand up to milk and a half-caf for afternoons."
 description: "The best dark roast coffee beans: Equator's organic French Roast, Boutique Crenn and Jaguar espressos, Bouchon, a 50/50 half-caf, Kicking Horse and Peet's."
 seo: "Best dark roast coffee beans: Equator French Roast Blend, Equator Boutique Crenn Espresso, Equator Jaguar Espresso, Equator Bouchon Blend, Equator 50/50 Blend, Kicking Horse Kick Ass and Peet's Major Dickason's compared."
-category: Coffee
+category: Beverages Equipment
 tags:
   - best dark roast coffee beans
   - dark roast coffee

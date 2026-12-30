@@ -10,7 +10,7 @@ coverAlt: "A stainless steel travel coffee mug on a wooden table by a lake"
 excerpt: "A good travel mug keeps coffee hot for your whole commute, doesn't leak in your bag and doesn't make your coffee taste like metal. We compare six, from Kinto's slim Travel Tumbler to leakproof Zojirushi and Contigo mugs and a heated Ember."
 description: "The best travel coffee mugs: Kinto's slim Travel Tumbler, a handled Day Off Tumbler, a dishwasher-safe cup, a leakproof Zojirushi, Contigo, a heated Ember."
 seo: "Best travel coffee mug: Kinto Travel Tumbler 500ml, Kinto Day Off Tumbler, Kinto To Go Tumbler 360ml, Zojirushi SM-KHE48, Contigo West Loop 3.0 and Ember Travel Mug 2+ compared."
-category: Coffee
+category: Beverages Equipment
 tags:
   - best travel coffee mug
   - travel mug

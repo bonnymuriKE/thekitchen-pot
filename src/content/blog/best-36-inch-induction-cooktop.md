@@ -10,7 +10,7 @@ coverAlt: "A built-in black induction cooktop set into a wood countertop under a
 excerpt: "A 36-inch induction cooktop gives you five zones, fast boil times and room for a griddle. We pick five, from GASLAND's matte-glass IH915BF to EMPAVA's dual-bridge model and two Amazon options."
 description: "The best 36-inch induction cooktops: GASLAND's matte IH915BF, EMPAVA's dual-bridge IDCF9 and value 36EC05, plus ThermoMate and Frigidaire, and sizing tips."
 seo: "Best 36-inch induction cooktop: GASLAND IH915BF matte glass 5-burner, EMPAVA IDCF9 dual bridge, EMPAVA 36EC05, ThermoMate 36-inch 9800W and Frigidaire FFIC3626TB compared, with cutout, power and cookware advice."
-category: Kitchen Appliances
+category: Major Appliances
 tags:
   - best 36 inch induction cooktop
   - 36 inch induction cooktop

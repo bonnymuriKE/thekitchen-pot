@@ -16,10 +16,12 @@ export const navigationLinks = Object.freeze([
     text: "Kitchen Appliances",
     children: [
       { href: "/blog/category/small-appliances/", text: "Small Appliances" },
+      { href: "/blog/category/major-appliances/", text: "Major Appliances" },
       { href: "/blog/category/beverages-equipment/", text: "Coffee & Beverage Makers" },
       { href: "/blog/category/blenders-and-juicing-equipment/", text: "Blenders & Juicers" },
       { href: "/blog/category/range-hoods/", text: "Range Hoods" },
       { href: "/blog/category/kitchenware/", text: "Kitchen Tools & Gadgets" },
+      { href: "/blog/category/kitchen-lighting/", text: "Kitchen Lighting" },
     ],
   },
   {

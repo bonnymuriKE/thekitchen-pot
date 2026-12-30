@@ -10,7 +10,7 @@ coverAlt: "Glazed barbecue ribs and grilled corn on a wooden board with small po
 excerpt: "The right BBQ sauce can turn a plain rack of ribs into something memorable. We pick seven bottles across every style, from a classic Memphis sauce to peach habanero, beer bacon maple and tangy Alabama white."
 description: "The best BBQ sauces for ribs, chicken and pulled pork: a classic Memphis sauce, beer bacon maple, peach habanero, pineapple bourbon and tart Alabama white."
 seo: "Best BBQ sauce: Sticky Fingers Original, Elijah's Xtreme Beer Bacon Maple, Kosmos Q Peach Habanero, Whiskey Bent Drunken Pineapple, Terrapin Ridge Hot Pepper Bacon, Blues Hog Original and Big Bob Gibson White Sauce compared."
-category: Grilling
+category: Gas And Charcoal Grills
 tags:
   - best bbq sauce
   - barbecue sauce
