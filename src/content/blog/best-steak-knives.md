@@ -10,7 +10,7 @@ coverAlt: "A gloved hand slicing a medium-rare steak on a white cutting board"
 excerpt: "A good steak knife glides through a ribeye instead of tearing it. We compare HOSHANHO's serrated and straight-edge sets, a HOSHANHO set with a magnetic block, and a dishwasher-safe Victorinox set, and explain which edge type suits the way you eat."
 description: "The best steak knives for home: HOSHANHO serrated and straight-edge sets, a magnetic block set and a cheap Victorinox, plus serrated vs straight explained."
 seo: "Best steak knives: HOSHANHO serrated steak knife set, HOSHANHO non-serrated set, HOSHANHO magnetic block set and Victorinox Swiss Classic compared on edge, steel and care."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best steak knives
   - steak knife set

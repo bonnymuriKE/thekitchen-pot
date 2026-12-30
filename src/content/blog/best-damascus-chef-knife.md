@@ -10,7 +10,7 @@ coverAlt: "Two Damascus steel kitchen knives with dark wooden handles on a woven
 excerpt: "A Damascus chef knife pairs a hard, sharp core with a layered pattern that's as practical as it is beautiful. We compare seven, from HOSHANHO's G10-handled 8-inch to an SG2 powder steel blade and the Shun Classic."
 description: "The best Damascus chef knives: HOSHANHO's 8-inch G10 knife, an SG2 powder steel blade, a copper Damascus pick, a gift pick, a 3-knife set and Shun Classic."
 seo: "Best Damascus chef knife: HOSHANHO 8-inch Damascus, LOONG White Tiger SG2, GENKAWA copper Damascus, Ultra-Sharp gift knife, 3-piece set, Shun Classic and KYOKU Gin compared."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best damascus chef knife
   - damascus kitchen knife

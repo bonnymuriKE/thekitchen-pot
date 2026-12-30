@@ -11,7 +11,7 @@ coverAlt: "A stainless steel gas cooktop with cast iron grates and blue flames, 
 excerpt: "Eight gas cooktops from 12 to 36 inches, compared on burner power, low simmer, grates, flame-failure safety, propane conversion and the cutout each one needs."
 description: "Find the best gas cooktop for your kitchen: 30-inch, 36-inch and compact picks compared on burner power, low simmer, grates, safety and propane conversion."
 seo: "Compare the best gas cooktop in 30-inch, 36-inch and compact sizes: BTU and simmer, sealed burners, continuous grates, flame-failure safety, LP conversion and cutouts."
-category: Cookware Equipment
+category: Major Appliances
 tags:
   - best gas cooktop
   - best gas cooktop 30 inch

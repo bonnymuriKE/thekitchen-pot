@@ -9,7 +9,7 @@ pubDate: 2020-07-13
 modDate: 2026-10-19
 image: ""
 coverAsin: B08L72P245
-category: Kitchenware
+category: Kitchen Knives
 author: Boniface Muriuki
 authorImage: ""
 coverAlt: "A chef's knife being sharpened on a guided knife sharpener next to a whetstone and a honing rod"

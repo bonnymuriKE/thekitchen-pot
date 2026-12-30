@@ -11,7 +11,7 @@ coverAlt: "A 24-inch stainless steel apartment size refrigerator with a top free
 excerpt: "A full-size fridge can eat a third of a small kitchen. These six apartment size refrigerators fit 21 to 24 inches of wall, with top freezers, bottom freezers, a counter-depth pick and one with an ice maker."
 description: "The best apartment size refrigerator fits a 21- to 24-inch gap. Compare top freezer, bottom freezer, counter-depth and ice maker models for small kitchens."
 seo: "Best apartment size refrigerator for small kitchens, condos and ADUs: 24-inch top and bottom freezer, counter-depth, ice maker and narrow 21-inch picks."
-category: Small Appliances
+category: Major Appliances
 tags:
   - best apartment size refrigerator
   - apartment size refrigerator with freezer

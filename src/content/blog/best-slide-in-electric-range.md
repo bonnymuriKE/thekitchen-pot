@@ -14,7 +14,7 @@ coverAsin: B0CNL9GW9G
 description: Compare the best slide-in electric range picks, from a $929
   steam-clean model up to induction, with real element wattages, oven sizes and
   fit measurements.
-category: Cookware Equipment
+category: Major Appliances
 tags:
   - best-slide-in-electric-range
   - electric-range

@@ -11,7 +11,7 @@ coverAlt: "A rectangular nakiri vegetable knife with a black handle"
 excerpt: "A nakiri is a flat, square-tipped Japanese knife made for vegetables. These five picks cover a sharp, affordable all-rounder, a premium Damascus blade, two well-priced Japanese-steel options and a budget knife from Japan."
 description: "The best nakiri knives for chopping vegetables, from a tough German-steel all-rounder to premium Damascus Japanese blades and a budget knife made in Japan."
 seo: "The best nakiri knives: Mercer Genesis, Shun Classic, HOSHANHO 7-inch and Damascus nakiri, and Kai Wasabi, plus how to use a nakiri and keep it sharp."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best nakiri knife
   - nakiri knife

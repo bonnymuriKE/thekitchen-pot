@@ -9,7 +9,7 @@ pubDate: 2020-07-05
 modDate: 2026-09-30
 image: ""
 coverAsin: B08QR7K2YF
-category: Small Appliances
+category: Major Appliances
 author: Boniface Muriuki
 authorImage: ""
 coverAlt: "A stainless steel side-by-side refrigerator with a water and ice dispenser in a bright kitchen"

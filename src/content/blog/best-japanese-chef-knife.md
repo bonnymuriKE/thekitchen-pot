@@ -11,7 +11,7 @@ coverAlt: "Japanese chef's knife with a Damascus steel blade and dark wooden han
 excerpt: "A gyuto is the Japanese take on the chef's knife: thinner, harder and sharper than a German blade. These five picks cover a classic Shun, a hammered Enso, a Damascus Hoshanho, a budget Kai and a premium Miyabi."
 description: "The best Japanese chef knives (gyuto): Shun Classic 8-inch, a hammered Enso HD, Hoshanho KAGE Damascus, a budget Kai Wasabi and a premium Miyabi Kaizen II."
 seo: "The best Japanese chef knives (gyuto): Shun Classic 8-inch, Enso HD hammered gyuto, Hoshanho KAGE Damascus, Kai Wasabi and Miyabi Kaizen II, plus how to choose."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best japanese chef knife
   - gyuto knife

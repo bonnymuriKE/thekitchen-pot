@@ -14,7 +14,7 @@ excerpt: Eight chef's knives that are easy to recommend, from the light
 description: The best chef's knife for most home cooks, from the cheap
   Victorinox to the MAC MTH-80, Wüsthof and Global, with help on size, steel,
   grips and sharpening.
-category: Cookware Equipment
+category: Kitchen Knives
 tags:
   - best chef's knife
   - chef's knife for home cooks

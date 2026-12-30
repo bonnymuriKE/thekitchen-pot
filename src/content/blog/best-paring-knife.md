@@ -10,7 +10,7 @@ coverAlt: "Peeled apple and a small paring knife on a wooden board"
 excerpt: "A paring knife handles the small jobs a chef's knife is too big for: peeling, coring, trimming and fine detail work. These five picks cover a classic Swiss knife, two HOSHANHO Japanese-steel knives, a colorful pair with sheaths and a forged German classic."
 description: "The best paring knives: Victorinox Swiss Classic, two HOSHANHO 3.75-inch Japanese steel knives, Kuhn Rikon Colori+ and Wüsthof Classic, and a buying guide."
 seo: "The best paring knives: Victorinox Swiss Classic, HOSHANHO 3.75-inch Japanese steel paring knives, Kuhn Rikon Colori+ with sheaths and Wüsthof Classic, plus a buying guide."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best paring knife
   - paring knife

@@ -10,7 +10,7 @@ coverAlt: "A chef slicing a fresh salmon fillet with a sharp Japanese-style knif
 excerpt: "A Japanese knife set gives you thin, sharp blades for everything from onions to sashimi. We compare six, from HOSHANHO's 9-piece magnetic block set to a Damascus wall-strip kit and Shun's made-in-Japan sets."
 description: "The best Japanese knife sets: HOSHANHO's 9-piece block set, a Damascus set on a magnetic strip, a 17-piece set, a compact set and two Shun sets from Japan."
 seo: "Best Japanese knife set: HOSHANHO 9-Piece Block, 8-Piece Damascus Magnetic Strip, 17-Piece Magnetic Block, 6-Piece Acacia Holder, Shun Premier 3-Piece and Shun Classic 6-Piece compared."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best japanese knife set
   - japanese kitchen knife set

@@ -11,7 +11,7 @@ coverAlt: "A slim white compact upright freezer with its door open, showing wire
 excerpt: "A small upright freezer stands on a footprint about the size of a kitchen chair. These seven picks run from 1.2 to 7.1 cubic feet, with garage-ready, frost-free, convertible and Energy Star options for apartments, kitchens and garages."
 description: "The best small upright freezer fits a narrow gap in your apartment, kitchen or garage. Compare frost-free, convertible, garage-ready and Energy Star picks."
 seo: "Best small upright freezer for apartments, kitchens and garages: 1.2 to 7.1 cu ft picks with garage-ready, frost-free, convertible and Energy Star options."
-category: Small Appliances
+category: Major Appliances
 tags:
   - best small upright freezer
   - small upright freezer for garage

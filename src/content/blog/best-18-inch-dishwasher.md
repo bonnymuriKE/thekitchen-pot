@@ -11,7 +11,7 @@ coverAlt: "A slim 18-inch stainless steel dishwasher with its door open beside a
 excerpt: "Six inches narrower than a standard machine, an 18-inch dishwasher still washes a day of dishes for one to three people. Here are seven slim built-in, panel-ready and portable picks, plus how to fit one."
 description: "The best 18 inch dishwasher fits small kitchens and rentals. Compare slim built-in, panel-ready and portable models by noise, capacity and install details."
 seo: "Best 18 inch dishwasher for small kitchens: Sharp SDW4523MS, panel-ready, ADA, budget built-in and portable picks compared by noise, place settings and racks."
-category: Small Appliances
+category: Major Appliances
 tags:
   - best 18 inch dishwasher
   - 18 inch dishwasher

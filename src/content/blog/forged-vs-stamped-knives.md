@@ -9,7 +9,7 @@ pubDate: 2021-01-30
 modDate: 2026-10-07
 image: ""
 coverAsin: B07H4SNQD2
-category: Kitchenware
+category: Kitchen Knives
 author: Boniface Muriuki
 authorImage: ""
 coverAlt: "A heavy forged German chef's knife with a bolster next to a lighter stamped chef's knife on a cutting board"

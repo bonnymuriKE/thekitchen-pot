@@ -11,7 +11,7 @@ coverAlt: "InSinkErator Badger 5 garbage disposal unit"
 excerpt: "A good garbage disposal grinds food scraps quickly, runs quietly and lasts for years. These four picks cover a reliable everyday model, a powerful 1 HP unit, a premium quiet disposal and a compact option for tight sink cabinets."
 description: "The best garbage disposals for home kitchens, from a reliable 1/2 HP model to a powerful 1 HP unit, a quiet premium pick and a compact one for small sinks."
 seo: "The best garbage disposals for home kitchens: a reliable 1/2 HP model, a powerful 1 HP unit, a quiet premium pick and a compact disposal, plus a buying guide."
-category: Small Appliances
+category: Major Appliances
 tags:
   - best garbage disposal
   - garbage disposal

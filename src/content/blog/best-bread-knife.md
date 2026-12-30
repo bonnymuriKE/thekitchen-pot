@@ -10,7 +10,7 @@ coverAlt: "Serrated bread knife slicing a rye loaf on a wooden board"
 excerpt: "A good bread knife saws through a hard crust without squashing the soft crumb inside. These five picks cover a classic 10-inch knife, a thin Japanese slicer, an offset knife for sandwiches and two HOSHANHO knives in Japanese and Damascus steel."
 description: "The best bread knives: Mercer Millennia 10-inch, Tojiro Bread Slicer, Mercer offset, HOSHANHO high-carbon and Damascus knives, plus slicing and knife care."
 seo: "The best bread knives: Mercer Millennia 10-inch, Tojiro Bread Slicer, Mercer offset bread knife and HOSHANHO high-carbon and Damascus bread knives, plus a buying guide."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best bread knife
   - sourdough bread knife

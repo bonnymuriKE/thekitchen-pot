@@ -11,7 +11,7 @@ coverAlt: "A stainless steel 24-inch wall oven built into a narrow cabinet colum
 excerpt: "A 24-inch wall oven gives a condo, ADU or narrow galley a real built-in oven without a full-size range. Here are the electric and gas models worth buying, plus how to check fit, power and pan size first."
 description: "The best 24 inch wall oven picks for small kitchens, condos and ADUs: electric, gas and 120V plug-in models compared on capacity, cutouts and power supply."
 seo: "Best 24 inch wall oven for small kitchens: electric, gas and 120V plug-in picks, with capacity, cutout sizes, power needs, convection and air fry compared."
-category: Small Appliances
+category: Major Appliances
 tags:
   - best 24 inch wall oven
   - 24 inch wall oven electric

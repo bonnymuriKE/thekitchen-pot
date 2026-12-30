@@ -14,7 +14,7 @@ coverAsin: B000YMURSE
 description: A frank Wusthof knives review covering Classic, Classic Ikon,
   Gourmet and Pro, the steel and hardness Wusthof publishes, plus where the
   price does pay off.
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - wusthof-knives-review
   - german-kitchen-knives

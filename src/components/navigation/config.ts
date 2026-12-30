@@ -29,6 +29,7 @@ export const navigationLinks = Object.freeze([
     children: [
       { href: "/blog/category/cookware-equipment/", text: "Cookware Sets & Reviews" },
       { href: "/blog/category/pans-and-pots/", text: "Pots & Pans" },
+      { href: "/blog/category/kitchen-knives/", text: "Kitchen Knives" },
       { href: "/blog/category/bakeware/", text: "Bakeware" },
       { href: "/blog/category/gas-and-charcoal-grills/", text: "Grills & Outdoor Cooking" },
     ],

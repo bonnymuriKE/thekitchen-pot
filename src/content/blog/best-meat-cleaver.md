@@ -10,7 +10,7 @@ coverAlt: "A man running a black-bladed cleaver along a honing steel"
 excerpt: "A good meat cleaver splits chicken backs, chops ribs and cracks bones without chipping. We compare six cleavers, from HOSHANHO's dual-edge heavy chopper to classic German and Swiss workhorses, and explain how to use one safely."
 description: "The best meat cleavers for bones and ribs: a HOSHANHO dual-edge heavy cleaver, a Chinese powder-steel chopper, a slicer, a BBQ set, Wüsthof and Victorinox."
 seo: "Best meat cleaver: HOSHANHO 6-inch Heavy Duty Cleaver, 7-inch Chinese Cleaver Powder Steel, 7-inch Meat Cleaver, 3-Piece Butcher Set, Wüsthof Classic 6-inch and Victorinox Fibrox Pro 7-inch compared."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best meat cleaver
   - bone cleaver

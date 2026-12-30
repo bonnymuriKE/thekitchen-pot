@@ -10,7 +10,7 @@ coverAlt: "Stainless steel wall oven built into cabinets below a microwave"
 excerpt: "A 30-inch single wall oven gives you about 5 cubic feet of space, room for a big turkey and two full sheet pans, without bending down to a range. These picks cover a well-equipped all-rounder, an air fry model with steam clean, a lower-priced option and a pro-style oven."
 description: "The best 30-inch single wall ovens: GASLAND Chef ES710TS, Empava 30WO04 with air fry, GASLAND ES778TS and ZLINE WAS-30, plus cutout sizes and wiring needs."
 seo: "The best 30-inch single wall ovens: GASLAND Chef ES710TS, Empava 30WO04 with air fry, GASLAND ES778TS and ZLINE WAS-30, plus cutout sizes, power needs and tips."
-category: Small Appliances
+category: Major Appliances
 tags:
   - best 30 inch wall oven
   - 30 inch single wall oven

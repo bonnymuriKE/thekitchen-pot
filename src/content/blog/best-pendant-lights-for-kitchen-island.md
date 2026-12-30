@@ -10,7 +10,7 @@ coverAlt: "Three clear glass pendant lights hanging over a white kitchen island 
 excerpt: "The right pendants make an island the center of the kitchen; the wrong size makes it look cramped or empty. Here are six handcrafted Rowabi pendants, from a metal dome to woven rattan and clear glass, plus the sizing, spacing and height rules that make them work."
 description: "The best pendant lights for a kitchen island, from metal domes to rattan and glass, plus how many to hang, how big to go and how high to mount them safely."
 seo: "Best pendant lights for kitchen island: Rowabi Natalia dome, Kloe and Aurelia rattan, Lanesra glass, Giza cone and Elizabeth dome, with sizing, spacing and height rules."
-category: Kitchenware
+category: Kitchen Lighting
 tags:
   - best pendant lights for kitchen island
   - kitchen island pendant lights

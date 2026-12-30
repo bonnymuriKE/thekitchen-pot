@@ -10,7 +10,7 @@ coverAlt: "Chef slicing a raw pork loin with a narrow knife on a cutting board"
 excerpt: "A boning knife's thin, narrow blade slips between meat and bone, trims fat and removes silver skin cleanly. These five picks cover a flexible Swiss knife, two HOSHANHO Japanese-steel knives, a color-coded budget option and a premium Damascus blade."
 description: "The best boning knives: Victorinox Fibrox Pro 6-inch flexible, HOSHANHO 6-inch and 6.7-inch knives, Mercer Millennia and Shun Classic, and how to pick one."
 seo: "The best boning knives: Victorinox Fibrox Pro 6-inch flexible, HOSHANHO 6-inch and 6.7-inch boning knives, Mercer Millennia and Shun Classic, plus flexible vs stiff and how to use one."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best boning knife
   - boning knife

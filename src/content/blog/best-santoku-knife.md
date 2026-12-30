@@ -11,7 +11,7 @@ coverAlt: "A 7-inch santoku knife with a granton blade and black handle"
 excerpt: "A santoku is a short, light Japanese all-purpose knife that handles vegetables, meat and fish. These five picks cover a well-made Swiss workhorse, a premium Damascus blade, an all-steel classic, hard Japanese steel at a fair price and a compact santoku for small hands."
 description: "The best santoku knives for everyday prep: a well-made Swiss workhorse, premium Damascus steel, an all-steel classic, hard Japanese steel and a small pick."
 seo: "The best santoku knives: Victorinox Swiss Classic, Shun Classic, Global G-80, HOSHANHO 7-inch and Shun Premier 5.5-inch, plus santoku vs chef's knife and care tips."
-category: Kitchenware
+category: Kitchen Knives
 tags:
   - best santoku knife
   - santoku knife

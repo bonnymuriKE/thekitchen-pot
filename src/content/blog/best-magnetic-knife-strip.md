@@ -9,7 +9,7 @@ pubDate: 2021-05-12
 modDate: 2026-09-22
 image: ""
 coverAsin: B07DLGHGQW
-category: Pans And Pots
+category: Kitchen Knives
 author: Boniface Muriuki
 authorImage: ""
 coverAlt: A wood magnetic knife strip mounted on a kitchen wall holding five chef's knives

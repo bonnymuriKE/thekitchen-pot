@@ -9,7 +9,7 @@ pubDate: 2021-02-28
 modDate: 2026-09-30
 image: ""
 coverAsin: B08SJ5WBPY
-category: Cookware Equipment
+category: Kitchen Knives
 author: Boniface Muriuki
 authorImage: ""
 coverAlt: "An electric fillet knife with a reciprocating blade next to fresh fish fillets on a cutting board"

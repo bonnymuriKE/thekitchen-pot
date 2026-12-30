@@ -13,7 +13,7 @@ coverAsin: B000IBU9FW
 description: "The best knife set under $100: six top picks compared, what the
   piece count on the box really hides, and the three blades that do most of the
   work at home."
-category: Cookware Equipment
+category: Kitchen Knives
 tags:
   - best-knife-set-under-100
   - budget-kitchen-knives
