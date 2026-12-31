@@ -185,7 +185,7 @@ function styleCta(a) {
     ...a.properties,
     className: classes,
     target: '_blank',
-    rel: 'sponsored noopener noreferrer',
+    rel: 'sponsored noopener',
   };
   a.children = [CART_SVG, el('span', {}, a.children)];
   return a;

@@ -25,7 +25,7 @@ import rehypeLazyImages from './src/lib/rehypeLazyImages.mjs'
            const href = node.properties.href || '';
            const isAffiliate = href.includes('amazon.com') || href.includes('tidd.ly') || href.includes('awin1.com');
            node.properties.rel = isAffiliate
-             ? 'sponsored noopener noreferrer'
+             ? 'sponsored noopener'
              : 'noopener noreferrer';
          }
          if (node.children) {
